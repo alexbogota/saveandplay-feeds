@@ -1,32 +1,32 @@
-# Kinguin deals, 2026-11-11
+# Kinguin deals, 2026-11-29
 
-Games written to data/kinguin.json: **0** (the Steam request budget ran out; the rest will be looked at on the next runs). Feed: 140988 products, 196.9 MB, 233 s. Steam requests: 1027 (failed: 177).
+Games written to data/kinguin.json: **0** (the Steam request budget ran out; the rest will be looked at on the next runs). Feed: 10105 products, 13.2 MB, 10 s. Steam requests: 918 (failed: 177).
 
 | Step | Count |
 |---|---|
-| feed: feedProducts | 140988 |
-| feed: available | 140988 |
-| feed: gameCategory | 64785 |
-| feed: rightPlatform | 49748 |
-| feed: instantDelivery | 49438 |
-| feed: inStock | 49438 |
-| feed: regionFree | 34947 |
-| feed: noCountryLimits | 34938 |
-| feed: steamApp | 32345 |
-| feed: nameOk | 30581 |
-| feed: priceInRange | 13164 |
-| feed: uniqueGames | 12548 |
-| steam price: asked | 12548 |
-| steam price: noSteamPrice | 1671 |
+| feed: feedProducts | 10105 |
+| feed: available | 10105 |
+| feed: gameCategory | 6120 |
+| feed: rightPlatform | 5104 |
+| feed: instantDelivery | 5084 |
+| feed: inStock | 5084 |
+| feed: regionFree | 3849 |
+| feed: noCountryLimits | 3849 |
+| feed: steamApp | 3547 |
+| feed: nameOk | 3340 |
+| feed: priceInRange | 1338 |
+| feed: uniqueGames | 1323 |
+| steam price: asked | 1323 |
+| steam price: noSteamPrice | 273 |
 | steam price: steamUnknown | 0 |
-| steam price: steamTooCheap | 3197 |
-| steam price: notCheaperEnough | 2359 |
-| steam price: tooGoodToBeTrue | 241 |
-| steam price: passed | 5080 |
-| quality: looked | 219 |
+| steam price: steamTooCheap | 408 |
+| steam price: notCheaperEnough | 163 |
+| steam price: tooGoodToBeTrue | 26 |
+| steam price: passed | 453 |
+| quality: looked | 212 |
 | quality: notAGame | 0 |
-| quality: otherEdition | 24 |
-| quality: adult | 18 |
+| quality: otherEdition | 31 |
+| quality: adult | 4 |
 | quality: fewReviews | 0 |
 | quality: lowScore | 0 |
 | quality: steamError | 177 |

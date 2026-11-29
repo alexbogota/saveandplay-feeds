@@ -1,13 +1,13 @@
 {
- "generatedAt": "2026-11-11T17:24:58.956Z",
+ "generatedAt": "2026-11-29T17:57:11.543Z",
  "feed": {
   "store": "kinguin",
   "feed": "us",
   "id": 25658,
-  "products": 140988,
-  "megabytes": 196.9,
-  "seconds": 233,
-  "lastModifiedInFeed": "2026-11-11T14:53:46.000Z"
+  "products": 10105,
+  "megabytes": 13.2,
+  "seconds": 10,
+  "lastModifiedInFeed": "2026-11-29T11:25:39.000Z"
  },
  "rules": {
   "minSteamPrice": 8,
