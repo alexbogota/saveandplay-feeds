@@ -1991,7 +1991,7 @@
    "age": 0,
    "descriptors": [],
    "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/220200/header.jpg?t=1738037585",
-   "at": "2026-11-11",
+   "at": "2026-12-11",
    "pos": 141334,
    "total": 147808,
    "reviewsAt": "2026-10-11"
@@ -2049,7 +2049,7 @@
     5
    ],
    "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/221100/header.jpg?t=1792059745",
-   "at": "2026-11-11",
+   "at": "2026-12-11",
    "pos": 366832,
    "total": 470916,
    "reviewsAt": "2026-10-12"
@@ -2949,6 +2949,14 @@
    "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/247910/header.jpg?t=1589878293",
    "at": "2026-10-16"
   },
+  "247970": {
+   "name": "Korea. IL-2 Series",
+   "type": "game",
+   "age": 0,
+   "descriptors": [],
+   "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/247970/c0d86dfb1e69d6165de8556949746d46e1d28f96/header.jpg?t=1795017110",
+   "at": "2026-12-11"
+  },
   "248350": {
    "name": "Omegalodon",
    "type": "game",
@@ -3299,7 +3307,7 @@
     5
    ],
    "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/257420/header.jpg?t=1781867663",
-   "at": "2026-11-11",
+   "at": "2026-12-11",
    "pos": 14876,
    "total": 17854,
    "reviewsAt": "2026-10-11"
@@ -3930,7 +3938,7 @@
    "age": 0,
    "descriptors": [],
    "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/278080/header.jpg?t=1790733331",
-   "at": "2026-10-11",
+   "at": "2026-12-11",
    "pos": 11867,
    "total": 14146,
    "reviewsAt": "2026-10-11"
@@ -4012,8 +4020,8 @@
    "type": "game",
    "age": 0,
    "descriptors": [],
-   "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/281990/header.jpg?t=1794398428",
-   "at": "2026-11-11",
+   "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/281990/header.jpg?t=1796641421",
+   "at": "2026-12-11",
    "pos": 168675,
    "total": 196674,
    "reviewsAt": "2026-10-11"
@@ -4762,7 +4770,7 @@
    "age": 0,
    "descriptors": [],
    "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/306630/header.jpg?t=1718872464",
-   "at": "2026-11-11",
+   "at": "2026-12-11",
    "pos": 279,
    "total": 355,
    "reviewsAt": "2026-10-11"
@@ -4840,8 +4848,8 @@
    "type": "game",
    "age": 0,
    "descriptors": [],
-   "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/307960/header.jpg?t=1787225156",
-   "at": "2026-10-12",
+   "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/307960/header.jpg?t=1796806045",
+   "at": "2026-12-11",
    "pos": 7918,
    "total": 10001,
    "reviewsAt": "2026-10-12"
@@ -5449,7 +5457,7 @@
    "age": 0,
    "descriptors": [],
    "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/322520/header.jpg?t=1790733308",
-   "at": "2026-10-11",
+   "at": "2026-12-11",
    "pos": 1113,
    "total": 1674,
    "reviewsAt": "2026-10-11"
@@ -6187,7 +6195,7 @@
    "age": 0,
    "descriptors": [],
    "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/347400/header.jpg?t=1787603881",
-   "at": "2026-10-23"
+   "at": "2026-12-11"
   },
   "347940": {
    "name": "Forsaken Isle",
@@ -6210,6 +6218,14 @@
    "pos": 1167,
    "total": 1564,
    "reviewsAt": "2026-10-16"
+  },
+  "348470": {
+   "name": "SAMURAI WARRIORS 4-II",
+   "type": "game",
+   "age": 0,
+   "descriptors": [],
+   "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/348470/header.jpg?t=1775536317",
+   "at": "2026-12-11"
   },
   "348510": {
    "name": "Autobahn Police Simulator",
@@ -6426,8 +6442,8 @@
    "type": "game",
    "age": 0,
    "descriptors": [],
-   "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/354600/header.jpg?t=1790867250",
-   "at": "2026-10-11",
+   "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/354600/header.jpg?t=1793790887",
+   "at": "2026-12-11",
    "pos": 65,
    "total": 73,
    "reviewsAt": "2026-10-11"
@@ -6755,8 +6771,8 @@
    "type": "game",
    "age": 0,
    "descriptors": [],
-   "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/363890/header.jpg?t=1791423922",
-   "at": "2026-10-17",
+   "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/363890/header.jpg?t=1796865396",
+   "at": "2026-12-11",
    "pos": 8142,
    "total": 8977,
    "reviewsAt": "2026-10-17"
@@ -6978,7 +6994,7 @@
    "age": 0,
    "descriptors": [],
    "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/370540/header.jpg?t=1756304406",
-   "at": "2026-11-11",
+   "at": "2026-12-11",
    "pos": 527,
    "total": 586,
    "reviewsAt": "2026-10-11"
@@ -7184,7 +7200,7 @@
    "age": 0,
    "descriptors": [],
    "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/377870/257d28b6e3c150df6e7b20ec6b7f4bc5f546ba4b/header.jpg?t=1777374612",
-   "at": "2026-10-12",
+   "at": "2026-12-11",
    "pos": 677,
    "total": 822,
    "reviewsAt": "2026-10-12"
@@ -9122,7 +9138,7 @@
    "age": 0,
    "descriptors": [],
    "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/454530/header.jpg?t=1793790911",
-   "at": "2026-11-11",
+   "at": "2026-12-11",
    "pos": 223,
    "total": 253,
    "reviewsAt": "2026-10-11"
@@ -9180,7 +9196,7 @@
     5
    ],
    "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/458380/header.jpg?t=1747412176",
-   "at": "2026-11-11"
+   "at": "2026-12-11"
   },
   "458430": {
    "name": "Steel Seed",
@@ -9702,7 +9718,7 @@
     5
    ],
    "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/485040/header.jpg?t=1776401119",
-   "at": "2026-10-11"
+   "at": "2026-12-11"
   },
   "485130": {
    "name": "Super Red-Hot Hero",
@@ -9832,7 +9848,7 @@
     5
    ],
    "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/489830/header.jpg?t=1786648247",
-   "at": "2026-10-11"
+   "at": "2026-12-11"
   },
   "490450": {
    "name": "Tokyo 42",
@@ -10539,7 +10555,7 @@
    "age": 10,
    "descriptors": [],
    "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/525240/header.jpg?t=1776654974",
-   "at": "2026-11-11",
+   "at": "2026-12-11",
    "pos": 128,
    "total": 216,
    "reviewsAt": "2026-10-11"
@@ -10636,8 +10652,8 @@
    "type": "game",
    "age": 0,
    "descriptors": [],
-   "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/529340/c80708e6251433e37e7af1616f1cc8620159c027/header_alt_assets_11.jpg?t=1793869008",
-   "at": "2026-11-11",
+   "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/529340/header.jpg?t=1796311884",
+   "at": "2026-12-11",
    "pos": 42567,
    "total": 60597,
    "reviewsAt": "2026-10-11"
@@ -10825,7 +10841,7 @@
    "age": 13,
    "descriptors": [],
    "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/538680/header.jpg?t=1751395887",
-   "at": "2026-11-11",
+   "at": "2026-12-11",
    "pos": 5616,
    "total": 5943,
    "reviewsAt": "2026-10-12"
@@ -11096,6 +11112,17 @@
    "pos": 369834,
    "total": 380861,
    "reviewsAt": "2026-10-11"
+  },
+  "548570": {
+   "name": "RAGE 2",
+   "type": "game",
+   "age": 17,
+   "descriptors": [
+    2,
+    5
+   ],
+   "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/548570/header.jpg?t=1761681586",
+   "at": "2026-12-11"
   },
   "548810": {
    "name": "Operation Babel: New Tokyo Legacy",
@@ -11563,7 +11590,7 @@
    "age": 0,
    "descriptors": [],
    "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/570420/header.jpg?t=1762271452",
-   "at": "2026-10-11",
+   "at": "2026-12-11",
    "pos": 175,
    "total": 306,
    "reviewsAt": "2026-10-11"
@@ -12038,7 +12065,7 @@
    "age": 0,
    "descriptors": [],
    "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/587260/header.jpg?t=1518095072",
-   "at": "2026-10-11",
+   "at": "2026-12-11",
    "pos": 1539,
    "total": 1805,
    "reviewsAt": "2026-10-11"
@@ -12239,7 +12266,7 @@
    "age": 0,
    "descriptors": [],
    "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/593030/header.jpg?t=1756305059",
-   "at": "2026-11-11"
+   "at": "2026-12-11"
   },
   "593960": {
    "name": "Lorelai",
@@ -12321,7 +12348,7 @@
    "age": 0,
    "descriptors": [],
    "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/595520/header.jpg?t=1776159991",
-   "at": "2026-11-11",
+   "at": "2026-12-11",
    "pos": 9184,
    "total": 10351,
    "reviewsAt": "2026-10-11"
@@ -12332,7 +12359,7 @@
    "age": 0,
    "descriptors": [],
    "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/595740/header.jpg?t=1775536227",
-   "at": "2026-10-12",
+   "at": "2026-12-11",
    "pos": 639,
    "total": 756,
    "reviewsAt": "2026-10-12"
@@ -12663,7 +12690,7 @@
    "age": 0,
    "descriptors": [],
    "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/610190/header.jpg?t=1760594557",
-   "at": "2026-11-11",
+   "at": "2026-12-11",
    "pos": 604,
    "total": 847,
    "reviewsAt": "2026-10-11"
@@ -12756,7 +12783,7 @@
    "age": 17,
    "descriptors": [],
    "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/611660/header.jpg?t=1607445202",
-   "at": "2026-11-11",
+   "at": "2026-12-11",
    "pos": 5264,
    "total": 8774,
    "reviewsAt": "2026-10-11"
@@ -12767,7 +12794,7 @@
    "age": 17,
    "descriptors": [],
    "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/611670/header.jpg?t=1564002443",
-   "at": "2026-11-11",
+   "at": "2026-12-11",
    "pos": 9285,
    "total": 12386,
    "reviewsAt": "2026-10-11"
@@ -12977,7 +13004,7 @@
    "age": 13,
    "descriptors": [],
    "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/622220/header.jpg?t=1782434000",
-   "at": "2026-11-11",
+   "at": "2026-12-11",
    "pos": 4403,
    "total": 4752,
    "reviewsAt": "2026-10-11"
@@ -13106,7 +13133,7 @@
    "age": 0,
    "descriptors": [],
    "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/629650/header.jpg?t=1737024453",
-   "at": "2026-10-11",
+   "at": "2026-12-11",
    "pos": 1230,
    "total": 1272,
    "reviewsAt": "2026-10-11"
@@ -13339,7 +13366,7 @@
     5
    ],
    "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/638930/a2f9ec9aaf91ea3e6bba83eb30e154146f8779a7/header.jpg?t=1788744030",
-   "at": "2026-11-11",
+   "at": "2026-12-11",
    "pos": 153,
    "total": 171,
    "reviewsAt": "2026-10-11"
@@ -13837,7 +13864,7 @@
     5
    ],
    "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/668360/de523b4f1f3767b94381e4af42584b382a85a4d9/header.jpg?t=1769906825",
-   "at": "2026-11-11"
+   "at": "2026-12-11"
   },
   "668980": {
    "name": "Forsaken Remastered",
@@ -14605,7 +14632,7 @@
     5
    ],
    "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/703730/33129517ce490518644b7134cbcbe85840758fd2/header.jpg?t=1755499914",
-   "at": "2026-11-11",
+   "at": "2026-12-11",
    "pos": 94,
    "total": 99,
    "reviewsAt": "2026-10-11"
@@ -14942,7 +14969,7 @@
    "age": 0,
    "descriptors": [],
    "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/722060/header.jpg?t=1667484710",
-   "at": "2026-11-11",
+   "at": "2026-12-11",
    "pos": 2042,
    "total": 2175,
    "reviewsAt": "2026-10-11"
@@ -15284,7 +15311,7 @@
    "age": 0,
    "descriptors": [],
    "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/745920/header.jpg?t=1773698361",
-   "at": "2026-10-11",
+   "at": "2026-12-11",
    "pos": 31981,
    "total": 39333,
    "reviewsAt": "2026-10-11"
@@ -15356,7 +15383,7 @@
    "age": 13,
    "descriptors": [],
    "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/748490/header.jpg?t=1751395962",
-   "at": "2026-11-11",
+   "at": "2026-12-11",
    "pos": 2987,
    "total": 3209,
    "reviewsAt": "2026-10-12"
@@ -15403,7 +15430,7 @@
     5
    ],
    "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/750920/86f9744a410121ff869cc19f63aa9e3dfcf54b8d/header_alt_assets_0.jpg?t=1792675045",
-   "at": "2026-11-11"
+   "at": "2026-12-11"
   },
   "751060": {
    "name": "Ice Age Scrat's Nutty Adventure",
@@ -15905,7 +15932,7 @@
     5
    ],
    "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/779340/header.jpg?t=1780332718",
-   "at": "2026-10-16",
+   "at": "2026-12-11",
    "pos": 77258,
    "total": 93969,
    "reviewsAt": "2026-10-16"
@@ -16009,8 +16036,8 @@
    "type": "game",
    "age": 0,
    "descriptors": [],
-   "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/784150/header.jpg?t=1792743078",
-   "at": "2026-10-23"
+   "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/784150/header.jpg?t=1796741013",
+   "at": "2026-12-11"
   },
   "785260": {
    "name": "Team Sonic Racing™",
@@ -16018,7 +16045,7 @@
    "age": 0,
    "descriptors": [],
    "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/785260/header.jpg?t=1762752407",
-   "at": "2026-10-12",
+   "at": "2026-12-11",
    "pos": 2565,
    "total": 3524,
    "reviewsAt": "2026-10-12"
@@ -16469,7 +16496,7 @@
    "age": 0,
    "descriptors": [],
    "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/811880/header.jpg?t=1756135120",
-   "at": "2026-11-11",
+   "at": "2026-12-11",
    "pos": 244,
    "total": 459,
    "reviewsAt": "2026-10-11"
@@ -16872,8 +16899,8 @@
    "type": "game",
    "age": 0,
    "descriptors": [],
-   "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/835960/header.jpg?t=1791588605",
-   "at": "2026-10-16",
+   "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/835960/header.jpg?t=1794497569",
+   "at": "2026-12-11",
    "pos": 12905,
    "total": 13619,
    "reviewsAt": "2026-10-16"
@@ -17517,7 +17544,7 @@
    "age": 0,
    "descriptors": [],
    "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/872410/header.jpg?t=1792027140",
-   "at": "2026-11-11",
+   "at": "2026-12-11",
    "pos": 10305,
    "total": 16360,
    "reviewsAt": "2026-10-11"
@@ -18303,8 +18330,8 @@
    "type": "game",
    "age": 0,
    "descriptors": [],
-   "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/921570/header.jpg?t=1785812096",
-   "at": "2026-10-11",
+   "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/921570/header.jpg?t=1796386209",
+   "at": "2026-12-11",
    "pos": 14836,
    "total": 17374,
    "reviewsAt": "2026-10-11"
@@ -18384,7 +18411,7 @@
    "age": 0,
    "descriptors": [],
    "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/924980/header.jpg?t=1776921685",
-   "at": "2026-11-11",
+   "at": "2026-12-11",
    "pos": 5283,
    "total": 5791,
    "reviewsAt": "2026-10-11"
@@ -18673,8 +18700,8 @@
    "type": "game",
    "age": 0,
    "descriptors": [],
-   "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/949230/header.jpg?t=1794319233",
-   "at": "2026-11-11",
+   "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/949230/8a8c465fa7c360e38d93c8147461e6a80375aaf7/header_alt_assets_10.jpg?t=1796220173",
+   "at": "2026-12-11",
    "pos": 51656,
    "total": 92228,
    "reviewsAt": "2026-10-11"
@@ -18984,7 +19011,7 @@
    "age": 0,
    "descriptors": [],
    "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/965230/header.jpg?t=1750782371",
-   "at": "2026-11-11",
+   "at": "2026-12-11",
    "pos": 1795,
    "total": 2206,
    "reviewsAt": "2026-10-11"
@@ -19203,7 +19230,7 @@
    "age": 0,
    "descriptors": [],
    "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/978780/header.jpg?t=1743091853",
-   "at": "2026-10-11",
+   "at": "2026-12-11",
    "pos": 5412,
    "total": 5796,
    "reviewsAt": "2026-10-11"
@@ -19388,7 +19415,7 @@
     5
    ],
    "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/987720/header.jpg?t=1776671482",
-   "at": "2026-11-11",
+   "at": "2026-12-11",
    "pos": 286,
    "total": 429,
    "reviewsAt": "2026-10-11"
@@ -19445,7 +19472,7 @@
     5
    ],
    "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/989550/header.jpg?t=1775036222",
-   "at": "2026-11-11",
+   "at": "2026-12-11",
    "pos": 278,
    "total": 342,
    "reviewsAt": "2026-10-11"
@@ -19719,7 +19746,7 @@
    "age": 0,
    "descriptors": [],
    "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1004640/2d8e4389e157b62f07bdc7c9468bf04010d574c0/header.jpg?t=1789614656",
-   "at": "2026-11-11",
+   "at": "2026-12-11",
    "pos": 6188,
    "total": 6942,
    "reviewsAt": "2026-10-12"
@@ -20080,7 +20107,7 @@
     5
    ],
    "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1020540/header.jpg?t=1778892108",
-   "at": "2026-11-11",
+   "at": "2026-12-11",
    "pos": 129,
    "total": 289,
    "reviewsAt": "2026-10-11"
@@ -20094,7 +20121,7 @@
     5
    ],
    "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1023690/header.jpg?t=1734022582",
-   "at": "2026-10-11"
+   "at": "2026-12-11"
   },
   "1025440": {
    "name": "Fantasy General II",
@@ -20102,7 +20129,7 @@
    "age": 0,
    "descriptors": [],
    "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1025440/header.jpg?t=1745952562",
-   "at": "2026-11-11"
+   "at": "2026-12-11"
   },
   "1026680": {
    "name": "FINAL FANTASY VIII - REMASTERED",
@@ -20301,7 +20328,7 @@
     5
    ],
    "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1035030/header.jpg?t=1725523548",
-   "at": "2026-11-11"
+   "at": "2026-12-11"
   },
   "1035600": {
    "name": "The Dawn: Sniper's Way",
@@ -20366,7 +20393,7 @@
     5
    ],
    "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1036890/header.jpg?t=1728947655",
-   "at": "2026-11-11",
+   "at": "2026-12-11",
    "pos": 3925,
    "total": 5701,
    "reviewsAt": "2026-10-11"
@@ -20377,7 +20404,7 @@
    "age": 0,
    "descriptors": [],
    "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1038250/header.jpg?t=1777484267",
-   "at": "2026-11-11",
+   "at": "2026-12-11",
    "pos": 3788,
    "total": 7041,
    "reviewsAt": "2026-10-11"
@@ -20554,7 +20581,7 @@
     5
    ],
    "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1047440/header.jpg?t=1776725289",
-   "at": "2026-11-11"
+   "at": "2026-12-11"
   },
   "1047870": {
    "name": "Something Ate My Alien",
@@ -20686,7 +20713,7 @@
    "age": 0,
    "descriptors": [],
    "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1051630/header.jpg?t=1709416307",
-   "at": "2026-11-11",
+   "at": "2026-12-11",
    "pos": 3,
    "total": 18,
    "reviewsAt": "2026-10-11"
@@ -20832,8 +20859,8 @@
     1,
     5
    ],
-   "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1058140/header.jpg?t=1783088207",
-   "at": "2026-10-10"
+   "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1058140/header.jpg?t=1793647771",
+   "at": "2026-12-11"
   },
   "1058280": {
    "name": "Speed Limit",
@@ -20881,7 +20908,7 @@
    "age": 0,
    "descriptors": [],
    "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1060220/header.jpg?t=1732585229",
-   "at": "2026-11-11",
+   "at": "2026-12-11",
    "pos": 702,
    "total": 960,
    "reviewsAt": "2026-10-11"
@@ -21052,7 +21079,7 @@
    "age": 0,
    "descriptors": [],
    "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1066780/header.jpg?t=1727104059",
-   "at": "2026-10-11",
+   "at": "2026-12-11",
    "pos": 30026,
    "total": 33263,
    "reviewsAt": "2026-10-11"
@@ -21140,7 +21167,7 @@
    "age": 0,
    "descriptors": [],
    "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1072420/header.jpg?t=1775724306",
-   "at": "2026-11-11",
+   "at": "2026-12-11",
    "pos": 7507,
    "total": 8124,
    "reviewsAt": "2026-10-11"
@@ -21195,7 +21222,7 @@
    "age": 0,
    "descriptors": [],
    "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1076160/header.jpg?t=1791295526",
-   "at": "2026-11-11",
+   "at": "2026-12-11",
    "pos": 1413,
    "total": 1658,
    "reviewsAt": "2026-10-11"
@@ -21522,7 +21549,7 @@
    "age": 0,
    "descriptors": [],
    "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1093360/header.jpg?t=1572505235",
-   "at": "2026-10-11",
+   "at": "2026-12-11",
    "pos": 25,
    "total": 35,
    "reviewsAt": "2026-10-11"
@@ -21620,8 +21647,8 @@
    "type": "game",
    "age": 0,
    "descriptors": [],
-   "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1096900/header.jpg?t=1791423716",
-   "at": "2026-10-17",
+   "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1096900/header.jpg?t=1796865304",
+   "at": "2026-12-11",
    "pos": 2047,
    "total": 2399,
    "reviewsAt": "2026-10-17"
@@ -21632,7 +21659,7 @@
    "age": 0,
    "descriptors": [],
    "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1096930/header.jpg?t=1784038737",
-   "at": "2026-11-11",
+   "at": "2026-12-11",
    "pos": 454,
    "total": 495,
    "reviewsAt": "2026-10-11"
@@ -21657,7 +21684,7 @@
     5
    ],
    "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1097350/header.jpg?t=1728947905",
-   "at": "2026-10-11",
+   "at": "2026-12-11",
    "pos": 3537,
    "total": 4505,
    "reviewsAt": "2026-10-11"
@@ -21785,7 +21812,7 @@
     5
    ],
    "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1102410/header.jpg?t=1593201402",
-   "at": "2026-11-11"
+   "at": "2026-12-11"
   },
   "1103860": {
    "name": "The Wizards - Dark Times: Brotherhood",
@@ -21994,8 +22021,8 @@
     2,
     5
    ],
-   "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1113560/header.jpg?t=1785182686",
-   "at": "2026-11-11",
+   "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1113560/header.jpg?t=1796386056",
+   "at": "2026-12-11",
    "pos": 25221,
    "total": 28579,
    "reviewsAt": "2026-10-11"
@@ -22391,7 +22418,7 @@
    "age": 0,
    "descriptors": [],
    "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1128920/bb6d0273bdc984a934a216db1425e21b44077cef/header.jpg?t=1783351221",
-   "at": "2026-10-11",
+   "at": "2026-12-11",
    "pos": 11301,
    "total": 13168,
    "reviewsAt": "2026-10-11"
@@ -22764,8 +22791,8 @@
     2,
     5
    ],
-   "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1144200/2b44644b033a996a9efb95051bb01809215d0d23/header.jpg?t=1790846188",
-   "at": "2026-11-11",
+   "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1144200/2b44644b033a996a9efb95051bb01809215d0d23/header.jpg?t=1796328284",
+   "at": "2026-12-11",
    "pos": 275721,
    "total": 349316,
    "reviewsAt": "2026-10-11"
@@ -22888,7 +22915,7 @@
     5
    ],
    "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1150080/3942cabe82a57b63aa7034d921d4f0e487c9aa1e/header.jpg?t=1779388947",
-   "at": "2026-11-11",
+   "at": "2026-12-11",
    "pos": 5124,
    "total": 7426,
    "reviewsAt": "2026-10-11"
@@ -22902,7 +22929,7 @@
     5
    ],
    "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1150440/header.jpg?t=1757943677",
-   "at": "2026-11-11",
+   "at": "2026-12-11",
    "pos": 16645,
    "total": 18995,
    "reviewsAt": "2026-10-10"
@@ -23082,8 +23109,8 @@
     1,
     5
    ],
-   "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1158310/8a7e814d13f8e73c0d40471f585ece908f9be282/header.jpg?t=1791471575",
-   "at": "2026-10-16"
+   "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1158310/8a7e814d13f8e73c0d40471f585ece908f9be282/header.jpg?t=1796026637",
+   "at": "2026-12-11"
   },
   "1158370": {
    "name": "Aragami 2",
@@ -23377,8 +23404,8 @@
     2,
     5
    ],
-   "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1172710/da994ea756677c3d1d9a77accb8596a8661f4cad/header.jpg?t=1793636917",
-   "at": "2026-11-11",
+   "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1172710/46a874a5ae7ae1c562ca3a67c9a98bb838d3b06f/header_alt_assets_10.jpg?t=1796810456",
+   "at": "2026-12-11",
    "pos": 57569,
    "total": 80505,
    "reviewsAt": "2026-10-12"
@@ -23607,7 +23634,7 @@
     5
    ],
    "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1182900/header.jpg?t=1784712272",
-   "at": "2026-11-11",
+   "at": "2026-12-11",
    "pos": 25193,
    "total": 27770,
    "reviewsAt": "2026-10-11"
@@ -24112,7 +24139,7 @@
    "age": 0,
    "descriptors": [],
    "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1206410/50b9fbfe601c9b5dd9dd8ff3734b6f1e4620c8f4/header.jpg?t=1794349450",
-   "at": "2026-11-11",
+   "at": "2026-12-11",
    "pos": 487,
    "total": 654,
    "reviewsAt": "2026-10-12"
@@ -24342,7 +24369,7 @@
     5
    ],
    "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1222140/header.jpg?t=1667468479",
-   "at": "2026-11-11",
+   "at": "2026-12-11",
    "pos": 256984,
    "total": 266641,
    "reviewsAt": "2026-10-12"
@@ -24835,8 +24862,8 @@
    "type": "game",
    "age": 0,
    "descriptors": [],
-   "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1250410/header.jpg?t=1787671433",
-   "at": "2026-11-11",
+   "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1250410/header.jpg?t=1795547411",
+   "at": "2026-12-11",
    "pos": 57682,
    "total": 73310,
    "reviewsAt": "2026-10-12"
@@ -24870,7 +24897,7 @@
     5
    ],
    "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1252330/header.jpg?t=1750785409",
-   "at": "2026-10-18"
+   "at": "2026-12-11"
   },
   "1253190": {
    "name": "Warhammer 40,000: Dakka Squadron - Flyboyz Edition",
@@ -25005,7 +25032,7 @@
    "age": 0,
    "descriptors": [],
    "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1259980/header.jpg?t=1763029644",
-   "at": "2026-11-11",
+   "at": "2026-12-11",
    "pos": 10258,
    "total": 12425,
    "reviewsAt": "2026-10-11"
@@ -25263,7 +25290,7 @@
     5
    ],
    "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1267260/header.jpg?t=1778746421",
-   "at": "2026-10-11"
+   "at": "2026-12-11"
   },
   "1267910": {
    "name": "Melvor Idle",
@@ -25417,7 +25444,7 @@
    "age": 0,
    "descriptors": [],
    "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1272130/header.jpg?t=1756135179",
-   "at": "2026-11-11",
+   "at": "2026-12-11",
    "pos": 80,
    "total": 99,
    "reviewsAt": "2026-10-12"
@@ -25560,7 +25587,7 @@
    "age": 0,
    "descriptors": [],
    "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1278170/header.jpg?t=1702337880",
-   "at": "2026-11-11",
+   "at": "2026-12-11",
    "pos": 99,
    "total": 156,
    "reviewsAt": "2026-10-11"
@@ -25717,7 +25744,7 @@
     5
    ],
    "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1287840/header.jpg?t=1769442052",
-   "at": "2026-10-11"
+   "at": "2026-12-11"
   },
   "1288320": {
    "name": "Way of the Hunter",
@@ -26615,7 +26642,7 @@
    "age": 0,
    "descriptors": [],
    "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1341050/header.jpg?t=1775723944",
-   "at": "2026-11-11",
+   "at": "2026-12-11",
    "pos": 339,
    "total": 631,
    "reviewsAt": "2026-10-11"
@@ -26637,7 +26664,7 @@
    "age": 0,
    "descriptors": [],
    "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1341200/header.jpg?t=1790733240",
-   "at": "2026-10-11",
+   "at": "2026-12-11",
    "pos": 964,
    "total": 1954,
    "reviewsAt": "2026-10-11"
@@ -26767,7 +26794,7 @@
    "age": 0,
    "descriptors": [],
    "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1345760/header.jpg?t=1768229725",
-   "at": "2026-10-11"
+   "at": "2026-12-11"
   },
   "1345850": {
    "name": "The V Anomaly",
@@ -27053,8 +27080,8 @@
     2,
     5
    ],
-   "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1361210/6f8919b0183f24d271650c6dca958fb91edd5849/header_alt_assets_20.jpg?t=1790691939",
-   "at": "2026-10-23"
+   "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1361210/ac845891f8918f8e8aade533c5f26cd5d2e3cdf9/header_alt_assets_22.jpg?t=1796672718",
+   "at": "2026-12-11"
   },
   "1361510": {
    "name": "Teenage Mutant Ninja Turtles: Shredder's Revenge",
@@ -27131,7 +27158,7 @@
    "age": 0,
    "descriptors": [],
    "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1367320/header.jpg?t=1756123233",
-   "at": "2026-11-11",
+   "at": "2026-12-11",
    "pos": 143,
    "total": 175,
    "reviewsAt": "2026-10-12"
@@ -27172,7 +27199,7 @@
    "age": 0,
    "descriptors": [],
    "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1369370/header.jpg?t=1782310606",
-   "at": "2026-11-11",
+   "at": "2026-12-11",
    "pos": 706,
    "total": 870,
    "reviewsAt": "2026-10-11"
@@ -27474,7 +27501,7 @@
     5
    ],
    "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1382330/header.jpg?t=1763530465",
-   "at": "2026-11-11"
+   "at": "2026-12-11"
   },
   "1383280": {
    "name": "Josh Journey: Darkness Totems",
@@ -27787,7 +27814,7 @@
     5
    ],
    "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1399080/header.jpg?t=1776674704",
-   "at": "2026-11-11",
+   "at": "2026-12-11",
    "pos": 409,
    "total": 803,
    "reviewsAt": "2026-10-11"
@@ -28314,7 +28341,7 @@
    "age": 0,
    "descriptors": [],
    "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1433500/header.jpg?t=1647006986",
-   "at": "2026-11-11"
+   "at": "2026-12-11"
   },
   "1434260": {
    "name": "Painting Werther",
@@ -28590,7 +28617,7 @@
    "age": 0,
    "descriptors": [],
    "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1446650/header.jpg?t=1785245876",
-   "at": "2026-11-11",
+   "at": "2026-12-11",
    "pos": 1676,
    "total": 2076,
    "reviewsAt": "2026-10-11"
@@ -28699,7 +28726,7 @@
    "age": 13,
    "descriptors": [],
    "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1451090/header.jpg?t=1786031697",
-   "at": "2026-11-11",
+   "at": "2026-12-11",
    "pos": 3404,
    "total": 4654,
    "reviewsAt": "2026-10-12"
@@ -29154,7 +29181,7 @@
    "age": 0,
    "descriptors": [],
    "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1475810/header.jpg?t=1750779600",
-   "at": "2026-11-11"
+   "at": "2026-12-11"
   },
   "1475850": {
    "name": "Rugby 22",
@@ -29543,7 +29570,7 @@
     5
    ],
    "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1493640/header.jpg?t=1763044792",
-   "at": "2026-11-11",
+   "at": "2026-12-11",
    "pos": 7886,
    "total": 9359,
    "reviewsAt": "2026-10-11"
@@ -29757,7 +29784,7 @@
    "age": 0,
    "descriptors": [],
    "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1502380/header.jpg?t=1756297549",
-   "at": "2026-11-11",
+   "at": "2026-12-11",
    "pos": 479,
    "total": 577,
    "reviewsAt": "2026-10-11"
@@ -30436,7 +30463,7 @@
    "age": 0,
    "descriptors": [],
    "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1547500/header.jpg?t=1709420445",
-   "at": "2026-11-11",
+   "at": "2026-12-11",
    "pos": 14,
    "total": 41,
    "reviewsAt": "2026-10-12"
@@ -30555,7 +30582,7 @@
    "age": 0,
    "descriptors": [],
    "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1551160/header.jpg?t=1790784547",
-   "at": "2026-11-11",
+   "at": "2026-12-11",
    "pos": 161,
    "total": 241,
    "reviewsAt": "2026-10-11"
@@ -30997,7 +31024,7 @@
    "age": 0,
    "descriptors": [],
    "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1575940/header.jpg?t=1788449303",
-   "at": "2026-11-11",
+   "at": "2026-12-11",
    "pos": 7375,
    "total": 8831,
    "reviewsAt": "2026-10-11"
@@ -31612,7 +31639,7 @@
    "age": 0,
    "descriptors": [],
    "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1608070/header.jpg?t=1793266915",
-   "at": "2026-11-11",
+   "at": "2026-12-11",
    "pos": 8155,
    "total": 9144,
    "reviewsAt": "2026-10-11"
@@ -31634,7 +31661,7 @@
    "age": 0,
    "descriptors": [],
    "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1610460/header.jpg?t=1744270609",
-   "at": "2026-10-11"
+   "at": "2026-12-11"
   },
   "1610520": {
    "name": "Serum: Toxic Survival",
@@ -31709,7 +31736,7 @@
     5
    ],
    "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1612780/header.jpg?t=1793266669",
-   "at": "2026-11-11",
+   "at": "2026-12-11",
    "pos": 905,
    "total": 1140,
    "reviewsAt": "2026-10-11"
@@ -31775,7 +31802,7 @@
    "age": 0,
    "descriptors": [],
    "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1620040/header.jpg?t=1746026529",
-   "at": "2026-10-11",
+   "at": "2026-12-11",
    "pos": 185,
    "total": 284,
    "reviewsAt": "2026-10-11"
@@ -31807,8 +31834,8 @@
    "type": "game",
    "age": 0,
    "descriptors": [],
-   "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1621310/header.jpg?t=1781064574",
-   "at": "2026-10-11",
+   "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1621310/header.jpg?t=1793770763",
+   "at": "2026-12-11",
    "pos": 2463,
    "total": 2619,
    "reviewsAt": "2026-10-11"
@@ -31928,8 +31955,8 @@
     2,
     5
    ],
-   "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1627720/header.jpg?t=1764565054",
-   "at": "2026-11-11",
+   "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1627720/header.jpg?t=1794963244",
+   "at": "2026-12-11",
    "pos": 76707,
    "total": 83750,
    "reviewsAt": "2026-10-11"
@@ -32050,7 +32077,7 @@
    "age": 0,
    "descriptors": [],
    "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1635590/header.jpg?t=1727090021",
-   "at": "2026-10-11",
+   "at": "2026-12-11",
    "pos": 1195,
    "total": 1364,
    "reviewsAt": "2026-10-11"
@@ -32180,7 +32207,7 @@
    "age": 0,
    "descriptors": [],
    "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1643310/header.jpg?t=1786957609",
-   "at": "2026-11-11",
+   "at": "2026-12-11",
    "pos": 2919,
    "total": 3346,
    "reviewsAt": "2026-10-11"
@@ -32191,7 +32218,7 @@
    "age": 0,
    "descriptors": [],
    "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1644320/header.jpg?t=1786957746",
-   "at": "2026-10-11",
+   "at": "2026-12-11",
    "pos": 1959,
    "total": 2696,
    "reviewsAt": "2026-10-11"
@@ -32305,7 +32332,7 @@
    "age": 0,
    "descriptors": [],
    "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1650010/header.jpg?t=1763029608",
-   "at": "2026-11-11",
+   "at": "2026-12-11",
    "pos": 3341,
    "total": 4060,
    "reviewsAt": "2026-10-11"
@@ -32407,7 +32434,7 @@
    "age": 0,
    "descriptors": [],
    "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1659420/header.jpg?t=1779309472",
-   "at": "2026-11-11",
+   "at": "2026-12-11",
    "pos": 40329,
    "total": 44515,
    "reviewsAt": "2026-10-12"
@@ -32830,7 +32857,7 @@
     5
    ],
    "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1680880/header.jpg?t=1794280844",
-   "at": "2026-11-11",
+   "at": "2026-12-11",
    "pos": 5379,
    "total": 8577,
    "reviewsAt": "2026-10-11"
@@ -32959,7 +32986,7 @@
     5
    ],
    "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1683320/header.jpg?t=1697805014",
-   "at": "2026-10-11",
+   "at": "2026-12-11",
    "pos": 460,
    "total": 835,
    "reviewsAt": "2026-10-11"
@@ -33022,7 +33049,7 @@
     5
    ],
    "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1687950/header.jpg?t=1783356822",
-   "at": "2026-11-11"
+   "at": "2026-12-11"
   },
   "1689620": {
    "name": "BLEACH Rebirth of Souls",
@@ -33204,7 +33231,7 @@
    "age": 0,
    "descriptors": [],
    "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1702330/header.jpg?t=1738960230",
-   "at": "2026-10-12",
+   "at": "2026-12-11",
    "pos": 1632,
    "total": 2137,
    "reviewsAt": "2026-10-12"
@@ -33557,7 +33584,7 @@
     5
    ],
    "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1716740/header.jpg?t=1786648030",
-   "at": "2026-10-11"
+   "at": "2026-12-11"
   },
   "1717120": {
    "name": "Endless mahjong",
@@ -34374,7 +34401,7 @@
    "age": 0,
    "descriptors": [],
    "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1767570/header.jpg?t=1764149285",
-   "at": "2026-11-11",
+   "at": "2026-12-11",
    "pos": 135,
    "total": 178,
    "reviewsAt": "2026-10-11"
@@ -34463,7 +34490,7 @@
    "age": 0,
    "descriptors": [],
    "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1775550/header.jpg?t=1756304202",
-   "at": "2026-11-11",
+   "at": "2026-12-11",
    "pos": 435,
    "total": 477,
    "reviewsAt": "2026-10-12"
@@ -34489,7 +34516,7 @@
     5
    ],
    "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1776380/header.jpg?t=1793266712",
-   "at": "2026-11-11"
+   "at": "2026-12-11"
   },
   "1777440": {
    "name": "Kimi ga Nozomu Eien: Enhanced Edition",
@@ -34511,7 +34538,7 @@
     5
    ],
    "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1777620/header.jpg?t=1763537332",
-   "at": "2026-11-11"
+   "at": "2026-12-11"
   },
   "1777750": {
    "name": "Ninki Seiyuu: How to Make a Pop Voice Actress",
@@ -34909,8 +34936,8 @@
     2,
     5
    ],
-   "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1805480/header.jpg?t=1781263604",
-   "at": "2026-10-16"
+   "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1805480/header.jpg?t=1796919681",
+   "at": "2026-12-11"
   },
   "1807950": {
    "name": "Time Flipper",
@@ -35053,7 +35080,7 @@
    "age": 0,
    "descriptors": [],
    "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1816300/header.jpg?t=1776158545",
-   "at": "2026-11-11",
+   "at": "2026-12-11",
    "pos": 1973,
    "total": 2557,
    "reviewsAt": "2026-10-11"
@@ -35189,7 +35216,7 @@
    "age": 0,
    "descriptors": [],
    "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1830170/header.jpg?t=1644681427",
-   "at": "2026-11-11",
+   "at": "2026-12-11",
    "pos": 0,
    "total": 0,
    "reviewsAt": "2026-10-11"
@@ -35498,7 +35525,7 @@
    "age": 0,
    "descriptors": [],
    "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1850510/header.jpg?t=1790952967",
-   "at": "2026-11-11",
+   "at": "2026-12-11",
    "pos": 3028,
    "total": 3807,
    "reviewsAt": "2026-10-11"
@@ -36263,7 +36290,7 @@
     5
    ],
    "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1893810/header.jpg?t=1712698213",
-   "at": "2026-10-13",
+   "at": "2026-12-11",
    "pos": 1529,
    "total": 1732,
    "reviewsAt": "2026-10-13"
@@ -36295,7 +36322,7 @@
     5
    ],
    "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1895810/header.jpg?t=1752475130",
-   "at": "2026-11-11",
+   "at": "2026-12-11",
    "pos": 203,
    "total": 429,
    "reviewsAt": "2026-10-12"
@@ -36319,7 +36346,7 @@
    "age": 0,
    "descriptors": [],
    "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1895880/header.jpg?t=1787838873",
-   "at": "2026-11-11",
+   "at": "2026-12-11",
    "pos": 16559,
    "total": 18259,
    "reviewsAt": "2026-10-12"
@@ -36733,7 +36760,7 @@
    "age": 0,
    "descriptors": [],
    "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1920480/header.jpg?t=1758823732",
-   "at": "2026-10-11",
+   "at": "2026-12-11",
    "pos": 1736,
    "total": 2036,
    "reviewsAt": "2026-10-11"
@@ -36944,7 +36971,7 @@
    "age": 13,
    "descriptors": [],
    "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1932160/header.jpg?t=1776732218",
-   "at": "2026-11-11",
+   "at": "2026-12-11",
    "pos": 724,
    "total": 880,
    "reviewsAt": "2026-10-11"
@@ -37035,7 +37062,7 @@
    "age": 13,
    "descriptors": [],
    "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1938010/header.jpg?t=1779987655",
-   "at": "2026-10-15",
+   "at": "2026-12-11",
    "pos": 6133,
    "total": 13085,
    "reviewsAt": "2026-10-15"
@@ -37427,7 +37454,7 @@
     5
    ],
    "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1963210/header.jpg?t=1793266755",
-   "at": "2026-11-11",
+   "at": "2026-12-11",
    "pos": 773,
    "total": 1223,
    "reviewsAt": "2026-10-11"
@@ -38171,7 +38198,7 @@
    "age": 0,
    "descriptors": [],
    "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2008100/header.jpg?t=1774020191",
-   "at": "2026-11-11",
+   "at": "2026-12-11",
    "pos": 954,
    "total": 1092,
    "reviewsAt": "2026-10-11"
@@ -38182,7 +38209,7 @@
    "age": 0,
    "descriptors": [],
    "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2009100/header.jpg?t=1777395412",
-   "at": "2026-11-11",
+   "at": "2026-12-11",
    "pos": 2292,
    "total": 3282,
    "reviewsAt": "2026-10-11"
@@ -38226,7 +38253,7 @@
     5
    ],
    "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2014380/header.jpg?t=1776153357",
-   "at": "2026-11-11",
+   "at": "2026-12-11",
    "pos": 821,
    "total": 960,
    "reviewsAt": "2026-10-11"
@@ -38322,7 +38349,7 @@
    "age": 0,
    "descriptors": [],
    "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2021210/header.jpg?t=1775093554",
-   "at": "2026-11-11",
+   "at": "2026-12-11",
    "pos": 259,
    "total": 327,
    "reviewsAt": "2026-10-11"
@@ -38357,7 +38384,7 @@
    "age": 0,
    "descriptors": [],
    "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2022670/header.jpg?t=1783397336",
-   "at": "2026-10-16",
+   "at": "2026-12-11",
    "pos": 2704,
    "total": 3967,
    "reviewsAt": "2026-10-16"
@@ -38602,7 +38629,7 @@
    "age": 0,
    "descriptors": [],
    "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2058750/header.jpg?t=1744270559",
-   "at": "2026-11-11"
+   "at": "2026-12-11"
   },
   "2059170": {
    "name": "Quasimorph",
@@ -38754,7 +38781,7 @@
    "age": 0,
    "descriptors": [],
    "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2063610/header.jpg?t=1764149583",
-   "at": "2026-10-11",
+   "at": "2026-12-11",
    "pos": 496,
    "total": 642,
    "reviewsAt": "2026-10-11"
@@ -38929,8 +38956,8 @@
     2,
     5
    ],
-   "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2075100/15746f18ee2e3437e8273670cbc81aa066691d04/header.jpg?t=1768485580",
-   "at": "2026-11-11",
+   "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2075100/15746f18ee2e3437e8273670cbc81aa066691d04/header.jpg?t=1796915901",
+   "at": "2026-12-11",
    "pos": 501,
    "total": 773,
    "reviewsAt": "2026-10-12"
@@ -39076,7 +39103,7 @@
     5
    ],
    "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2085000/header.jpg?t=1777014005",
-   "at": "2026-11-11",
+   "at": "2026-12-11",
    "pos": 291,
    "total": 381,
    "reviewsAt": "2026-10-11"
@@ -39236,6 +39263,14 @@
    "pos": 21,
    "total": 24,
    "reviewsAt": "2026-10-15"
+  },
+  "2090630": {
+   "name": "PLANETOIDS",
+   "type": "game",
+   "age": 0,
+   "descriptors": [],
+   "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2090630/header.jpg?t=1703336172",
+   "at": "2026-12-11"
   },
   "2090980": {
    "name": "Ninja or Die: Shadow of the Sun",
@@ -39950,7 +39985,7 @@
    "age": 0,
    "descriptors": [],
    "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2125090/header.jpg?t=1722245260",
-   "at": "2026-11-11",
+   "at": "2026-12-11",
    "pos": 209,
    "total": 359,
    "reviewsAt": "2026-10-11"
@@ -40132,8 +40167,8 @@
    "type": "game",
    "age": 0,
    "descriptors": [],
-   "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2138090/header.jpg?t=1781066115",
-   "at": "2026-10-11",
+   "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2138090/header.jpg?t=1793761032",
+   "at": "2026-12-11",
    "pos": 370,
    "total": 414,
    "reviewsAt": "2026-10-11"
@@ -40155,7 +40190,7 @@
    "age": 0,
    "descriptors": [],
    "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2138610/header.jpg?t=1760582673",
-   "at": "2026-11-11"
+   "at": "2026-12-11"
   },
   "2138710": {
    "name": "Sifu",
@@ -40166,7 +40201,7 @@
     5
    ],
    "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2138710/header.jpg?t=1782742326",
-   "at": "2026-10-16",
+   "at": "2026-12-11",
    "pos": 26899,
    "total": 29306,
    "reviewsAt": "2026-10-16"
@@ -40244,7 +40279,7 @@
    "age": 0,
    "descriptors": [],
    "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2140650/header.jpg?t=1787167574",
-   "at": "2026-11-11",
+   "at": "2026-12-11",
    "pos": 312,
    "total": 438,
    "reviewsAt": "2026-10-11"
@@ -40535,7 +40570,7 @@
     5
    ],
    "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2161700/header.jpg?t=1764776430",
-   "at": "2026-11-11"
+   "at": "2026-12-11"
   },
   "2162800": {
    "name": "shapez 2 - Factory",
@@ -40675,7 +40710,7 @@
     5
    ],
    "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2168530/header.jpg?t=1686186193",
-   "at": "2026-10-23"
+   "at": "2026-12-11"
   },
   "2169570": {
    "name": "The Lost Legends of Redwall™: The Scout Anthology",
@@ -40687,6 +40722,14 @@
    "pos": 47,
    "total": 54,
    "reviewsAt": "2026-10-12"
+  },
+  "2169930": {
+   "name": "R-Type Tactics I • II Cosmos",
+   "type": "game",
+   "age": 10,
+   "descriptors": [],
+   "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2169930/599653ff4961bcab9317c1e8452bb8ad7c9a32af/header.jpg?t=1794513612",
+   "at": "2026-12-11"
   },
   "2170370": {
    "name": "SPY×ANYA: Operation Memories",
@@ -40809,15 +40852,15 @@
     5
    ],
    "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2175540/header.jpg?t=1775105751",
-   "at": "2026-10-11"
+   "at": "2026-12-11"
   },
   "2176130": {
    "name": "Tower! Simulator 3",
    "type": "game",
    "age": 0,
    "descriptors": [],
-   "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2176130/header.jpg?t=1792675238",
-   "at": "2026-11-11",
+   "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2176130/header.jpg?t=1794427563",
+   "at": "2026-12-11",
    "pos": 779,
    "total": 1151,
    "reviewsAt": "2026-10-12"
@@ -40885,8 +40928,8 @@
     2,
     5
    ],
-   "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2183900/header.jpg?t=1790874369",
-   "at": "2026-11-11",
+   "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2183900/header.jpg?t=1796377677",
+   "at": "2026-12-11",
    "pos": 192759,
    "total": 229454,
    "reviewsAt": "2026-10-11"
@@ -41494,7 +41537,7 @@
    "age": 0,
    "descriptors": [],
    "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2224740/header.jpg?t=1746025480",
-   "at": "2026-10-18",
+   "at": "2026-12-11",
    "pos": 158,
    "total": 266,
    "reviewsAt": "2026-10-18"
@@ -41727,7 +41770,7 @@
    "age": 0,
    "descriptors": [],
    "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2238430/header.jpg?t=1695279689",
-   "at": "2026-10-11",
+   "at": "2026-12-11",
    "pos": 14,
    "total": 22,
    "reviewsAt": "2026-10-11"
@@ -41738,7 +41781,7 @@
    "age": 0,
    "descriptors": [],
    "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2238900/header.jpg?t=1782353780",
-   "at": "2026-11-11",
+   "at": "2026-12-11",
    "pos": 3760,
    "total": 4040,
    "reviewsAt": "2026-10-11"
@@ -41869,7 +41912,7 @@
    "age": 0,
    "descriptors": [],
    "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2244150/header.jpg?t=1749465644",
-   "at": "2026-10-11",
+   "at": "2026-12-11",
    "pos": 28,
    "total": 35,
    "reviewsAt": "2026-10-11"
@@ -41997,7 +42040,7 @@
     5
    ],
    "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2254740/header.jpg?t=1763531030",
-   "at": "2026-11-11"
+   "at": "2026-12-11"
   },
   "2259260": {
    "name": "Tyrant's Realm",
@@ -42041,7 +42084,7 @@
    "age": 0,
    "descriptors": [],
    "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2264340/554730959056bd84cafab028b060df929640600b/header.jpg?t=1787216481",
-   "at": "2026-10-12"
+   "at": "2026-12-11"
   },
   "2265760": {
    "name": "Chosun Zombie Defense",
@@ -42395,8 +42438,8 @@
    "type": "game",
    "age": 0,
    "descriptors": [],
-   "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2290180/67fdaa60403fcb99374576f41d2e46707beed80d/header_alt_assets_4.jpg?t=1791385214",
-   "at": "2026-10-17",
+   "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2290180/5427bea5b9a92b69a446b70af45e52a0f6919826/header_alt_assets_6.jpg?t=1796892686",
+   "at": "2026-12-11",
    "pos": 27433,
    "total": 33464,
    "reviewsAt": "2026-10-17"
@@ -42423,7 +42466,7 @@
     5
    ],
    "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2291060/header.jpg?t=1782115538",
-   "at": "2026-11-11",
+   "at": "2026-12-11",
    "pos": 5100,
    "total": 7289,
    "reviewsAt": "2026-10-11"
@@ -42563,7 +42606,7 @@
     5
    ],
    "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2300120/fa89a77d18796ccbc571f178b67f348b671b529d/header.jpg?t=1790864733",
-   "at": "2026-11-11"
+   "at": "2026-12-11"
   },
   "2300320": {
    "name": "Farming Simulator 25",
@@ -42977,8 +43020,8 @@
     2,
     5
    ],
-   "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2328240/header.jpg?t=1695799825",
-   "at": "2026-11-11",
+   "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2328240/header.jpg?t=1796804556",
+   "at": "2026-12-11",
    "pos": 36,
    "total": 44,
    "reviewsAt": "2026-10-12"
@@ -43085,7 +43128,7 @@
    "age": 0,
    "descriptors": [],
    "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2334590/header.jpg?t=1793092285",
-   "at": "2026-11-11",
+   "at": "2026-12-11",
    "pos": 0,
    "total": 0,
    "reviewsAt": "2026-10-11"
@@ -43129,7 +43172,7 @@
    "age": 0,
    "descriptors": [],
    "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2337630/header.jpg?t=1746778571",
-   "at": "2026-11-11",
+   "at": "2026-12-11",
    "pos": 197,
    "total": 446,
    "reviewsAt": "2026-10-11"
@@ -43164,7 +43207,7 @@
    "age": 0,
    "descriptors": [],
    "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2338140/5bd35e2bb9f52ee6162da279fb7e1da0bf515b69/header.jpg?t=1786481577",
-   "at": "2026-11-11",
+   "at": "2026-12-11",
    "pos": 966,
    "total": 1113,
    "reviewsAt": "2026-10-11"
@@ -43272,6 +43315,14 @@
    "total": 28,
    "reviewsAt": "2026-10-16"
   },
+  "2343740": {
+   "name": "Pickleball Smash",
+   "type": "game",
+   "age": 0,
+   "descriptors": [],
+   "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2343740/header.jpg?t=1746026559",
+   "at": "2026-12-11"
+  },
   "2343850": {
    "name": "Martian Panic",
    "type": "game",
@@ -43350,8 +43401,8 @@
    "type": "game",
    "age": 0,
    "descriptors": [],
-   "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2347080/c6c09a8eb1a0fac5ac8e0d2ea0a228c8303d8967/header.jpg?t=1791408197",
-   "at": "2026-10-12",
+   "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2347080/c6c09a8eb1a0fac5ac8e0d2ea0a228c8303d8967/header.jpg?t=1792089974",
+   "at": "2026-12-11",
    "pos": 709,
    "total": 987,
    "reviewsAt": "2026-10-12"
@@ -43409,7 +43460,7 @@
     5
    ],
    "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2349140/header.jpg?t=1792078885",
-   "at": "2026-11-11"
+   "at": "2026-12-11"
   },
   "2349350": {
    "name": "Knockout 2: Wrath of the Karen",
@@ -43531,7 +43582,7 @@
     5
    ],
    "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2357400/header.jpg?t=1776730543",
-   "at": "2026-11-11"
+   "at": "2026-12-11"
   },
   "2358420": {
    "name": "Madhouse Madness: Streamer's Fate",
@@ -43567,7 +43618,7 @@
     5
    ],
    "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2358720/header.jpg?t=1760601605",
-   "at": "2026-11-11",
+   "at": "2026-12-11",
    "pos": 1170935,
    "total": 1213653,
    "reviewsAt": "2026-10-11"
@@ -43715,7 +43766,7 @@
    "age": 0,
    "descriptors": [],
    "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2370170/header.jpg?t=1782116115",
-   "at": "2026-11-11",
+   "at": "2026-12-11",
    "pos": 215,
    "total": 241,
    "reviewsAt": "2026-10-11"
@@ -43912,7 +43963,7 @@
    "age": 0,
    "descriptors": [],
    "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2384580/header.jpg?t=1790733210",
-   "at": "2026-10-11",
+   "at": "2026-12-11",
    "pos": 28380,
    "total": 30454,
    "reviewsAt": "2026-10-11"
@@ -44368,8 +44419,8 @@
    "type": "game",
    "age": 0,
    "descriptors": [],
-   "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2414270/60848b3f16ca1c6ab1dadf7ede3b8aa69524fc51/header.jpg?t=1794333202",
-   "at": "2026-11-11",
+   "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2414270/60848b3f16ca1c6ab1dadf7ede3b8aa69524fc51/header.jpg?t=1796320289",
+   "at": "2026-12-11",
    "pos": 2075,
    "total": 2313,
    "reviewsAt": "2026-10-12"
@@ -44434,7 +44485,7 @@
    "age": 0,
    "descriptors": [],
    "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2418000/header.jpg?t=1756298736",
-   "at": "2026-11-11",
+   "at": "2026-12-11",
    "pos": 122,
    "total": 152,
    "reviewsAt": "2026-10-11"
@@ -45353,7 +45404,7 @@
    "age": 0,
    "descriptors": [],
    "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2468400/header.jpg?t=1746026003",
-   "at": "2026-11-11",
+   "at": "2026-12-11",
    "pos": 20,
    "total": 27,
    "reviewsAt": "2026-10-11"
@@ -45715,7 +45766,7 @@
    "age": 0,
    "descriptors": [],
    "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2490990/header.jpg?t=1775807904",
-   "at": "2026-11-11",
+   "at": "2026-12-11",
    "pos": 2145,
    "total": 2761,
    "reviewsAt": "2026-10-11"
@@ -46789,7 +46840,7 @@
    "age": 0,
    "descriptors": [],
    "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2549780/header.jpg?t=1746026709",
-   "at": "2026-10-11",
+   "at": "2026-12-11",
    "pos": 61,
    "total": 83,
    "reviewsAt": "2026-10-11"
@@ -46800,7 +46851,7 @@
    "age": 0,
    "descriptors": [],
    "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2551110/header.jpg?t=1756298318",
-   "at": "2026-11-11",
+   "at": "2026-12-11",
    "pos": 89,
    "total": 104,
    "reviewsAt": "2026-10-11"
@@ -47828,7 +47879,7 @@
    "age": 0,
    "descriptors": [],
    "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2634890/header.jpg?t=1745452970",
-   "at": "2026-10-22",
+   "at": "2026-12-11",
    "pos": 2394,
    "total": 2543,
    "reviewsAt": "2026-10-22"
@@ -48306,13 +48357,21 @@
    "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2676000/header.jpg?t=1756297948",
    "at": "2026-11-11"
   },
+  "2676410": {
+   "name": "Miraculous - Paris Under Siege",
+   "type": "game",
+   "age": 0,
+   "descriptors": [],
+   "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2676410/header.jpg?t=1746026162",
+   "at": "2026-12-11"
+  },
   "2677660": {
    "name": "Indiana Jones and the Great Circle",
    "type": "game",
    "age": 0,
    "descriptors": [],
    "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2677660/151ae5a881f05ef630defef85d99b38146b7055c/header.jpg?t=1778168392",
-   "at": "2026-10-16",
+   "at": "2026-12-11",
    "pos": 18882,
    "total": 20960,
    "reviewsAt": "2026-10-16"
@@ -48381,7 +48440,7 @@
     5
    ],
    "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2680010/header.jpg?t=1776936760",
-   "at": "2026-11-11",
+   "at": "2026-12-11",
    "pos": 28082,
    "total": 32916,
    "reviewsAt": "2026-10-12"
@@ -48741,8 +48800,8 @@
    "type": "game",
    "age": 0,
    "descriptors": [],
-   "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2701660/header.jpg?t=1785184720",
-   "at": "2026-11-11",
+   "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2701660/header.jpg?t=1796315445",
+   "at": "2026-12-11",
    "pos": 3904,
    "total": 5035,
    "reviewsAt": "2026-10-11"
@@ -49669,6 +49728,14 @@
    "total": 35,
    "reviewsAt": "2026-10-12"
   },
+  "2793950": {
+   "name": "Totally Spies! - Cyber Mission",
+   "type": "game",
+   "age": 0,
+   "descriptors": [],
+   "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2793950/header.jpg?t=1736504030",
+   "at": "2026-12-11"
+  },
   "2795090": {
    "name": "MR FARMBOY",
    "type": "game",
@@ -49820,7 +49887,7 @@
    "age": 0,
    "descriptors": [],
    "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2806640/header.jpg?t=1778598180",
-   "at": "2026-10-16",
+   "at": "2026-12-11",
    "pos": 1133,
    "total": 1253,
    "reviewsAt": "2026-10-16"
@@ -49841,7 +49908,7 @@
    "age": 0,
    "descriptors": [],
    "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2807360/header.jpg?t=1707772786",
-   "at": "2026-10-11",
+   "at": "2026-12-11",
    "pos": 8,
    "total": 16,
    "reviewsAt": "2026-10-11"
@@ -50011,7 +50078,7 @@
     5
    ],
    "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2821610/229f5bb97d16bdf1af96ac5436f70aa4215ed69d/header.jpg?t=1789052838",
-   "at": "2026-11-11"
+   "at": "2026-12-11"
   },
   "2821930": {
    "name": "Rise Eterna 2",
@@ -50337,7 +50404,7 @@
     5
    ],
    "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2838360/header.jpg?t=1792082624",
-   "at": "2026-11-11"
+   "at": "2026-12-11"
   },
   "2838940": {
    "name": "神魔决之江湖行",
@@ -50587,7 +50654,7 @@
    "age": 0,
    "descriptors": [],
    "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2861860/header.jpg?t=1711231352",
-   "at": "2026-11-11",
+   "at": "2026-12-11",
    "pos": 10,
    "total": 15,
    "reviewsAt": "2026-10-12"
@@ -50641,7 +50708,7 @@
    "age": 0,
    "descriptors": [],
    "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2864560/header.jpg?t=1771027230",
-   "at": "2026-11-11",
+   "at": "2026-12-11",
    "pos": 3291,
    "total": 3723,
    "reviewsAt": "2026-10-12"
@@ -51888,7 +51955,7 @@
    "age": 0,
    "descriptors": [],
    "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2966320/29147965072e19c602f20a7c28d6513c1d859a35/header.jpg?t=1794191859",
-   "at": "2026-11-11",
+   "at": "2026-12-11",
    "pos": 5505,
    "total": 7196,
    "reviewsAt": "2026-10-12"
@@ -52103,8 +52170,8 @@
     2,
     5
    ],
-   "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2988580/aaceda0f5c16fce191e63f7342d07323e86a1156/header.jpg?t=1783041339",
-   "at": "2026-10-16"
+   "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2988580/aaceda0f5c16fce191e63f7342d07323e86a1156/header.jpg?t=1796919991",
+   "at": "2026-12-11"
   },
   "2989230": {
    "name": "Space intruders alliance",
@@ -52467,7 +52534,7 @@
     5
    ],
    "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3017860/header.jpg?t=1793834110",
-   "at": "2026-11-11",
+   "at": "2026-12-11",
    "pos": 41250,
    "total": 46609,
    "reviewsAt": "2026-10-11"
@@ -52566,7 +52633,7 @@
     5
    ],
    "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3026310/header.jpg?t=1792144849",
-   "at": "2026-11-11"
+   "at": "2026-12-11"
   },
   "3026770": {
    "name": "Hunt Me",
@@ -53023,6 +53090,14 @@
    "descriptors": [],
    "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3077340/header.jpg?t=1724721286",
    "at": "2026-10-13"
+  },
+  "3077390": {
+   "name": "MotoGP™25",
+   "type": "game",
+   "age": 0,
+   "descriptors": [],
+   "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3077390/header.jpg?t=1753692631",
+   "at": "2026-12-11"
   },
   "3078590": {
    "name": "Gensei Suikoden Plus",
@@ -53875,7 +53950,7 @@
    "age": 0,
    "descriptors": [],
    "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3170350/075f9e5f483d629b0e1525d5c1ebcf55f7cbe787/header.jpg?t=1790777144",
-   "at": "2026-11-11",
+   "at": "2026-12-11",
    "pos": 162,
    "total": 164,
    "reviewsAt": "2026-10-12"
@@ -56687,8 +56762,8 @@
    "type": "game",
    "age": 0,
    "descriptors": [],
-   "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3472040/f7e126add75c3b09779b44cd349be93d31b0a80b/header.jpg?t=1786115051",
-   "at": "2026-11-11"
+   "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3472040/f7e126add75c3b09779b44cd349be93d31b0a80b/header.jpg?t=1796237519",
+   "at": "2026-12-11"
   },
   "3473610": {
    "name": "Bridge Constructor Studio",
@@ -58102,7 +58177,7 @@
     5
    ],
    "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3696410/2f51c71984e8968695a75f0fe81731bec606c7db/header.jpg?t=1782115434",
-   "at": "2026-11-11",
+   "at": "2026-12-11",
    "pos": 166,
    "total": 240,
    "reviewsAt": "2026-10-12"
@@ -59319,7 +59394,7 @@
     5
    ],
    "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3934250/249570c99b6528f64c49459f96311d4404667bca/header.jpg?t=1794364512",
-   "at": "2026-11-11",
+   "at": "2026-12-11",
    "pos": 784,
    "total": 853,
    "reviewsAt": "2026-10-12"
@@ -59709,7 +59784,7 @@
    "age": 0,
    "descriptors": [],
    "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4012810/07418d40a3fdd2f403bfa506f50051f4254fa02a/header.jpg?t=1793263257",
-   "at": "2026-11-11",
+   "at": "2026-12-11",
    "pos": 1017,
    "total": 1126,
    "reviewsAt": "2026-10-12"
@@ -59755,7 +59830,7 @@
    "age": 0,
    "descriptors": [],
    "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4021780/414ca27a13435d96ec1f22d28cb81db7fe2ece77/header.jpg?t=1790422379",
-   "at": "2026-10-12",
+   "at": "2026-12-11",
    "pos": 157,
    "total": 331,
    "reviewsAt": "2026-10-12"
@@ -60530,7 +60605,7 @@
     5
    ],
    "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4225980/4d0a1769f70fbdd8d1d84d0ce06c21bb5c2d0790/header.jpg?t=1790979567",
-   "at": "2026-11-11",
+   "at": "2026-12-11",
    "pos": 2934,
    "total": 3025,
    "reviewsAt": "2026-10-12"
@@ -62295,6 +62370,14 @@
    "pos": 14,
    "total": 14,
    "reviewsAt": "2026-10-18"
+  },
+  "5218850": {
+   "name": "Geo-Political Simulator 2027 Edition",
+   "type": "game",
+   "age": 0,
+   "descriptors": [],
+   "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5218850/a8095c66d0251bb59feae559106c90d444cbd817/header.jpg?t=1796032062",
+   "at": "2026-12-11"
   },
   "5342930": {
    "name": "Dementium II",
