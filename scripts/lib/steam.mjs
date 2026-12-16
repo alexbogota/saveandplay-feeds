@@ -1,7 +1,8 @@
 // Steam lookups for the Kinguin deals: current price (many games per request), game info, review score.
 // Only public Steam store pages are used, politely: one request at a time, at least `pauseMs` apart.
 // Prices are never cached (they must be today's). Game info and reviews are remembered in data/steam-cache.json.
-// For tests the address can be replaced: STEAM_ORIGIN, STEAM_PAUSE_MS.
+// Reviews come from the store's public API (api.steampowered.com, no key), the rest from the store's public pages.
+// For tests the addresses can be replaced: STEAM_ORIGIN, STEAM_API_ORIGIN, STEAM_PAUSE_MS.
 
 import { readFile, writeFile } from 'node:fs/promises';
 
@@ -10,6 +11,7 @@ const today = () => new Date().toISOString().slice(0, 10);
 
 export async function createSteam({ cachePath = 'data/steam-cache.json', detailsDays = 30, reviewsDays = 14 } = {}) {
   const origin = process.env.STEAM_ORIGIN ?? 'https://store.steampowered.com';
+  const apiOrigin = process.env.STEAM_API_ORIGIN ?? 'https://api.steampowered.com';
   const pauseMs = Number(process.env.STEAM_PAUSE_MS ?? 1500);
   let cache = { apps: {} };
   try { cache = JSON.parse(await readFile(cachePath, 'utf8')); } catch {}
@@ -18,14 +20,14 @@ export async function createSteam({ cachePath = 'data/steam-cache.json', details
   let last = 0;
   const stats = { requests: 0, failed: 0 };
 
-  async function getJson(path) {
+  async function getJson(path, base = origin) {
     for (let attempt = 1; attempt <= 4; attempt++) {
       const wait = last + pauseMs - Date.now();
       if (wait > 0) await sleep(wait);
       last = Date.now();
       stats.requests++;
       try {
-        const res = await fetch(`${origin}${path}`, { headers: { 'user-agent': 'saveandplay-feeds' }, signal: AbortSignal.timeout(30000) });
+        const res = await fetch(`${base}${path}`, { headers: { 'user-agent': 'saveandplay-feeds' }, signal: AbortSignal.timeout(30000) });
         if (res.ok) return await res.json();
         if (res.status === 429) await sleep(30000 * attempt); // Steam asks us to slow down
         else if (res.status >= 400 && res.status < 500) break; // this request will never work: do not repeat it
@@ -78,15 +80,43 @@ export async function createSteam({ cachePath = 'data/steam-cache.json', details
     return cache.apps[appid];
   }
 
+  // Review score (number of reviews, % positive, all languages) of many apps, `batch` per request, into the cache.
+  // Since about November 2026 the old address /appreviews/<id>?json=1 sends every request to the store's front page,
+  // so every game failed and the runs hit the 60-minute limit with 0 games (found 16 Dec 2026). Now we ask the store's
+  // own API, IStoreBrowseService/GetItems (public, no key, many apps at once). For tests: STEAM_API_ORIGIN.
+  const reviewsPath = (ids) =>
+    '/IStoreBrowseService/GetItems/v1/?input_json=' +
+    encodeURIComponent(JSON.stringify({ ids: ids.map((a) => ({ appid: Number(a) })), context: { language: 'english', country_code: 'US', steam_realm: 1 }, data_request: { include_reviews: true } }));
+  const knownReviews = (appid) => cache.apps[appid]?.total !== undefined && fresh(cache.apps[appid].reviewsAt, reviewsDays);
+
+  async function reviewsMany(ids, batch = 100) {
+    const need = [...new Set(ids.map(String))].filter((id) => !knownReviews(id));
+    for (let i = 0; i < need.length; i += batch) {
+      let items = [];
+      try {
+        items = (await getJson(reviewsPath(need.slice(i, i + batch)), apiOrigin))?.response?.store_items ?? [];
+      } catch {
+        continue; // these apps stay unknown; reviews() asks again one by one
+      }
+      for (const it of items) {
+        if (!it?.id) continue;
+        if (it.success !== 1) { // Steam does not know or sell this app in the US store: counts as no reviews, not asked again
+          cache.apps[it.id] = { ...cache.apps[it.id], pos: 0, total: 0, pct: 0, reviewsAt: today() };
+          continue;
+        }
+        const s = it.reviews?.summary_filtered;
+        const total = Number(s?.review_count) || 0;
+        const pct = Number(s?.percent_positive) || 0;
+        cache.apps[it.id] = { ...cache.apps[it.id], pos: Math.round((total * pct) / 100), total, pct, reviewsAt: today() };
+      }
+    }
+  }
+
   async function reviews(appid) {
-    const c = cache.apps[appid];
-    if (c?.total !== undefined && fresh(c.reviewsAt, reviewsDays)) return c;
-    const q = (await getJson(`/appreviews/${appid}?json=1&language=all&purchase_type=all&num_per_page=0`))?.query_summary;
-    if (!q || !c) return c;
-    Object.assign(c, { pos: q.total_positive, total: q.total_reviews, reviewsAt: today() });
-    return c;
+    if (!knownReviews(appid)) await reviewsMany([appid]);
+    return cache.apps[appid];
   }
 
   const save = () => writeFile(cachePath, JSON.stringify(cache, null, 1) + '\n');
-  return { prices, details, reviews, save, stats };
+  return { prices, details, reviews, reviewsMany, save, stats };
 }

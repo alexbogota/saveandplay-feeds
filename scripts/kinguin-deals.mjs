@@ -113,7 +113,11 @@ for (const id of ids) {
 cheaper.sort((a, b) => b.steamPrice - a.steamPrice || b.savingsPct - a.savingsPct);
 
 // ---------- stage 3: quality ----------
-const stage3 = { looked: 0, notAGame: 0, otherEdition: 0, adult: 0, fewReviews: 0, lowScore: 0, steamError: 0, accepted: 0 };
+// Reviews first: Steam answers them for 100 games per request, while the game info below costs one request per game,
+// so the request budget is spent only on games that are well known and well rated (16 Dec 2026).
+console.log(`Asking Steam for the reviews of ${cheaper.length} games …`);
+await steam.reviewsMany(cheaper.map((c) => c.steamId));
+const stage3 = { looked: 0, fewReviews: 0, lowScore: 0, notAGame: 0, otherEdition: 0, adult: 0, steamError: 0, accepted: 0 };
 const requestsBefore = steam.stats.requests;
 let stoppedByBudget = false;
 const deals = [];
@@ -121,15 +125,15 @@ for (const c of cheaper) {
   if (steam.stats.requests - requestsBefore >= rules.maxSteamRequests) { stoppedByBudget = true; break; }
   stage3.looked++;
   try {
+    const rev = await steam.reviews(c.steamId);
+    const total = rev?.total ?? 0;
+    const pct = rev?.pct ?? (total ? Math.round((100 * rev.pos) / total) : 0);
+    if (total < rules.minReviews) { stage3.fewReviews++; continue; }
+    if (pct < rules.minPositive) { stage3.lowScore++; continue; }
     const app = await steam.details(c.steamId);
     if (!app || app.type !== 'game') { stage3.notAGame++; continue; }
     if (!sameProduct(c.name, app.name)) { stage3.otherEdition++; continue; }
     if (app.descriptors?.some((x) => rules.adultFlags.includes(x))) { stage3.adult++; continue; }
-    const rev = await steam.reviews(c.steamId);
-    const total = rev?.total ?? 0;
-    const pct = total ? Math.round((100 * rev.pos) / total) : 0;
-    if (total < rules.minReviews) { stage3.fewReviews++; continue; }
-    if (pct < rules.minPositive) { stage3.lowScore++; continue; }
     stage3.accepted++;
     deals.push({
       steamId: Number(c.steamId),
