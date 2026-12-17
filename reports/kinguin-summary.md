@@ -1,76 +1,76 @@
-# Kinguin deals, 2026-12-16
+# Kinguin deals, 2026-12-17
 
-Games written to data/kinguin.json: **40**. Feed: 25777 products, 34.6 MB, 37 s. Steam requests: 316 (failed: 0).
+Games written to data/kinguin.json: **40**. Feed: 147145 products, 205.7 MB, 243 s. Steam requests: 1030 (failed: 0).
 
 | Step | Count |
 |---|---|
-| feed: feedProducts | 25777 |
-| feed: available | 25777 |
-| feed: gameCategory | 14224 |
-| feed: rightPlatform | 11880 |
-| feed: instantDelivery | 11829 |
-| feed: inStock | 11829 |
-| feed: regionFree | 9237 |
-| feed: noCountryLimits | 9237 |
-| feed: steamApp | 8536 |
-| feed: nameOk | 8061 |
-| feed: priceInRange | 2779 |
-| feed: uniqueGames | 2720 |
-| steam price: asked | 2720 |
-| steam price: noSteamPrice | 581 |
+| feed: feedProducts | 147145 |
+| feed: available | 147145 |
+| feed: gameCategory | 66836 |
+| feed: rightPlatform | 50756 |
+| feed: instantDelivery | 50439 |
+| feed: inStock | 50439 |
+| feed: regionFree | 35507 |
+| feed: noCountryLimits | 35498 |
+| feed: steamApp | 32899 |
+| feed: nameOk | 31112 |
+| feed: priceInRange | 13194 |
+| feed: uniqueGames | 12586 |
+| steam price: asked | 12586 |
+| steam price: noSteamPrice | 1668 |
 | steam price: steamUnknown | 0 |
-| steam price: steamTooCheap | 593 |
-| steam price: notCheaperEnough | 296 |
-| steam price: tooGoodToBeTrue | 85 |
-| steam price: passed | 1165 |
-| quality: looked | 1165 |
-| quality: fewReviews | 652 |
-| quality: lowScore | 161 |
+| steam price: steamTooCheap | 3162 |
+| steam price: notCheaperEnough | 2194 |
+| steam price: tooGoodToBeTrue | 232 |
+| steam price: passed | 5330 |
+| quality: looked | 5330 |
+| quality: fewReviews | 3527 |
+| quality: lowScore | 540 |
 | quality: notAGame | 1 |
-| quality: otherEdition | 44 |
-| quality: adult | 23 |
+| quality: otherEdition | 163 |
+| quality: adult | 81 |
 | quality: steamError | 0 |
-| quality: accepted | 284 |
+| quality: accepted | 1018 |
 
 | Game | Kinguin | Steam now | Cheaper | Reviews |
 |---|---|---|---|---|
-| Euro Truck Simulator 2 | $9.90 | $19.99 | 50% | 97% of 773967 |
-| Hollow Knight | $9.51 | $14.99 | 37% | 96% of 513965 |
-| Don't Starve Together | $9.92 | $14.99 | 34% | 94% of 383676 |
-| No Man's Sky | $15.87 | $59.99 | 74% | 84% of 325043 |
-| ULTRAKILL | $7.40 | $29.99 | 75% | 97% of 222817 |
+| Black Myth: Wukong | $37.93 | $59.99 | 37% | 96% of 886622 |
+| Euro Truck Simulator 2 | $9.81 | $19.99 | 51% | 97% of 773967 |
+| Hollow Knight | $9.00 | $14.99 | 40% | 96% of 513965 |
+| Valheim | $20.08 | $29.99 | 33% | 93% of 504246 |
+| PAYDAY 2 | $3.96 | $9.99 | 60% | 89% of 447442 |
+| Don't Starve Together | $10.50 | $14.99 | 30% | 94% of 383676 |
+| Project Zomboid | $17.61 | $24.99 | 30% | 94% of 383445 |
+| Subnautica | $7.19 | $29.99 | 76% | 97% of 345643 |
+| No Man's Sky | $15.73 | $59.99 | 74% | 84% of 325043 |
+| Fallout 4 | $5.08 | $19.99 | 75% | 81% of 293292 |
+| 7 Days to Die | $15.60 | $24.74 | 37% | 87% of 277019 |
+| Arma 3 | $10.92 | $29.99 | 64% | 90% of 230419 |
+| ULTRAKILL | $7.22 | $29.99 | 76% | 97% of 222817 |
+| Borderlands 2 | $3.21 | $19.99 | 84% | 89% of 211402 |
+| Cuphead | $9.93 | $19.99 | 50% | 96% of 202923 |
+| DOOM Eternal | $5.79 | $29.99 | 81% | 91% of 188444 |
+| Squad | $14.12 | $39.99 | 65% | 82% of 183481 |
+| Warhammer 40,000: Space Marine 2 | $14.62 | $59.99 | 76% | 84% of 179118 |
 | Tomb Raider Game of the Year | $3.14 | $19.99 | 84% | 95% of 176839 |
-| Dead Cells | $5.25 | $12.49 | 58% | 97% of 158190 |
-| Black Mesa | $8.82 | $19.99 | 56% | 94% of 136671 |
-| Enshrouded | $25.22 | $39.99 | 37% | 86% of 108338 |
-| Just Cause™ 3 | $3.34 | $19.99 | 83% | 85% of 104984 |
-| Subnautica: Below Zero | $5.67 | $29.99 | 81% | 90% of 100077 |
-| Noita | $7.48 | $19.99 | 63% | 95% of 82448 |
-| Planet Zoo | $7.11 | $11.24 | 37% | 90% of 81930 |
-| Enter the Gungeon | $4.15 | $14.99 | 72% | 95% of 79893 |
-| Age of Empires IV: Anniversary Edition | $22.23 | $39.99 | 44% | 85% of 74034 |
-| DEVOUR | $5.13 | $9.99 | 49% | 90% of 69233 |
-| Barotrauma | $12.81 | $34.99 | 63% | 93% of 64132 |
-| Ori and the Blind Forest: Definitive Edition | $4.69 | $19.99 | 77% | 94% of 64011 |
-| Total War: THREE KINGDOMS | $9.36 | $39.99 | 77% | 82% of 63628 |
-| Lies of P | $21.10 | $59.99 | 65% | 91% of 60405 |
-| The Henry Stickmin Collection | $7.24 | $14.99 | 52% | 98% of 56992 |
-| PowerWash Simulator | $11.77 | $24.99 | 53% | 96% of 51242 |
-| Broforce | $3.23 | $14.99 | 78% | 96% of 49719 |
-| Volcano Princess | $4.83 | $10.99 | 56% | 97% of 45608 |
-| FINAL FANTASY XV WINDOWS EDITION | $10.57 | $34.99 | 70% | 83% of 45595 |
-| Dishonored 2 | $4.45 | $29.99 | 85% | 90% of 43413 |
-| Farming Simulator 25 | $16.52 | $24.99 | 34% | 88% of 43206 |
-| SANABI | $5.45 | $14.99 | 64% | 97% of 42597 |
-| Granblue Fantasy: Relink | $24.76 | $39.99 | 38% | 89% of 41746 |
-| Ultimate Chicken Horse | $6.06 | $14.99 | 60% | 95% of 41476 |
-| Jurassic World Evolution 2 | $5.72 | $14.99 | 62% | 90% of 40012 |
-| The Walking Dead: The Telltale Definitive Series | $8.72 | $49.99 | 83% | 96% of 39501 |
-| Ryse: Son of Rome | $3.94 | $9.99 | 61% | 87% of 38837 |
-| Banished | $6.20 | $19.99 | 69% | 90% of 38024 |
-| Forager | $4.73 | $19.99 | 76% | 89% of 35789 |
-| CARRION | $4.06 | $19.99 | 80% | 94% of 34256 |
-| Rivals of Aether | $7.02 | $29.99 | 77% | 96% of 33597 |
-| Starship Troopers: Extermination | $5.02 | $29.99 | 83% | 80% of 30020 |
-| STAR WARS™ Knights of the Old Republic™ | $4.00 | $9.99 | 60% | 90% of 28836 |
-| Total War: MEDIEVAL II – Definitive Edition | $4.34 | $19.99 | 78% | 95% of 27740 |
+| American Truck Simulator | $8.81 | $19.99 | 56% | 96% of 169249 |
+| Balatro | $9.88 | $14.99 | 34% | 97% of 164309 |
+| Dead Cells | $5.24 | $12.49 | 58% | 97% of 158190 |
+| Ori and the Will of the Wisps | $6.59 | $29.99 | 78% | 96% of 144767 |
+| Stellaris | $11.14 | $49.99 | 78% | 85% of 141136 |
+| Oxygen Not Included | $9.66 | $24.99 | 61% | 96% of 138288 |
+| Kerbal Space Program | $6.57 | $39.99 | 84% | 95% of 123047 |
+| Cult of the Lamb | $13.89 | $24.99 | 44% | 95% of 115426 |
+| Enshrouded | $25.13 | $39.99 | 37% | 86% of 108338 |
+| Just Cause™ 3 | $3.33 | $19.99 | 83% | 85% of 104984 |
+| Insurgency: Sandstorm | $6.71 | $29.99 | 78% | 85% of 104724 |
+| Kenshi | $7.30 | $29.99 | 76% | 95% of 100264 |
+| Subnautica: Below Zero | $5.65 | $29.99 | 81% | 90% of 100077 |
+| Grim Dawn | $11.17 | $24.99 | 55% | 93% of 94814 |
+| Outer Wilds | $9.85 | $24.99 | 61% | 95% of 92557 |
+| CarX Drift Racing Online | $7.34 | $16.99 | 57% | 95% of 83294 |
+| Noita | $7.47 | $19.99 | 63% | 95% of 82448 |
+| Planet Zoo | $7.10 | $11.24 | 37% | 90% of 81930 |
+| Supermarket Simulator | $9.30 | $19.99 | 53% | 92% of 80454 |
+| Enter the Gungeon | $4.13 | $14.99 | 72% | 95% of 79893 |
+| Age of Empires IV: Anniversary Edition | $22.19 | $39.99 | 45% | 85% of 74034 |
