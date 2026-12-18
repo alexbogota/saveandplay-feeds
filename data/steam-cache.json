@@ -1568,7 +1568,11 @@
    "age": 0,
    "descriptors": [],
    "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/65980/header.jpg?t=1724341352",
-   "at": "2026-10-11"
+   "at": "2026-10-11",
+   "pos": 8603,
+   "total": 14103,
+   "pct": 61,
+   "reviewsAt": "2026-12-18"
   },
   "67370": {
    "name": "The Darkness II",
@@ -2361,6 +2365,20 @@
    "pos": 9192,
    "total": 9693,
    "reviewsAt": "2026-10-13"
+  },
+  "214490": {
+   "pos": 45377,
+   "total": 49323,
+   "pct": 92,
+   "reviewsAt": "2026-12-18",
+   "name": "Alien: Isolation",
+   "type": "game",
+   "age": 16,
+   "descriptors": [
+    5
+   ],
+   "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/214490/header.jpg?t=1793034411",
+   "at": "2026-12-18"
   },
   "214510": {
    "pos": 8793,
@@ -3279,11 +3297,12 @@
    "type": "game",
    "age": 0,
    "descriptors": [],
-   "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/236850/header.jpg?t=1790873960",
-   "at": "2026-10-10",
-   "pos": 117328,
-   "total": 134666,
-   "reviewsAt": "2026-10-10"
+   "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/236850/header.jpg?t=1797529943",
+   "at": "2026-12-18",
+   "pos": 79682,
+   "total": 92653,
+   "reviewsAt": "2026-12-18",
+   "pct": 86
   },
   "236970": {
    "name": "Jack Keane 2 - The Fire Within",
@@ -6206,7 +6225,11 @@
    "age": 0,
    "descriptors": [],
    "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/310031/header.jpg?t=1729181064",
-   "at": "2026-10-10"
+   "at": "2026-10-10",
+   "pos": 176,
+   "total": 351,
+   "pct": 50,
+   "reviewsAt": "2026-12-18"
   },
   "310080": {
    "name": "Hatoful Boyfriend",
@@ -7405,9 +7428,10 @@
    "descriptors": [],
    "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/337760/header.jpg?t=1790867213",
    "at": "2026-10-10",
-   "pos": 122,
-   "total": 136,
-   "reviewsAt": "2026-10-10"
+   "pos": 93,
+   "total": 107,
+   "reviewsAt": "2026-12-18",
+   "pct": 87
   },
   "337940": {
    "name": "X-note",
@@ -9203,11 +9227,12 @@
    "type": "game",
    "age": 0,
    "descriptors": [],
-   "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/386070/header.jpg?t=1782341938",
-   "at": "2026-10-12",
-   "pos": 12435,
-   "total": 14737,
-   "reviewsAt": "2026-10-12"
+   "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/386070/header.jpg?t=1797548270",
+   "at": "2026-12-18",
+   "pos": 9623,
+   "total": 11456,
+   "reviewsAt": "2026-12-18",
+   "pct": 84
   },
   "386280": {
    "name": "Vendetta - Curse of Raven's Cry",
@@ -10733,9 +10758,10 @@
    "descriptors": [],
    "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/431830/header.jpg?t=1788003582",
    "at": "2026-10-13",
-   "pos": 30,
-   "total": 42,
-   "reviewsAt": "2026-10-13"
+   "pos": 11,
+   "total": 15,
+   "reviewsAt": "2026-12-18",
+   "pct": 73
   },
   "432980": {
    "name": "INVERSUS Deluxe",
@@ -10913,9 +10939,16 @@
    "descriptors": [],
    "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/438130/header.jpg?t=1656892623",
    "at": "2026-10-11",
-   "pos": 560,
-   "total": 617,
-   "reviewsAt": "2026-10-11"
+   "pos": 327,
+   "total": 359,
+   "reviewsAt": "2026-12-18",
+   "pct": 91
+  },
+  "438940": {
+   "pos": 24,
+   "total": 27,
+   "pct": 88,
+   "reviewsAt": "2026-12-18"
   },
   "439880": {
    "pos": 17,
@@ -11126,7 +11159,11 @@
     5
    ],
    "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/446390/header.jpg?t=1782115882",
-   "at": "2026-10-11"
+   "at": "2026-10-11",
+   "pos": 730,
+   "total": 924,
+   "pct": 79,
+   "reviewsAt": "2026-12-18"
   },
   "446510": {
    "name": "Armed and Gelatinous: Couch Edition",
@@ -11326,9 +11363,10 @@
    "descriptors": [],
    "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/454120/header.jpg?t=1730718967",
    "at": "2026-10-18",
-   "pos": 3737,
-   "total": 6769,
-   "reviewsAt": "2026-10-18"
+   "pos": 3424,
+   "total": 6226,
+   "reviewsAt": "2026-12-18",
+   "pct": 55
   },
   "454250": {
    "name": "The Eyes of Ara",
@@ -11854,6 +11892,12 @@
    "pct": 76,
    "reviewsAt": "2026-12-16"
   },
+  "471200": {
+   "pos": 3,
+   "total": 3,
+   "pct": 100,
+   "reviewsAt": "2026-12-18"
+  },
   "471380": {
    "name": "Urban Pirate",
    "type": "game",
@@ -11902,10 +11946,11 @@
    "age": 0,
    "descriptors": [],
    "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/474960/header.jpg?t=1773351175",
-   "at": "2026-10-10",
-   "pos": 26736,
-   "total": 31201,
-   "reviewsAt": "2026-10-10"
+   "at": "2026-12-18",
+   "pos": 20245,
+   "total": 23541,
+   "reviewsAt": "2026-12-18",
+   "pct": 86
   },
   "477730": {
    "name": "Eador. Imperium",
@@ -12004,10 +12049,11 @@
     5
    ],
    "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/482400/header.jpg?t=1769786947",
-   "at": "2026-11-11",
-   "pos": 11826,
-   "total": 13089,
-   "reviewsAt": "2026-10-11"
+   "at": "2026-12-18",
+   "pos": 9022,
+   "total": 10024,
+   "reviewsAt": "2026-12-18",
+   "pct": 90
   },
   "482450": {
    "name": "Nitroplus Blasterz: Heroines Infinite Duel",
@@ -13406,8 +13452,12 @@
    "type": "game",
    "age": 0,
    "descriptors": [],
-   "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/538030/9ec440c60b93b812590dedd2c2b69112b9f1526c/header.jpg?t=1792743372",
-   "at": "2026-10-23"
+   "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/538030/9ec440c60b93b812590dedd2c2b69112b9f1526c/header.jpg?t=1797516445",
+   "at": "2026-12-18",
+   "pos": 4179,
+   "total": 5159,
+   "pct": 81,
+   "reviewsAt": "2026-12-18"
   },
   "538060": {
    "name": "Doodle God: 8-bit Mania - Collector's Item",
@@ -13833,6 +13883,18 @@
    "total": 106,
    "reviewsAt": "2026-12-17",
    "pct": 79
+  },
+  "550320": {
+   "pos": 5256,
+   "total": 5713,
+   "pct": 92,
+   "reviewsAt": "2026-12-18",
+   "name": "art of rally",
+   "type": "game",
+   "age": 0,
+   "descriptors": [],
+   "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/550320/header.jpg?t=1794912738",
+   "at": "2026-12-18"
   },
   "550990": {
    "name": "Viktor, a Steampunk Adventure",
@@ -14794,9 +14856,10 @@
    "descriptors": [],
    "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/582560/header.jpg?t=1667897506",
    "at": "2026-10-10",
-   "pos": 480,
-   "total": 525,
-   "reviewsAt": "2026-10-10"
+   "pos": 301,
+   "total": 327,
+   "reviewsAt": "2026-12-18",
+   "pct": 92
   },
   "583060": {
    "name": "The Cavern",
@@ -14893,6 +14956,12 @@
    "total": 972,
    "pct": 77,
    "reviewsAt": "2026-12-17"
+  },
+  "586200": {
+   "pos": 1724,
+   "total": 2428,
+   "pct": 71,
+   "reviewsAt": "2026-12-18"
   },
   "586950": {
    "name": "The Wizards - Enhanced Edition",
@@ -15942,9 +16011,10 @@
    ],
    "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/619390/header.jpg?t=1784816209",
    "at": "2026-10-10",
-   "pos": 470,
-   "total": 718,
-   "reviewsAt": "2026-10-10"
+   "pos": 332,
+   "total": 510,
+   "reviewsAt": "2026-12-18",
+   "pct": 65
   },
   "619500": {
    "name": "cyubeVR",
@@ -17012,7 +17082,11 @@
     5
    ],
    "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/668360/de523b4f1f3767b94381e4af42584b382a85a4d9/header.jpg?t=1769906825",
-   "at": "2026-12-11"
+   "at": "2026-12-11",
+   "pos": 92,
+   "total": 113,
+   "pct": 81,
+   "reviewsAt": "2026-12-18"
   },
   "668430": {
    "pos": 283,
@@ -17735,6 +17809,12 @@
    "total": 392,
    "reviewsAt": "2026-10-16"
   },
+  "697250": {
+   "pos": 16,
+   "total": 41,
+   "pct": 39,
+   "reviewsAt": "2026-12-18"
+  },
   "697660": {
    "name": "Jump Gunners",
    "type": "game",
@@ -18294,7 +18374,11 @@
     5
    ],
    "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/719040/header.jpg?t=1788467695",
-   "at": "2026-10-10"
+   "at": "2026-12-18",
+   "pos": 14645,
+   "total": 17435,
+   "pct": 84,
+   "reviewsAt": "2026-12-18"
   },
   "719320": {
    "name": "The Humans Collection",
@@ -18949,9 +19033,10 @@
    "descriptors": [],
    "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/754890/header.jpg?t=1773702134",
    "at": "2026-10-13",
-   "pos": 1179,
-   "total": 1646,
-   "reviewsAt": "2026-10-13"
+   "pos": 665,
+   "total": 923,
+   "reviewsAt": "2026-12-18",
+   "pct": 72
   },
   "755410": {
    "name": "Vengeful Rites",
@@ -19338,9 +19423,10 @@
    "descriptors": [],
    "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/774201/header.jpg?t=1736524066",
    "at": "2026-11-29",
-   "pos": 2095,
-   "total": 2508,
-   "reviewsAt": "2026-10-12"
+   "pos": 1679,
+   "total": 1999,
+   "reviewsAt": "2026-12-18",
+   "pct": 84
   },
   "774241": {
    "name": "Warhammer: Chaosbane",
@@ -19689,6 +19775,22 @@
    "total": 604,
    "reviewsAt": "2026-12-16",
    "pct": 38
+  },
+  "790820": {
+   "pos": 4966,
+   "total": 5774,
+   "pct": 86,
+   "reviewsAt": "2026-12-18",
+   "name": "Valkyria Chronicles 4 Complete Edition",
+   "type": "game",
+   "age": 0,
+   "descriptors": [
+    1,
+    2,
+    5
+   ],
+   "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/790820/header.jpg?t=1763675801",
+   "at": "2026-12-18"
   },
   "790850": {
    "name": "Undead Horde",
@@ -20675,6 +20777,12 @@
    "pct": 74,
    "reviewsAt": "2026-12-16"
   },
+  "839770": {
+   "pos": 3987,
+   "total": 5461,
+   "pct": 73,
+   "reviewsAt": "2026-12-18"
+  },
   "840010": {
    "name": "Garden Paws",
    "type": "game",
@@ -20781,11 +20889,12 @@
    "type": "game",
    "age": 0,
    "descriptors": [],
-   "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/845890/header.jpg?t=1726810180",
-   "at": "2026-10-10",
-   "pos": 1228,
-   "total": 1463,
-   "reviewsAt": "2026-10-10"
+   "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/845890/header.jpg?t=1797241539",
+   "at": "2026-12-18",
+   "pos": 1084,
+   "total": 1290,
+   "reviewsAt": "2026-12-18",
+   "pct": 84
   },
   "845970": {
    "pos": 50,
@@ -21524,9 +21633,10 @@
    "descriptors": [],
    "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/880750/header.jpg?t=1756115994",
    "at": "2026-10-20",
-   "pos": 25,
-   "total": 54,
-   "reviewsAt": "2026-10-20"
+   "pos": 16,
+   "total": 41,
+   "reviewsAt": "2026-12-18",
+   "pct": 39
   },
   "881020": {
    "pos": 37154,
@@ -22062,9 +22172,10 @@
    "descriptors": [],
    "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/908060/902720f64083b465a043d5856acff24a5c9ffd63/header.jpg?t=1779379575",
    "at": "2026-10-10",
-   "pos": 216,
-   "total": 302,
-   "reviewsAt": "2026-10-10"
+   "pos": 166,
+   "total": 234,
+   "reviewsAt": "2026-12-18",
+   "pct": 71
   },
   "908790": {
    "name": "Subdivision Infinity DX",
@@ -22248,9 +22359,10 @@
    "descriptors": [],
    "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/915710/header.jpg?t=1542268885",
    "at": "2026-10-10",
-   "pos": 69,
-   "total": 116,
-   "reviewsAt": "2026-10-10"
+   "pos": 49,
+   "total": 77,
+   "reviewsAt": "2026-12-18",
+   "pct": 63
   },
   "916160": {
    "name": "Dreamwalker: Never Fall Asleep",
@@ -22920,6 +23032,18 @@
    "reviewsAt": "2026-12-17",
    "pct": 58
   },
+  "956680": {
+   "pos": 3182,
+   "total": 3744,
+   "pct": 85,
+   "reviewsAt": "2026-12-18",
+   "name": "M.A.S.S. Builder",
+   "type": "game",
+   "age": 0,
+   "descriptors": [],
+   "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/956680/3cb00cda71cd62e86eac4258c7678255610c0cfb/header.jpg?t=1757898507",
+   "at": "2026-12-18"
+  },
   "957720": {
    "name": "Strategic Command WWII: World at War",
    "type": "game",
@@ -23071,6 +23195,21 @@
    "pos": 137,
    "total": 193,
    "reviewsAt": "2026-10-14"
+  },
+  "964800": {
+   "pos": 5139,
+   "total": 5586,
+   "pct": 92,
+   "reviewsAt": "2026-12-18",
+   "name": "Prodeus",
+   "type": "game",
+   "age": 0,
+   "descriptors": [
+    2,
+    5
+   ],
+   "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/964800/header.jpg?t=1773695587",
+   "at": "2026-12-18"
   },
   "965010": {
    "name": "Trinoline All Ages Version",
@@ -23320,7 +23459,11 @@
     5
    ],
    "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/977460/1cb89bb1212010a74a5741e8f726892f0021a31d/header.jpg?t=1789770309",
-   "at": "2026-10-10"
+   "at": "2026-10-10",
+   "pos": 316,
+   "total": 390,
+   "pct": 81,
+   "reviewsAt": "2026-12-18"
   },
   "977630": {
    "name": "Shelter 3",
@@ -23423,7 +23566,11 @@
     5
    ],
    "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/980830/header.jpg?t=1698737174",
-   "at": "2026-10-11"
+   "at": "2026-10-11",
+   "pos": 306,
+   "total": 360,
+   "pct": 85,
+   "reviewsAt": "2026-12-18"
   },
   "981020": {
    "name": "Clea",
@@ -24027,10 +24174,11 @@
     5
    ],
    "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1007040/header.jpg?t=1782115502",
-   "at": "2026-10-10",
-   "pos": 10891,
-   "total": 11565,
-   "reviewsAt": "2026-10-10"
+   "at": "2026-12-18",
+   "pos": 8785,
+   "total": 9446,
+   "reviewsAt": "2026-12-18",
+   "pct": 93
   },
   "1007400": {
    "name": "Alien Shooter 2 - The Legend",
@@ -24582,11 +24730,12 @@
    "type": "game",
    "age": 0,
    "descriptors": [],
-   "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1033950/header.jpg?t=1779871907",
-   "at": "2026-10-15",
-   "pos": 744,
-   "total": 844,
-   "reviewsAt": "2026-10-15"
+   "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1033950/header.jpg?t=1793012926",
+   "at": "2026-12-18",
+   "pos": 614,
+   "total": 706,
+   "reviewsAt": "2026-12-18",
+   "pct": 87
   },
   "1034250": {
    "name": "The far Kingdoms: Winter Solitaire",
@@ -26050,9 +26199,10 @@
    "descriptors": [],
    "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1089840/header.jpg?t=1771845938",
    "at": "2026-10-10",
-   "pos": 324,
-   "total": 364,
-   "reviewsAt": "2026-10-10"
+   "pos": 238,
+   "total": 274,
+   "reviewsAt": "2026-12-18",
+   "pct": 87
   },
   "1089980": {
    "name": "The Henry Stickmin Collection",
@@ -26362,7 +26512,11 @@
     5
    ],
    "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1100430/header.jpg?t=1698737272",
-   "at": "2026-10-11"
+   "at": "2026-10-11",
+   "pos": 185,
+   "total": 201,
+   "pct": 92,
+   "reviewsAt": "2026-12-18"
   },
   "1100900": {
    "name": "Artifact Adventure Gaiden DX",
@@ -27579,6 +27733,12 @@
    "reviewsAt": "2026-12-16",
    "pct": 79
   },
+  "1144300": {
+   "pos": 168,
+   "total": 179,
+   "pct": 94,
+   "reviewsAt": "2026-12-18"
+  },
   "1144400": {
    "name": "Senren＊Banka",
    "type": "game",
@@ -27615,7 +27775,11 @@
     5
    ],
    "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1145030/header.jpg?t=1728632140",
-   "at": "2026-10-11"
+   "at": "2026-10-11",
+   "pos": 100,
+   "total": 104,
+   "pct": 96,
+   "reviewsAt": "2026-12-18"
   },
   "1147090": {
    "pos": 3,
@@ -27986,9 +28150,10 @@
    ],
    "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1159090/header.jpg?t=1790842616",
    "at": "2026-10-13",
-   "pos": 505,
-   "total": 643,
-   "reviewsAt": "2026-10-13"
+   "pos": 433,
+   "total": 562,
+   "reviewsAt": "2026-12-18",
+   "pct": 77
   },
   "1159290": {
    "name": "The Bloodline",
@@ -28181,7 +28346,11 @@
     5
    ],
    "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1163600/header.jpg?t=1782116076",
-   "at": "2026-10-10"
+   "at": "2026-10-10",
+   "pos": 174,
+   "total": 267,
+   "pct": 65,
+   "reviewsAt": "2026-12-18"
   },
   "1163830": {
    "name": "Sticky Dildo Man",
@@ -28273,9 +28442,10 @@
    "descriptors": [],
    "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1167300/header.jpg?t=1761748194",
    "at": "2026-11-29",
-   "pos": 95,
-   "total": 157,
-   "reviewsAt": "2026-10-10"
+   "pos": 73,
+   "total": 120,
+   "reviewsAt": "2026-12-18",
+   "pct": 61
   },
   "1167450": {
    "name": "DAEMON X MACHINA",
@@ -28756,7 +28926,11 @@
     5
    ],
    "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1187940/header.jpg?t=1741787171",
-   "at": "2026-10-10"
+   "at": "2026-10-10",
+   "pos": 143,
+   "total": 332,
+   "pct": 43,
+   "reviewsAt": "2026-12-18"
   },
   "1188930": {
    "name": "Chrono Ark",
@@ -29683,6 +29857,12 @@
    "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1229580/header.jpg?t=1747943436",
    "at": "2026-12-16"
   },
+  "1229880": {
+   "pos": 161,
+   "total": 251,
+   "pct": 64,
+   "reviewsAt": "2026-12-18"
+  },
   "1229890": {
    "name": "Koumajou Remilia Ⅱ: Stranger's Requiem",
    "type": "game",
@@ -29712,7 +29892,11 @@
    "age": 0,
    "descriptors": [],
    "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1230140/header.jpg?t=1761759369",
-   "at": "2026-10-23"
+   "at": "2026-12-18",
+   "pos": 21339,
+   "total": 21774,
+   "pct": 98,
+   "reviewsAt": "2026-12-18"
   },
   "1230530": {
    "name": "Atlas Fallen: Reign Of Sand",
@@ -29737,7 +29921,11 @@
     5
    ],
    "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1232460/header.jpg?t=1782117184",
-   "at": "2026-10-10"
+   "at": "2026-10-10",
+   "pos": 931,
+   "total": 1241,
+   "pct": 75,
+   "reviewsAt": "2026-12-18"
   },
   "1233170": {
    "name": "Utopia Colony",
@@ -30032,9 +30220,10 @@
    "descriptors": [],
    "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1249970/0019588f5e579727a0f653c97dc7cb62e8e4de00/header.jpg?t=1788364521",
    "at": "2026-10-10",
-   "pos": 4584,
-   "total": 12474,
-   "reviewsAt": "2026-10-10"
+   "pos": 2578,
+   "total": 6785,
+   "reviewsAt": "2026-12-18",
+   "pct": 38
   },
   "1250410": {
    "name": "Microsoft Flight Simulator (2020) 40th Anniversary Edition",
@@ -30363,7 +30552,11 @@
    "age": 0,
    "descriptors": [],
    "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1264250/header.jpg?t=1748452340",
-   "at": "2026-10-13"
+   "at": "2026-10-13",
+   "pos": 1937,
+   "total": 2549,
+   "pct": 76,
+   "reviewsAt": "2026-12-18"
   },
   "1264520": {
    "name": "Vibrant Venture",
@@ -30412,9 +30605,10 @@
    ],
    "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1265780/header.jpg?t=1789478157",
    "at": "2026-10-10",
-   "pos": 631,
-   "total": 1555,
-   "reviewsAt": "2026-10-10"
+   "pos": 365,
+   "total": 869,
+   "reviewsAt": "2026-12-18",
+   "pct": 42
   },
   "1265820": {
    "name": "Fights in Tight Spaces",
@@ -30727,11 +30921,12 @@
     2,
     5
    ],
-   "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1272320/4edf2d1ccc30f555fe41731fb8f442989307a310/header_alt_assets_8.jpg?t=1790874354",
-   "at": "2026-10-12",
-   "pos": 10921,
-   "total": 12763,
-   "reviewsAt": "2026-10-12"
+   "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1272320/b9da657ce0d6cf9e7229d908df712a0397c3b61c/header_alt_assets_14.jpg?t=1797530813",
+   "at": "2026-12-18",
+   "pos": 9595,
+   "total": 11288,
+   "reviewsAt": "2026-12-18",
+   "pct": 85
   },
   "1273540": {
    "pos": 162,
@@ -32520,6 +32715,18 @@
    "reviewsAt": "2026-12-17",
    "pct": 70
   },
+  "1353230": {
+   "pos": 12496,
+   "total": 12751,
+   "pct": 98,
+   "reviewsAt": "2026-12-18",
+   "name": "Bomb Rush Cyberfunk",
+   "type": "game",
+   "age": 0,
+   "descriptors": [],
+   "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1353230/header.jpg?t=1785851738",
+   "at": "2026-12-18"
+  },
   "1354260": {
    "name": "Brave Escape",
    "type": "game",
@@ -32566,6 +32773,12 @@
    "pos": 5287,
    "total": 5746,
    "reviewsAt": "2026-10-12"
+  },
+  "1357210": {
+   "pos": 1642,
+   "total": 2281,
+   "pct": 72,
+   "reviewsAt": "2026-12-18"
   },
   "1357860": {
    "name": "Fuga: Melodies of Steel",
@@ -33294,11 +33507,12 @@
    "type": "game",
    "age": 13,
    "descriptors": [],
-   "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1384160/23a7b8f8c96b47ab7ef5f22f33b572a63aaf9fab/header.jpg?t=1788400087",
-   "at": "2026-10-20",
-   "pos": 59121,
-   "total": 67242,
-   "reviewsAt": "2026-10-20"
+   "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1384160/23a7b8f8c96b47ab7ef5f22f33b572a63aaf9fab/header.jpg?t=1796974484",
+   "at": "2026-12-18",
+   "pos": 42569,
+   "total": 48374,
+   "reviewsAt": "2026-12-18",
+   "pct": 88
   },
   "1384660": {
    "name": "Up to Par",
@@ -34242,9 +34456,10 @@
    ],
    "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1430190/42f4f45ebfc31ccb895565aaa215c047a9c8bb7f/header_alt_assets_2.jpg?t=1791841264",
    "at": "2026-10-20",
-   "pos": 10601,
-   "total": 24000,
-   "reviewsAt": "2026-10-20"
+   "pos": 8007,
+   "total": 17037,
+   "reviewsAt": "2026-12-18",
+   "pct": 47
   },
   "1430220": {
    "name": "BIOMORPH",
@@ -34352,6 +34567,12 @@
    "total": 17,
    "pct": 100,
    "reviewsAt": "2026-12-16"
+  },
+  "1434310": {
+   "pos": 31,
+   "total": 59,
+   "pct": 52,
+   "reviewsAt": "2026-12-18"
   },
   "1434950": {
    "name": "HighFleet",
@@ -34516,7 +34737,11 @@
     5
    ],
    "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1442160/header.jpg?t=1782116153",
-   "at": "2026-10-12"
+   "at": "2026-10-12",
+   "pos": 194,
+   "total": 240,
+   "pct": 81,
+   "reviewsAt": "2026-12-18"
   },
   "1442430": {
    "name": "Storage Hunter Simulator",
@@ -35247,11 +35472,12 @@
    "type": "game",
    "age": 0,
    "descriptors": [],
-   "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1473060/header.jpg?t=1787949815",
-   "at": "2026-10-12",
-   "pos": 619,
-   "total": 761,
-   "reviewsAt": "2026-10-12"
+   "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1473060/header.jpg?t=1791894951",
+   "at": "2026-12-18",
+   "pos": 566,
+   "total": 707,
+   "reviewsAt": "2026-12-18",
+   "pct": 80
   },
   "1473640": {
    "name": "Space Nations - Battlearena",
@@ -35933,9 +36159,10 @@
    "descriptors": [],
    "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1496790/header.jpg?t=1772146079",
    "at": "2026-10-10",
-   "pos": 17063,
-   "total": 25348,
-   "reviewsAt": "2026-10-10"
+   "pos": 10815,
+   "total": 15904,
+   "reviewsAt": "2026-12-18",
+   "pct": 68
   },
   "1497360": {
    "name": "Open Roads",
@@ -35967,10 +36194,11 @@
    "age": 0,
    "descriptors": [],
    "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1497950/header.jpg?t=1782116057",
-   "at": "2026-10-10",
-   "pos": 651,
-   "total": 804,
-   "reviewsAt": "2026-10-10"
+   "at": "2026-12-18",
+   "pos": 556,
+   "total": 686,
+   "reviewsAt": "2026-12-18",
+   "pct": 81
   },
   "1498060": {
    "name": "Nanomon Virtual Pet",
@@ -36447,7 +36675,11 @@
     5
    ],
    "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1522530/header.jpg?t=1709419931",
-   "at": "2026-10-10"
+   "at": "2026-10-10",
+   "pos": 1,
+   "total": 3,
+   "pct": 33,
+   "reviewsAt": "2026-12-18"
   },
   "1522930": {
    "name": "Transiruby",
@@ -36649,6 +36881,12 @@
    ],
    "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1530860/header.jpg?t=1736019711",
    "at": "2026-10-20"
+  },
+  "1531540": {
+   "pos": 1911,
+   "total": 2692,
+   "pct": 71,
+   "reviewsAt": "2026-12-18"
   },
   "1533420": {
    "pos": 17024,
@@ -37506,10 +37744,11 @@
    "age": 0,
    "descriptors": [],
    "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1574260/5d9c2790882f3faf242dd5c92b4b99851c94130f/header.jpg?t=1752598029",
-   "at": "2026-10-10",
-   "pos": 3290,
-   "total": 3458,
-   "reviewsAt": "2026-10-10"
+   "at": "2026-12-18",
+   "pos": 2461,
+   "total": 2564,
+   "reviewsAt": "2026-12-18",
+   "pct": 96
   },
   "1574270": {
    "name": "Sucker for Love: First Date",
@@ -38246,10 +38485,11 @@
     5
    ],
    "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1605250/header.jpg?t=1791485514",
-   "at": "2026-10-17",
-   "pos": 797,
-   "total": 989,
-   "reviewsAt": "2026-10-17"
+   "at": "2026-12-18",
+   "pos": 626,
+   "total": 783,
+   "reviewsAt": "2026-12-18",
+   "pct": 80
   },
   "1605320": {
    "name": "Unusual Findings",
@@ -38422,6 +38662,12 @@
    "total": 15,
    "reviewsAt": "2026-12-17",
    "pct": 73
+  },
+  "1611910": {
+   "pos": 8828,
+   "total": 11616,
+   "pct": 76,
+   "reviewsAt": "2026-12-18"
   },
   "1612620": {
    "name": "Never Return",
@@ -38601,6 +38847,12 @@
    "total": 11843,
    "pct": 87,
    "reviewsAt": "2026-12-17"
+  },
+  "1623070": {
+   "pos": 739,
+   "total": 1041,
+   "pct": 71,
+   "reviewsAt": "2026-12-18"
   },
   "1623120": {
    "name": "Chaos on Wheels",
@@ -41144,6 +41396,12 @@
    "reviewsAt": "2026-12-17",
    "pct": 91
   },
+  "1744330": {
+   "pos": 683,
+   "total": 864,
+   "pct": 79,
+   "reviewsAt": "2026-12-18"
+  },
   "1745510": {
    "name": "Lunacid",
    "type": "game",
@@ -41293,8 +41551,9 @@
    "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1752850/header.jpg?t=1709424255",
    "at": "2026-10-10",
    "pos": 1,
-   "total": 13,
-   "reviewsAt": "2026-10-10"
+   "total": 7,
+   "reviewsAt": "2026-12-18",
+   "pct": 14
   },
   "1753870": {
    "pos": 22,
@@ -41821,9 +42080,10 @@
    "descriptors": [],
    "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1778470/header.jpg?t=1741908981",
    "at": "2026-10-10",
-   "pos": 9,
-   "total": 28,
-   "reviewsAt": "2026-10-10"
+   "pos": 4,
+   "total": 16,
+   "reviewsAt": "2026-12-18",
+   "pct": 25
   },
   "1778840": {
    "name": "Spirit of the North 2",
@@ -42584,9 +42844,10 @@
    ],
    "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1832040/header.jpg?t=1727259687",
    "at": "2026-10-11",
-   "pos": 1472,
-   "total": 1971,
-   "reviewsAt": "2026-10-11"
+   "pos": 1073,
+   "total": 1430,
+   "reviewsAt": "2026-12-18",
+   "pct": 75
   },
   "1832130": {
    "name": "VINE",
@@ -42634,6 +42895,12 @@
    "total": 20,
    "pct": 70,
    "reviewsAt": "2026-12-17"
+  },
+  "1834290": {
+   "pos": 9,
+   "total": 14,
+   "pct": 64,
+   "reviewsAt": "2026-12-18"
   },
   "1834760": {
    "name": "Humanities Legend: Hollow Ascending",
@@ -43763,9 +44030,10 @@
    "descriptors": [],
    "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1891230/header.jpg?t=1709425848",
    "at": "2026-10-10",
-   "pos": 17,
-   "total": 32,
-   "reviewsAt": "2026-10-10"
+   "pos": 14,
+   "total": 27,
+   "reviewsAt": "2026-12-18",
+   "pct": 51
   },
   "1892100": {
    "pos": 158,
@@ -44085,9 +44353,10 @@
    "descriptors": [],
    "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1904880/header.jpg?t=1789478706",
    "at": "2026-10-12",
-   "pos": 134,
-   "total": 157,
-   "reviewsAt": "2026-10-12"
+   "pos": 90,
+   "total": 110,
+   "reviewsAt": "2026-12-18",
+   "pct": 82
   },
   "1906020": {
    "name": "Drums Rock",
@@ -44231,9 +44500,10 @@
    "descriptors": [],
    "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1912710/header.jpg?t=1709427113",
    "at": "2026-10-10",
-   "pos": 16,
-   "total": 37,
-   "reviewsAt": "2026-10-10"
+   "pos": 14,
+   "total": 23,
+   "reviewsAt": "2026-12-18",
+   "pct": 60
   },
   "1913210": {
    "pos": 814,
@@ -44338,6 +44608,12 @@
    "total": 24,
    "reviewsAt": "2026-12-16",
    "pct": 100
+  },
+  "1919470": {
+   "pos": 440,
+   "total": 478,
+   "pct": 92,
+   "reviewsAt": "2026-12-18"
   },
   "1920100": {
    "name": "Backfirewall_",
@@ -44981,6 +45257,12 @@
    "total": 766,
    "reviewsAt": "2026-12-16",
    "pct": 79
+  },
+  "1952250": {
+   "pos": 396,
+   "total": 649,
+   "pct": 61,
+   "reviewsAt": "2026-12-18"
   },
   "1952690": {
    "name": "Bytebond",
@@ -45806,10 +46088,11 @@
     5
    ],
    "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1996770/header.jpg?t=1774276514",
-   "at": "2026-10-11",
-   "pos": 581,
-   "total": 698,
-   "reviewsAt": "2026-10-11"
+   "at": "2026-12-18",
+   "pos": 507,
+   "total": 603,
+   "reviewsAt": "2026-12-18",
+   "pct": 84
   },
   "1997250": {
    "name": "Evergreen - Mountain Life Simulator",
@@ -46912,8 +47195,12 @@
     2,
     5
    ],
-   "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2072450/header.jpg?t=1781262996",
-   "at": "2026-10-15"
+   "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2072450/header.jpg?t=1797348813",
+   "at": "2026-12-18",
+   "pos": 15021,
+   "total": 16690,
+   "pct": 90,
+   "reviewsAt": "2026-12-18"
   },
   "2072980": {
    "name": "Final Knight",
@@ -47101,7 +47388,11 @@
     5
    ],
    "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2080800/header.jpg?t=1708119292",
-   "at": "2026-10-12"
+   "at": "2026-10-12",
+   "pos": 160,
+   "total": 167,
+   "pct": 96,
+   "reviewsAt": "2026-12-18"
   },
   "2081080": {
    "name": "Capes",
@@ -47490,10 +47781,11 @@
     5
    ],
    "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2096600/c31e1907d3e05b05578d1dc928826b70cde66e6f/header.jpg?t=1783414847",
-   "at": "2026-10-11",
-   "pos": 8537,
-   "total": 9598,
-   "reviewsAt": "2026-10-11"
+   "at": "2026-12-18",
+   "pos": 8304,
+   "total": 9330,
+   "reviewsAt": "2026-12-18",
+   "pct": 89
   },
   "2096610": {
    "name": "Crysis 3 Remastered",
@@ -48351,9 +48643,10 @@
    "descriptors": [],
    "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2134850/8965edf9acdfd7303a56658a8ba1d62cf775b2a6/header.jpg?t=1789383503",
    "at": "2026-10-14",
-   "pos": 80,
-   "total": 86,
-   "reviewsAt": "2026-10-14"
+   "pos": 61,
+   "total": 67,
+   "reviewsAt": "2026-12-18",
+   "pct": 91
   },
   "2134980": {
    "pos": 17,
@@ -49297,11 +49590,12 @@
     2,
     5
    ],
-   "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2186680/c7b0bd6f233f6c03fa68eee2fd1108a183329230/header.jpg?t=1790775933",
-   "at": "2026-11-11",
-   "pos": 42874,
-   "total": 48802,
-   "reviewsAt": "2026-10-11"
+   "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2186680/c7b0bd6f233f6c03fa68eee2fd1108a183329230/header.jpg?t=1796743300",
+   "at": "2026-12-18",
+   "pos": 31342,
+   "total": 36025,
+   "reviewsAt": "2026-12-18",
+   "pct": 87
   },
   "2186700": {
    "name": "Contain",
@@ -49367,9 +49661,10 @@
    ],
    "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2192790/header.jpg?t=1746026726",
    "at": "2026-10-10",
-   "pos": 458,
-   "total": 1105,
-   "reviewsAt": "2026-10-10"
+   "pos": 301,
+   "total": 733,
+   "reviewsAt": "2026-12-18",
+   "pct": 41
   },
   "2193050": {
    "pos": 502,
@@ -49527,9 +49822,10 @@
    "descriptors": [],
    "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2199930/header.jpg?t=1746025714",
    "at": "2026-10-10",
-   "pos": 27,
-   "total": 43,
-   "reviewsAt": "2026-10-10"
+   "pos": 20,
+   "total": 31,
+   "reviewsAt": "2026-12-18",
+   "pct": 64
   },
   "2201620": {
    "name": "Adaptory",
@@ -50640,6 +50936,12 @@
    "total": 2,
    "reviewsAt": "2026-12-17",
    "pct": 0
+  },
+  "2262630": {
+   "pos": 132,
+   "total": 142,
+   "pct": 93,
+   "reviewsAt": "2026-12-18"
   },
   "2264340": {
    "name": "TIEBREAK – GRAND SLAM EDITION",
@@ -51799,7 +52101,11 @@
    "age": 0,
    "descriptors": [],
    "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2328310/header.jpg?t=1782115761",
-   "at": "2026-11-11"
+   "at": "2026-11-11",
+   "pos": 232,
+   "total": 567,
+   "pct": 41,
+   "reviewsAt": "2026-12-18"
   },
   "2328650": {
    "name": "Locomoto",
@@ -53629,6 +53935,12 @@
    "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2416450/298ff2fc3f6a700d022b8d3ec58047f2b426be03/header.jpg?t=1796906121",
    "at": "2026-12-17"
   },
+  "2416550": {
+   "pos": 14,
+   "total": 20,
+   "pct": 70,
+   "reviewsAt": "2026-12-18"
+  },
   "2416780": {
    "name": "The Sleep Experiment",
    "type": "game",
@@ -53796,6 +54108,18 @@
    "total": 92,
    "reviewsAt": "2026-10-14"
   },
+  "2424010": {
+   "pos": 2714,
+   "total": 2918,
+   "pct": 93,
+   "reviewsAt": "2026-12-18",
+   "name": "Parcel Simulator",
+   "type": "game",
+   "age": 0,
+   "descriptors": [],
+   "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2424010/1d74e48a94902c5fed4a7bf15b703e628cf4eef1/header_alt_assets_3.jpg?t=1797190647",
+   "at": "2026-12-18"
+  },
   "2424230": {
    "name": "Locuras en el Banaverso",
    "type": "game",
@@ -53956,7 +54280,11 @@
    "age": 0,
    "descriptors": [],
    "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2429190/header.jpg?t=1778507957",
-   "at": "2026-10-10"
+   "at": "2026-12-18",
+   "pos": 511,
+   "total": 568,
+   "pct": 90,
+   "reviewsAt": "2026-12-18"
   },
   "2429240": {
    "name": "Soulslinger: Envoy of Death",
@@ -54049,6 +54377,12 @@
    "total": 388,
    "reviewsAt": "2026-12-17",
    "pct": 79
+  },
+  "2432240": {
+   "pos": 95,
+   "total": 113,
+   "pct": 84,
+   "reviewsAt": "2026-12-18"
   },
   "2432630": {
    "name": "Mythical Agent",
@@ -54888,8 +55222,12 @@
     2,
     5
    ],
-   "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2475490/header.jpg?t=1786624390",
-   "at": "2026-10-17"
+   "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2475490/header.jpg?t=1794832023",
+   "at": "2026-12-18",
+   "pos": 33596,
+   "total": 35364,
+   "pct": 95,
+   "reviewsAt": "2026-12-18"
   },
   "2476350": {
    "name": "Neko Odyssey",
@@ -55742,6 +56080,18 @@
    "reviewsAt": "2026-12-17",
    "pct": 72
   },
+  "2513280": {
+   "pos": 12139,
+   "total": 12645,
+   "pct": 96,
+   "reviewsAt": "2026-12-18",
+   "name": "SONIC X SHADOW GENERATIONS",
+   "type": "game",
+   "age": 0,
+   "descriptors": [],
+   "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2513280/header.jpg?t=1783614811",
+   "at": "2026-12-18"
+  },
   "2514330": {
    "name": "The Rabbit Haul",
    "type": "game",
@@ -56413,10 +56763,11 @@
    "age": 0,
    "descriptors": [],
    "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2545360/header.jpg?t=1779370906",
-   "at": "2026-10-22",
-   "pos": 766,
-   "total": 828,
-   "reviewsAt": "2026-10-22"
+   "at": "2026-12-18",
+   "pos": 716,
+   "total": 778,
+   "reviewsAt": "2026-12-18",
+   "pct": 92
   },
   "2545560": {
    "name": "Frontline: World At War",
@@ -58920,6 +59271,12 @@
    "reviewsAt": "2026-12-17",
    "pct": 77
   },
+  "2706980": {
+   "pos": 136,
+   "total": 148,
+   "pct": 92,
+   "reviewsAt": "2026-12-18"
+  },
   "2708880": {
    "name": "Ghost Keeper",
    "type": "game",
@@ -59332,6 +59689,12 @@
    "pos": 6197,
    "total": 7495,
    "reviewsAt": "2026-10-20"
+  },
+  "2738170": {
+   "pos": 10,
+   "total": 43,
+   "pct": 23,
+   "reviewsAt": "2026-12-18"
   },
   "2738490": {
    "name": "Sol Cesto",
@@ -60750,9 +61113,10 @@
    "descriptors": [],
    "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2830670/header.jpg?t=1712602331",
    "at": "2026-10-10",
-   "pos": 17,
-   "total": 23,
-   "reviewsAt": "2026-10-10"
+   "pos": 13,
+   "total": 14,
+   "reviewsAt": "2026-12-18",
+   "pct": 92
   },
   "2830690": {
    "name": "Save Giant Girl from monsters 4",
@@ -61963,6 +62327,12 @@
    "total": 5295,
    "reviewsAt": "2026-12-17",
    "pct": 93
+  },
+  "2914490": {
+   "pos": 43,
+   "total": 61,
+   "pct": 70,
+   "reviewsAt": "2026-12-18"
   },
   "2915490": {
    "name": "The Rewinder 2",
@@ -64548,6 +64918,12 @@
    "total": 18,
    "reviewsAt": "2026-12-17",
    "pct": 94
+  },
+  "3103620": {
+   "pos": 92,
+   "total": 100,
+   "pct": 92,
+   "reviewsAt": "2026-12-18"
   },
   "3104000": {
    "name": "Auto Battle Girl",
@@ -70648,9 +71024,10 @@
    "descriptors": [],
    "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3690420/784efb29c477c9c88a949589f6c1a39e2513b10b/header.jpg?t=1764202441",
    "at": "2026-10-15",
-   "pos": 33,
-   "total": 34,
-   "reviewsAt": "2026-10-15"
+   "pos": 13,
+   "total": 13,
+   "reviewsAt": "2026-12-18",
+   "pct": 100
   },
   "3690760": {
    "name": "Wild West Supermarket Simulator",
@@ -71951,9 +72328,10 @@
    "descriptors": [],
    "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3884970/ad78fa0f0a8be8205d47de8ccb612d8ff08aab91/header.jpg?t=1792127611",
    "at": "2026-10-21",
-   "pos": 18,
-   "total": 39,
-   "reviewsAt": "2026-10-21"
+   "pos": 8,
+   "total": 27,
+   "reviewsAt": "2026-12-18",
+   "pct": 29
   },
   "3885590": {
    "name": "The Coma 3: Bloodlines",
@@ -73496,6 +73874,12 @@
    "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4139890/a39e7444cf0ab5e8174d99208f618417594d4497/header_alt_assets_2.jpg?t=1796984955",
    "at": "2026-12-17"
   },
+  "4142580": {
+   "pos": 21,
+   "total": 23,
+   "pct": 91,
+   "reviewsAt": "2026-12-18"
+  },
   "4144680": {
    "name": "DEAD OR ALIVE 6 Last Round",
    "type": "game",
@@ -74244,9 +74628,10 @@
    "descriptors": [],
    "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4272940/274e524ad8c51c29c334c531151d45d8812d57c9/header.jpg?t=1774609922",
    "at": "2026-10-12",
-   "pos": 1,
-   "total": 1,
-   "reviewsAt": "2026-10-12"
+   "pos": 0,
+   "total": 0,
+   "reviewsAt": "2026-12-18",
+   "pct": 0
   },
   "4274370": {
    "name": "Floral Fury Online",
@@ -75079,6 +75464,12 @@
    "reviewsAt": "2026-12-17",
    "pct": 100
   },
+  "4461460": {
+   "pos": 239,
+   "total": 337,
+   "pct": 71,
+   "reviewsAt": "2026-12-18"
+  },
   "4468030": {
    "name": "OFFBEAT",
    "type": "game",
@@ -75419,6 +75810,12 @@
    "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4576490/907888dce73f50c48410b5ab92971a0d95776b29/header.jpg?t=1794232782",
    "at": "2026-12-17"
   },
+  "4579930": {
+   "pos": 0,
+   "total": 0,
+   "pct": 0,
+   "reviewsAt": "2026-12-18"
+  },
   "4582600": {
    "name": "Adventure Springs Bakery",
    "type": "game",
@@ -75430,6 +75827,12 @@
    "total": 1,
    "reviewsAt": "2026-12-17",
    "pct": 100
+  },
+  "4582650": {
+   "pos": 4,
+   "total": 7,
+   "pct": 57,
+   "reviewsAt": "2026-12-18"
   },
   "4584440": {
    "pos": 1,
@@ -76093,6 +76496,21 @@
    "pct": 0,
    "reviewsAt": "2026-12-17"
   },
+  "4893850": {
+   "pos": 594,
+   "total": 619,
+   "pct": 96,
+   "reviewsAt": "2026-12-18",
+   "name": "The Serena Villa Files",
+   "type": "game",
+   "age": 0,
+   "descriptors": [
+    1,
+    5
+   ],
+   "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4893850/786c3f442974f0a0b1cfd33bbc651f4f2c6128ee/header_alt_assets_0.jpg?t=1797554508",
+   "at": "2026-12-18"
+  },
   "4894010": {
    "name": "PHANTOM TAG: MANIFEST",
    "type": "game",
@@ -76104,6 +76522,12 @@
    "total": 0,
    "reviewsAt": "2026-12-17",
    "pct": 0
+  },
+  "4898730": {
+   "pos": 57,
+   "total": 70,
+   "pct": 82,
+   "reviewsAt": "2026-12-18"
   },
   "4900990": {
    "name": "MOR",
