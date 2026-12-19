@@ -12909,9 +12909,10 @@
    "descriptors": [],
    "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/513460/header.jpg?t=1612265595",
    "at": "2026-10-18",
-   "pos": 22,
-   "total": 50,
-   "reviewsAt": "2026-10-18"
+   "pos": 18,
+   "total": 40,
+   "reviewsAt": "2026-12-19",
+   "pct": 45
   },
   "513710": {
    "name": "SCUM",
@@ -15674,6 +15675,18 @@
    "reviewsAt": "2026-12-17",
    "pct": 67
   },
+  "607080": {
+   "pos": 11884,
+   "total": 12509,
+   "pct": 95,
+   "reviewsAt": "2026-12-19",
+   "name": "Psychonauts 2",
+   "type": "game",
+   "age": 0,
+   "descriptors": [],
+   "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/607080/header.jpg?t=1797448348",
+   "at": "2026-12-19"
+  },
   "607760": {
    "name": "CYBERDRIFTER",
    "type": "game",
@@ -17971,6 +17984,18 @@
    "total": 650,
    "reviewsAt": "2026-10-11"
   },
+  "702890": {
+   "pos": 2704,
+   "total": 3338,
+   "pct": 81,
+   "reviewsAt": "2026-12-19",
+   "name": "BlazBlue: Cross Tag Battle",
+   "type": "game",
+   "age": 0,
+   "descriptors": [],
+   "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/702890/header.jpg?t=1705480156",
+   "at": "2026-12-19"
+  },
   "703080": {
    "name": "Planet Zoo",
    "type": "game",
@@ -19084,6 +19109,12 @@
    "pos": 2146,
    "total": 2322,
    "reviewsAt": "2026-10-16"
+  },
+  "757550": {
+   "pos": 60,
+   "total": 90,
+   "pct": 67,
+   "reviewsAt": "2026-12-19"
   },
   "757630": {
    "name": "Big Day",
@@ -29506,10 +29537,11 @@
    "age": 0,
    "descriptors": [],
    "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1211630/header.jpg?t=1728584652",
-   "at": "2026-10-11",
-   "pos": 4786,
-   "total": 4967,
-   "reviewsAt": "2026-10-11"
+   "at": "2026-12-19",
+   "pos": 3876,
+   "total": 4038,
+   "reviewsAt": "2026-12-19",
+   "pct": 96
   },
   "1211740": {
    "name": "Guardian of Lore",
@@ -36028,9 +36060,10 @@
    "descriptors": [],
    "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1492730/header.jpg?t=1750782382",
    "at": "2026-11-11",
-   "pos": 375,
-   "total": 422,
-   "reviewsAt": "2026-10-12"
+   "pos": 293,
+   "total": 333,
+   "reviewsAt": "2026-12-19",
+   "pct": 88
   },
   "1493060": {
    "name": "Immortal Legacy: The Jade Cipher[VR]",
@@ -38359,11 +38392,12 @@
    "descriptors": [
     5
    ],
-   "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1601570/05e3c5b872152c1ba70f6a0def8cf49ae2123a4b/header.jpg?t=1789118254",
-   "at": "2026-10-12",
-   "pos": 18081,
-   "total": 20042,
-   "reviewsAt": "2026-10-12"
+   "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1601570/05e3c5b872152c1ba70f6a0def8cf49ae2123a4b/header.jpg?t=1797521986",
+   "at": "2026-12-19",
+   "pos": 14388,
+   "total": 16166,
+   "reviewsAt": "2026-12-19",
+   "pct": 89
   },
   "1602010": {
    "name": "Persona 4 Arena Ultimax",
@@ -40049,9 +40083,10 @@
    "descriptors": [],
    "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1681880/header.jpg?t=1746026285",
    "at": "2026-10-10",
-   "pos": 92,
-   "total": 235,
-   "reviewsAt": "2026-10-10"
+   "pos": 81,
+   "total": 207,
+   "reviewsAt": "2026-12-19",
+   "pct": 39
   },
   "1681920": {
    "name": "Medieval Arms",
@@ -44893,6 +44928,12 @@
    "reviewsAt": "2026-12-17",
    "pct": 81
   },
+  "1933370": {
+   "pos": 177,
+   "total": 249,
+   "pct": 71,
+   "reviewsAt": "2026-12-19"
+  },
   "1933820": {
    "name": "SGS Korean War",
    "type": "game",
@@ -47796,10 +47837,11 @@
     5
    ],
    "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2096610/ca8cc5ee7d4ce7a8fda5b050a9827aa117768b86/header.jpg?t=1783415156",
-   "at": "2026-10-10",
-   "pos": 7317,
-   "total": 8336,
-   "reviewsAt": "2026-10-10"
+   "at": "2026-12-19",
+   "pos": 7007,
+   "total": 7962,
+   "reviewsAt": "2026-12-19",
+   "pct": 88
   },
   "2097230": {
    "name": "Turnip Boy Robs a Bank",
@@ -47984,6 +48026,12 @@
    "total": 184,
    "reviewsAt": "2026-12-17",
    "pct": 65
+  },
+  "2102450": {
+   "pos": 1560,
+   "total": 2261,
+   "pct": 69,
+   "reviewsAt": "2026-12-19"
   },
   "2103470": {
    "name": "Republic of Pirates",
@@ -54693,6 +54741,18 @@
    "total": 170,
    "reviewsAt": "2026-10-16"
   },
+  "2451100": {
+   "pos": 1192,
+   "total": 1324,
+   "pct": 90,
+   "reviewsAt": "2026-12-19",
+   "name": "Little Rocket Lab",
+   "type": "game",
+   "age": 0,
+   "descriptors": [],
+   "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2451100/header.jpg?t=1772704085",
+   "at": "2026-12-19"
+  },
   "2451310": {
    "name": "Monster Mop Up",
    "type": "game",
@@ -56597,9 +56657,10 @@
    "descriptors": [],
    "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2538330/header.jpg?t=1777575841",
    "at": "2026-10-15",
-   "pos": 51,
-   "total": 63,
-   "reviewsAt": "2026-10-15"
+   "pos": 36,
+   "total": 45,
+   "reviewsAt": "2026-12-19",
+   "pct": 80
   },
   "2538870": {
    "name": "False Hero",
@@ -58127,9 +58188,10 @@
    "descriptors": [],
    "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2637940/657fa22f73d14b4b5b58bcf265960fd97c5e7139/header_alt_assets_7.jpg?t=1792082520",
    "at": "2026-10-18",
-   "pos": 988,
-   "total": 1264,
-   "reviewsAt": "2026-10-18"
+   "pos": 1065,
+   "total": 1366,
+   "reviewsAt": "2026-12-19",
+   "pct": 78
   },
   "2638080": {
    "pos": 2801,
@@ -60287,6 +60349,12 @@
    "total": 15,
    "reviewsAt": "2026-10-17"
   },
+  "2781120": {
+   "pos": 0,
+   "total": 0,
+   "pct": 0,
+   "reviewsAt": "2026-12-19"
+  },
   "2782030": {
    "name": "Knights of Conquest: Feudal Shenanigans Galore",
    "type": "game",
@@ -61771,6 +61839,12 @@
    "total": 2094,
    "reviewsAt": "2026-12-17",
    "pct": 97
+  },
+  "2870530": {
+   "pos": 329,
+   "total": 365,
+   "pct": 90,
+   "reviewsAt": "2026-12-19"
   },
   "2870920": {
    "name": "Restaurats",
@@ -63723,6 +63797,12 @@
    "total": 36,
    "pct": 50,
    "reviewsAt": "2026-12-17"
+  },
+  "3010170": {
+   "pos": 186,
+   "total": 190,
+   "pct": 98,
+   "reviewsAt": "2026-12-19"
   },
   "3011190": {
    "name": "Kadin the Soul Eater",
@@ -65805,6 +65885,12 @@
    "total": 33,
    "reviewsAt": "2026-10-18"
   },
+  "3183970": {
+   "pos": 242,
+   "total": 341,
+   "pct": 71,
+   "reviewsAt": "2026-12-19"
+  },
   "3189440": {
    "name": "Swords & Souls Legacy Collection",
    "type": "game",
@@ -66305,6 +66391,12 @@
    "total": 710,
    "reviewsAt": "2026-12-17",
    "pct": 87
+  },
+  "3218570": {
+   "pos": 248,
+   "total": 267,
+   "pct": 93,
+   "reviewsAt": "2026-12-19"
   },
   "3218600": {
    "name": "Game of Fate 2: A Century's Promise",
@@ -67965,9 +68057,10 @@
    ],
    "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3357380/48ee35ef3aeeaa1eb0e9bb557fd4751eb1d23441/header.jpg?t=1771360996",
    "at": "2026-10-18",
-   "pos": 69,
-   "total": 103,
-   "reviewsAt": "2026-10-18"
+   "pos": 59,
+   "total": 77,
+   "reviewsAt": "2026-12-19",
+   "pct": 76
   },
   "3357680": {
    "name": "Deadwalker Chronicles",
@@ -69487,9 +69580,10 @@
    ],
    "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3503790/8ae61f02b9c8ea7d241985d84c44e88bc7836e37/header_alt_assets_0.jpg?t=1791444488",
    "at": "2026-10-12",
-   "pos": 89,
-   "total": 142,
-   "reviewsAt": "2026-10-12"
+   "pos": 87,
+   "total": 141,
+   "reviewsAt": "2026-12-19",
+   "pct": 62
   },
   "3504050": {
    "pos": 316,
@@ -77398,6 +77492,12 @@
    "total": 7,
    "pct": 100,
    "reviewsAt": "2026-12-17"
+  },
+  "5385680": {
+   "pos": 6,
+   "total": 6,
+   "pct": 100,
+   "reviewsAt": "2026-12-19"
   },
   "5388370": {
    "pos": 0,
