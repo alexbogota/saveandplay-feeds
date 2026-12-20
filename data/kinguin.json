@@ -1,13 +1,13 @@
 {
- "generatedAt": "2026-12-19T14:33:41.581Z",
+ "generatedAt": "2026-12-20T14:48:10.448Z",
  "feed": {
   "store": "kinguin",
   "feed": "us",
   "id": 25658,
-  "products": 147641,
-  "megabytes": 206.5,
-  "seconds": 249,
-  "lastModifiedInFeed": "2026-12-19T08:39:19.000Z"
+  "products": 147716,
+  "megabytes": 206.6,
+  "seconds": 144,
+  "lastModifiedInFeed": "2026-12-20T09:58:17.000Z"
  },
  "rules": {
   "minSteamPrice": 8,
@@ -23,47 +23,47 @@
    "title": "No Man's Sky",
    "kinguinName": "No Man's Sky PC Steam CD Key",
    "kinguinId": "27518",
-   "price": 15.58,
+   "price": 15.9,
    "steamPrice": 23.99,
    "steamWas": 59.99,
    "steamDiscountPct": 60,
-   "savingsPct": 35,
+   "savingsPct": 34,
    "reviews": {
     "total": 325043,
     "positivePct": 84
    },
-   "stock": 3290,
+   "stock": 3255,
    "region": "Steam REGION FREE",
    "url": "https://ficca2021.com/g/ai7w5urbcic9990a3d5973f469699a/?f_id=25658&ulp=https%3A%2F%2Fwww.kinguin.net%2Fen%2Fcategory%2F27518%2Fno-man-s-sky-pc-steam-cd-key%3Fnosalesbooster%3D1%26currency%3DUSD",
    "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/275850/84d0df065c36eb8ded7bdf0d8fccd19d43b6c005/header.jpg?t=1795617043",
-   "checkedAt": "2026-12-19T14:33:32.569Z"
+   "checkedAt": "2026-12-20T14:48:01.567Z"
   },
   {
    "steamId": 251570,
    "title": "7 Days to Die",
    "kinguinName": "7 Days to Die Steam CD Key",
    "kinguinId": "4470",
-   "price": 15.72,
+   "price": 15.55,
    "steamPrice": 24.74,
    "steamWas": 44.99,
    "steamDiscountPct": 45,
-   "savingsPct": 36,
+   "savingsPct": 37,
    "reviews": {
     "total": 277019,
     "positivePct": 87
    },
-   "stock": 1906,
+   "stock": 1695,
    "region": "Steam REGION FREE",
    "url": "https://ficca2021.com/g/ai7w5urbcic9990a3d5973f469699a/?f_id=25658&ulp=https%3A%2F%2Fwww.kinguin.net%2Fen%2Fcategory%2F4470%2F7-days-to-die-steam-cd-key%3Fnosalesbooster%3D1%26currency%3DUSD",
    "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/251570/header.jpg?t=1796335623",
-   "checkedAt": "2026-12-19T14:33:32.569Z"
+   "checkedAt": "2026-12-20T14:48:01.567Z"
   },
   {
    "steamId": 1229490,
    "title": "ULTRAKILL",
    "kinguinName": "ULTRAKILL Steam CD Key",
    "kinguinId": "76784",
-   "price": 7.18,
+   "price": 7.17,
    "steamPrice": 22.49,
    "steamWas": 29.99,
    "steamDiscountPct": 25,
@@ -72,18 +72,18 @@
     "total": 222817,
     "positivePct": 97
    },
-   "stock": 970,
+   "stock": 743,
    "region": "Steam REGION FREE",
    "url": "https://ficca2021.com/g/ai7w5urbcic9990a3d5973f469699a/?f_id=25658&ulp=https%3A%2F%2Fwww.kinguin.net%2Fen%2Fcategory%2F76784%2Fultrakill-steam-cd-key%3Fnosalesbooster%3D1%26currency%3DUSD",
    "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1229490/header.jpg?t=1797378517",
-   "checkedAt": "2026-12-19T14:33:32.569Z"
+   "checkedAt": "2026-12-20T14:48:01.567Z"
   },
   {
    "steamId": 782330,
    "title": "DOOM Eternal",
    "kinguinName": "DOOM Eternal PC Steam CD Key",
    "kinguinId": "81164",
-   "price": 5.76,
+   "price": 5.73,
    "steamPrice": 9.89,
    "steamWas": 29.99,
    "steamDiscountPct": 67,
@@ -92,18 +92,18 @@
     "total": 188444,
     "positivePct": 91
    },
-   "stock": 1746,
+   "stock": 1797,
    "region": "Steam REGION FREE",
    "url": "https://ficca2021.com/g/ai7w5urbcic9990a3d5973f469699a/?f_id=25658&ulp=https%3A%2F%2Fwww.kinguin.net%2Fen%2Fcategory%2F81164%2Fdoom-eternal-pc-steam-cd-key%3Fnosalesbooster%3D1%26currency%3DUSD",
    "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/782330/feaf8293bcd2d078422faa547bc0d707c08f606e/header.jpg?t=1783432602",
-   "checkedAt": "2026-12-19T14:33:41.555Z"
+   "checkedAt": "2026-12-20T14:48:07.382Z"
   },
   {
    "steamId": 393380,
    "title": "Squad",
    "kinguinName": "Squad PC Steam CD Key",
    "kinguinId": "23031",
-   "price": 13.59,
+   "price": 13.58,
    "steamPrice": 19.99,
    "steamWas": 39.99,
    "steamDiscountPct": 50,
@@ -112,71 +112,71 @@
     "total": 183481,
     "positivePct": 82
    },
-   "stock": 1621,
+   "stock": 1405,
    "region": "Steam REGION FREE",
    "url": "https://ficca2021.com/g/ai7w5urbcic9990a3d5973f469699a/?f_id=25658&ulp=https%3A%2F%2Fwww.kinguin.net%2Fen%2Fcategory%2F23031%2Fsquad-pc-steam-cd-key%3Fnosalesbooster%3D1%26currency%3DUSD",
    "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/393380/3445a0c71551c7c56827e5c5cb5f9ddb20513933/header_alt_assets_10.jpg?t=1796937244",
-   "checkedAt": "2026-12-19T14:33:34.058Z"
+   "checkedAt": "2026-12-20T14:48:01.569Z"
   },
   {
    "steamId": 588650,
    "title": "Dead Cells",
    "kinguinName": "Dead Cells PC Steam CD Key",
    "kinguinId": "36740",
-   "price": 5.27,
+   "price": 5.37,
    "steamPrice": 12.49,
    "steamWas": 24.99,
    "steamDiscountPct": 50,
-   "savingsPct": 58,
+   "savingsPct": 57,
    "reviews": {
     "total": 158190,
     "positivePct": 97
    },
-   "stock": 701,
+   "stock": 775,
    "region": "Steam REGION FREE",
    "url": "https://ficca2021.com/g/ai7w5urbcic9990a3d5973f469699a/?f_id=25658&ulp=https%3A%2F%2Fwww.kinguin.net%2Fen%2Fcategory%2F36740%2Fdead-cells-pc-steam-cd-key%3Fnosalesbooster%3D1%26currency%3DUSD",
    "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/588650/header.jpg?t=1779086887",
-   "checkedAt": "2026-12-19T14:33:40.052Z"
+   "checkedAt": "2026-12-20T14:48:04.377Z"
   },
   {
    "steamId": 1203620,
    "title": "Enshrouded",
    "kinguinName": "Enshrouded PC Steam CD Key",
    "kinguinId": "209766",
-   "price": 22.28,
+   "price": 20.79,
    "steamPrice": 31.99,
    "steamWas": 39.99,
    "steamDiscountPct": 20,
-   "savingsPct": 30,
+   "savingsPct": 35,
    "reviews": {
     "total": 108338,
     "positivePct": 86
    },
-   "stock": 1378,
+   "stock": 1314,
    "region": "Steam REGION FREE",
    "url": "https://ficca2021.com/g/ai7w5urbcic9990a3d5973f469699a/?f_id=25658&ulp=https%3A%2F%2Fwww.kinguin.net%2Fen%2Fcategory%2F209766%2Fenshrouded-pc-steam-cd-key%3Fnosalesbooster%3D1%26currency%3DUSD",
    "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1203620/731368301f231d622bd0b1e34afd2afcd86a1dcf/header.jpg?t=1797346238",
-   "checkedAt": "2026-12-19T14:33:32.568Z"
+   "checkedAt": "2026-12-20T14:48:01.567Z"
   },
   {
    "steamId": 233860,
    "title": "Kenshi",
    "kinguinName": "Kenshi PC Steam CD Key",
    "kinguinId": "38301",
-   "price": 7.26,
+   "price": 7.09,
    "steamPrice": 11.99,
    "steamWas": 29.99,
    "steamDiscountPct": 60,
-   "savingsPct": 39,
+   "savingsPct": 41,
    "reviews": {
     "total": 100264,
     "positivePct": 95
    },
-   "stock": 2713,
+   "stock": 2472,
    "region": "Steam REGION FREE",
    "url": "https://ficca2021.com/g/ai7w5urbcic9990a3d5973f469699a/?f_id=25658&ulp=https%3A%2F%2Fwww.kinguin.net%2Fen%2Fcategory%2F38301%2Fkenshi-pc-steam-cd-key%3Fnosalesbooster%3D1%26currency%3DUSD",
    "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/233860/fa72ac8a032fd876780cd5b554e4c03b4976ef74/header.jpg?t=1779293333",
-   "checkedAt": "2026-12-19T14:33:41.553Z"
+   "checkedAt": "2026-12-20T14:48:04.379Z"
   },
   {
    "steamId": 236850,
@@ -192,18 +192,18 @@
     "total": 92653,
     "positivePct": 86
    },
-   "stock": 291,
+   "stock": 312,
    "region": "Steam REGION FREE",
    "url": "https://ficca2021.com/g/ai7w5urbcic9990a3d5973f469699a/?f_id=25658&ulp=https%3A%2F%2Fwww.kinguin.net%2Fen%2Fcategory%2F2272%2Feuropa-universalis-iv-pc-steam-cd-key%3Fnosalesbooster%3D1%26currency%3DUSD",
    "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/236850/header.jpg?t=1797529943",
-   "checkedAt": "2026-12-19T14:33:40.053Z"
+   "checkedAt": "2026-12-20T14:48:04.379Z"
   },
   {
    "steamId": 703080,
    "title": "Planet Zoo",
    "kinguinName": "Planet Zoo PC Steam CD Key",
    "kinguinId": "68392",
-   "price": 7.02,
+   "price": 6.98,
    "steamPrice": 11.24,
    "steamWas": 44.99,
    "steamDiscountPct": 75,
@@ -216,7 +216,7 @@
    "region": "Steam REGION FREE",
    "url": "https://ficca2021.com/g/ai7w5urbcic9990a3d5973f469699a/?f_id=25658&ulp=https%3A%2F%2Fwww.kinguin.net%2Fen%2Fcategory%2F68392%2Fplanet-zoo-pc-steam-cd-key%3Fnosalesbooster%3D1%26currency%3DUSD",
    "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/703080/header.jpg?t=1765896213",
-   "checkedAt": "2026-12-19T14:33:41.553Z"
+   "checkedAt": "2026-12-20T14:48:05.883Z"
   },
   {
    "steamId": 1248130,
@@ -232,18 +232,38 @@
     "total": 70293,
     "positivePct": 93
    },
-   "stock": 882,
+   "stock": 936,
    "region": "Steam REGION FREE",
    "url": "https://ficca2021.com/g/ai7w5urbcic9990a3d5973f469699a/?f_id=25658&ulp=https%3A%2F%2Fwww.kinguin.net%2Fen%2Fcategory%2F89537%2Ffarming-simulator-22-pc-steam-cd-key%3Fnosalesbooster%3D1%26currency%3DUSD",
    "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1248130/7ff56320788fa4b1f46ac9a62ff955d3ef3f109c/header.jpg?t=1786456269",
-   "checkedAt": "2026-12-19T14:33:34.058Z"
+   "checkedAt": "2026-12-20T14:48:01.568Z"
+  },
+  {
+   "steamId": 460950,
+   "title": "Katana ZERO",
+   "kinguinName": "Katana ZERO PC Steam CD Key",
+   "kinguinId": "66389",
+   "price": 6.3,
+   "steamPrice": 8.99,
+   "steamWas": 14.99,
+   "steamDiscountPct": 40,
+   "savingsPct": 30,
+   "reviews": {
+    "total": 66865,
+    "positivePct": 97
+   },
+   "stock": 943,
+   "region": "Steam REGION FREE",
+   "url": "https://ficca2021.com/g/ai7w5urbcic9990a3d5973f469699a/?f_id=25658&ulp=https%3A%2F%2Fwww.kinguin.net%2Fen%2Fcategory%2F66389%2Fkatana-zero-pc-steam-cd-key%3Fnosalesbooster%3D1%26currency%3DUSD",
+   "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/460950/header.jpg?t=1761066027",
+   "checkedAt": "2026-12-20T14:48:10.417Z"
   },
   {
    "steamId": 787860,
    "title": "Farming Simulator 19",
    "kinguinName": "Farming Simulator 19 PC Steam CD Key",
    "kinguinId": "57533",
-   "price": 6.46,
+   "price": 6.43,
    "steamPrice": 14.99,
    "steamWas": 14.99,
    "steamDiscountPct": 0,
@@ -252,58 +272,38 @@
     "total": 64840,
     "positivePct": 94
    },
-   "stock": 280,
+   "stock": 295,
    "region": "Steam REGION FREE",
    "url": "https://ficca2021.com/g/ai7w5urbcic9990a3d5973f469699a/?f_id=25658&ulp=https%3A%2F%2Fwww.kinguin.net%2Fen%2Fcategory%2F57533%2Ffarming-simulator-19-pc-steam-cd-key%3Fnosalesbooster%3D1%26currency%3DUSD",
    "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/787860/header.jpg?t=1786447399",
-   "checkedAt": "2026-12-19T14:33:38.556Z"
+   "checkedAt": "2026-12-20T14:48:01.570Z"
   },
   {
    "steamId": 779340,
    "title": "Total War: THREE KINGDOMS",
    "kinguinName": "Total War: THREE KINGDOMS PC Steam CD Key",
    "kinguinId": "63662",
-   "price": 8.43,
+   "price": 8.05,
    "steamPrice": 11.99,
    "steamWas": 39.99,
    "steamDiscountPct": 70,
-   "savingsPct": 30,
+   "savingsPct": 33,
    "reviews": {
     "total": 63628,
     "positivePct": 82
    },
-   "stock": 218,
+   "stock": 217,
    "region": "Steam REGION FREE",
    "url": "https://ficca2021.com/g/ai7w5urbcic9990a3d5973f469699a/?f_id=25658&ulp=https%3A%2F%2Fwww.kinguin.net%2Fen%2Fcategory%2F63662%2Ftotal-war-three-kingdoms-pc-steam-cd-key%3Fnosalesbooster%3D1%26currency%3DUSD",
    "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/779340/header.jpg?t=1780332718",
-   "checkedAt": "2026-12-19T14:33:41.553Z"
-  },
-  {
-   "steamId": 1627720,
-   "title": "Lies of P",
-   "kinguinName": "Lies of P PC Steam CD Key",
-   "kinguinId": "181507",
-   "price": 20.8,
-   "steamPrice": 29.99,
-   "steamWas": 59.99,
-   "steamDiscountPct": 50,
-   "savingsPct": 31,
-   "reviews": {
-    "total": 60405,
-    "positivePct": 91
-   },
-   "stock": 405,
-   "region": "Steam REGION FREE",
-   "url": "https://ficca2021.com/g/ai7w5urbcic9990a3d5973f469699a/?f_id=25658&ulp=https%3A%2F%2Fwww.kinguin.net%2Fen%2Fcategory%2F181507%2Flies-of-p-pc-steam-cd-key%3Fnosalesbooster%3D1%26currency%3DUSD",
-   "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1627720/header.jpg?t=1794963244",
-   "checkedAt": "2026-12-19T14:33:32.568Z"
+   "checkedAt": "2026-12-20T14:48:05.883Z"
   },
   {
    "steamId": 493340,
    "title": "Planet Coaster",
    "kinguinName": "Planet Coaster PC Steam CD Key",
    "kinguinId": "31741",
-   "price": 4.08,
+   "price": 4.07,
    "steamPrice": 8.99,
    "steamWas": 44.99,
    "steamDiscountPct": 80,
@@ -312,38 +312,58 @@
     "total": 59596,
     "positivePct": 91
    },
-   "stock": 286,
+   "stock": 285,
    "region": "Steam REGION FREE",
    "url": "https://ficca2021.com/g/ai7w5urbcic9990a3d5973f469699a/?f_id=25658&ulp=https%3A%2F%2Fwww.kinguin.net%2Fen%2Fcategory%2F31741%2Fplanet-coaster-pc-steam-cd-key%3Fnosalesbooster%3D1%26currency%3DUSD",
    "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/493340/header.jpg?t=1782480201",
-   "checkedAt": "2026-12-19T14:33:41.556Z"
+   "checkedAt": "2026-12-20T14:48:10.417Z"
+  },
+  {
+   "steamId": 466560,
+   "title": "Northgard: Definitive Edition",
+   "kinguinName": "Northgard: Definitive Edition PC Steam CD Key",
+   "kinguinId": "34217",
+   "price": 6.89,
+   "steamPrice": 9.79,
+   "steamWas": 34.99,
+   "steamDiscountPct": 72,
+   "savingsPct": 30,
+   "reviews": {
+    "total": 54793,
+    "positivePct": 85
+   },
+   "stock": 604,
+   "region": "Steam REGION FREE",
+   "url": "https://ficca2021.com/g/ai7w5urbcic9990a3d5973f469699a/?f_id=25658&ulp=https%3A%2F%2Fwww.kinguin.net%2Fen%2Fcategory%2F34217%2Fnorthgard-definitive-edition-pc-steam-cd-key%3Fnosalesbooster%3D1%26currency%3DUSD",
+   "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/466560/45008ebe47821718edc5ac93e392023813403e91/header.jpg?t=1791289604",
+   "checkedAt": "2026-12-20T14:48:08.937Z"
   },
   {
    "steamId": 1147560,
    "title": "Skul: The Hero Slayer",
    "kinguinName": "Skul: The Hero Slayer Steam CD Key",
    "kinguinId": "70690",
-   "price": 4.33,
+   "price": 4.53,
    "steamPrice": 9.99,
    "steamWas": 19.99,
    "steamDiscountPct": 50,
-   "savingsPct": 57,
+   "savingsPct": 55,
    "reviews": {
     "total": 51093,
     "positivePct": 93
    },
-   "stock": 419,
+   "stock": 597,
    "region": "Steam REGION FREE",
    "url": "https://ficca2021.com/g/ai7w5urbcic9990a3d5973f469699a/?f_id=25658&ulp=https%3A%2F%2Fwww.kinguin.net%2Fen%2Fcategory%2F70690%2Fskul-the-hero-slayer-steam-cd-key%3Fnosalesbooster%3D1%26currency%3DUSD",
    "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1147560/header.jpg?t=1774420210",
-   "checkedAt": "2026-12-19T14:33:41.554Z"
+   "checkedAt": "2026-12-20T14:48:05.884Z"
   },
   {
    "steamId": 214490,
    "title": "Alien: Isolation",
    "kinguinName": "Alien: Isolation PC Steam CD Key",
    "kinguinId": "10364",
-   "price": 4.04,
+   "price": 4.05,
    "steamPrice": 11.99,
    "steamWas": 39.99,
    "steamDiscountPct": 70,
@@ -352,18 +372,18 @@
     "total": 49323,
     "positivePct": 92
    },
-   "stock": 2126,
+   "stock": 2208,
    "region": "Steam REGION FREE",
    "url": "https://ficca2021.com/g/ai7w5urbcic9990a3d5973f469699a/?f_id=25658&ulp=https%3A%2F%2Fwww.kinguin.net%2Fen%2Fcategory%2F10364%2Falien-isolation-pc-steam-cd-key%3Fnosalesbooster%3D1%26currency%3DUSD",
    "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/214490/header.jpg?t=1793034411",
-   "checkedAt": "2026-12-19T14:33:40.053Z"
+   "checkedAt": "2026-12-20T14:48:04.378Z"
   },
   {
    "steamId": 648350,
    "title": "Jurassic World Evolution",
    "kinguinName": "Jurassic World Evolution PC Steam CD Key",
    "kinguinId": "51602",
-   "price": 5.54,
+   "price": 5.55,
    "steamPrice": 8.99,
    "steamWas": 44.99,
    "steamDiscountPct": 80,
@@ -372,18 +392,18 @@
     "total": 48411,
     "positivePct": 87
    },
-   "stock": 225,
+   "stock": 213,
    "region": "Steam REGION FREE",
    "url": "https://ficca2021.com/g/ai7w5urbcic9990a3d5973f469699a/?f_id=25658&ulp=https%3A%2F%2Fwww.kinguin.net%2Fen%2Fcategory%2F51602%2Fjurassic-world-evolution-pc-steam-cd-key%3Fnosalesbooster%3D1%26currency%3DUSD",
    "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/648350/header.jpg?t=1750957705",
-   "checkedAt": "2026-12-19T14:33:41.556Z"
+   "checkedAt": "2026-12-20T14:48:10.417Z"
   },
   {
    "steamId": 1384160,
    "title": "GUILTY GEAR -STRIVE-",
    "kinguinName": "GUILTY GEAR -STRIVE- PC Steam CD Key",
    "kinguinId": "88587",
-   "price": 13.98,
+   "price": 13.97,
    "steamPrice": 19.99,
    "steamWas": 39.99,
    "steamDiscountPct": 50,
@@ -392,38 +412,38 @@
     "total": 48374,
     "positivePct": 88
    },
-   "stock": 835,
+   "stock": 784,
    "region": "Steam REGION FREE",
    "url": "https://ficca2021.com/g/ai7w5urbcic9990a3d5973f469699a/?f_id=25658&ulp=https%3A%2F%2Fwww.kinguin.net%2Fen%2Fcategory%2F88587%2Fguilty-gear-strive-pc-steam-cd-key%3Fnosalesbooster%3D1%26currency%3DUSD",
    "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1384160/23a7b8f8c96b47ab7ef5f22f33b572a63aaf9fab/header.jpg?t=1796974484",
-   "checkedAt": "2026-12-19T14:33:34.058Z"
+   "checkedAt": "2026-12-20T14:48:01.569Z"
   },
   {
    "steamId": 1129580,
    "title": "Medieval Dynasty",
    "kinguinName": "Medieval Dynasty PC Steam CD Key",
    "kinguinId": "76989",
-   "price": 11.3,
+   "price": 11.23,
    "steamPrice": 17.49,
    "steamWas": 34.99,
    "steamDiscountPct": 50,
-   "savingsPct": 35,
+   "savingsPct": 36,
    "reviews": {
     "total": 43976,
     "positivePct": 90
    },
-   "stock": 2243,
+   "stock": 2191,
    "region": "Steam REGION FREE",
    "url": "https://ficca2021.com/g/ai7w5urbcic9990a3d5973f469699a/?f_id=25658&ulp=https%3A%2F%2Fwww.kinguin.net%2Fen%2Fcategory%2F76989%2Fmedieval-dynasty-pc-steam-cd-key%3Fnosalesbooster%3D1%26currency%3DUSD",
    "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1129580/header.jpg?t=1796381903",
-   "checkedAt": "2026-12-19T14:33:34.059Z"
+   "checkedAt": "2026-12-20T14:48:01.569Z"
   },
   {
    "steamId": 2300320,
    "title": "Farming Simulator 25",
    "kinguinName": "Farming Simulator 25 PC Steam CD Key",
    "kinguinId": "247633",
-   "price": 16.44,
+   "price": 16.43,
    "steamPrice": 24.99,
    "steamWas": 24.99,
    "steamDiscountPct": 0,
@@ -432,42 +452,22 @@
     "total": 43206,
     "positivePct": 88
    },
-   "stock": 1063,
+   "stock": 955,
    "region": "Steam REGION FREE",
    "url": "https://ficca2021.com/g/ai7w5urbcic9990a3d5973f469699a/?f_id=25658&ulp=https%3A%2F%2Fwww.kinguin.net%2Fen%2Fcategory%2F247633%2Ffarming-simulator-25-pc-steam-cd-key%3Fnosalesbooster%3D1%26currency%3DUSD",
    "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2300320/c2a205133d23cd24faf3c152d972a1d0177661b8/header.jpg?t=1793106374",
-   "checkedAt": "2026-12-19T14:33:32.569Z"
-  },
-  {
-   "steamId": 253230,
-   "title": "A Hat in Time",
-   "kinguinName": "A Hat in Time PC Steam CD Key",
-   "kinguinId": "42555",
-   "price": 9.98,
-   "steamPrice": 14.99,
-   "steamWas": 29.99,
-   "steamDiscountPct": 50,
-   "savingsPct": 33,
-   "reviews": {
-    "total": 43102,
-    "positivePct": 97
-   },
-   "stock": 701,
-   "region": "Steam REGION FREE",
-   "url": "https://ficca2021.com/g/ai7w5urbcic9990a3d5973f469699a/?f_id=25658&ulp=https%3A%2F%2Fwww.kinguin.net%2Fen%2Fcategory%2F42555%2Fa-hat-in-time-pc-steam-cd-key%3Fnosalesbooster%3D1%26currency%3DUSD",
-   "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/253230/header.jpg?t=1790173529",
-   "checkedAt": "2026-12-19T14:33:38.556Z"
+   "checkedAt": "2026-12-20T14:48:01.567Z"
   },
   {
    "steamId": 1562700,
    "title": "SANABI",
    "kinguinName": "SANABI PC Steam CD Key",
    "kinguinId": "121745",
-   "price": 5.42,
+   "price": 4.9,
    "steamPrice": 9.74,
    "steamWas": 14.99,
    "steamDiscountPct": 35,
-   "savingsPct": 44,
+   "savingsPct": 50,
    "reviews": {
     "total": 42597,
     "positivePct": 97
@@ -476,7 +476,7 @@
    "region": "Steam REGION FREE",
    "url": "https://ficca2021.com/g/ai7w5urbcic9990a3d5973f469699a/?f_id=25658&ulp=https%3A%2F%2Fwww.kinguin.net%2Fen%2Fcategory%2F121745%2Fsanabi-pc-steam-cd-key%3Fnosalesbooster%3D1%26currency%3DUSD",
    "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1562700/header.jpg?t=1764564242",
-   "checkedAt": "2026-12-19T14:33:41.555Z"
+   "checkedAt": "2026-12-20T14:48:08.937Z"
   },
   {
    "steamId": 4348910,
@@ -492,11 +492,11 @@
     "total": 40457,
     "positivePct": 95
    },
-   "stock": 3302,
+   "stock": 3293,
    "region": "Steam REGION FREE",
    "url": "https://ficca2021.com/g/ai7w5urbcic9990a3d5973f469699a/?f_id=25658&ulp=https%3A%2F%2Fwww.kinguin.net%2Fen%2Fcategory%2F1093430%2Fprobably-stolen-cyberpunk-shopkeeper-sim-pc-steam-cd-key%3Fnosalesbooster%3D1%26currency%3DUSD",
    "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4348910/8e4007011f88fe325fc27b05f676420682c8c6fd/header_alt_assets_3.jpg?t=1797226482",
-   "checkedAt": "2026-12-19T14:33:34.059Z"
+   "checkedAt": "2026-12-20T14:48:01.569Z"
   },
   {
    "steamId": 1244460,
@@ -512,11 +512,11 @@
     "total": 40012,
     "positivePct": 90
    },
-   "stock": 941,
+   "stock": 929,
    "region": "Steam REGION FREE",
    "url": "https://ficca2021.com/g/ai7w5urbcic9990a3d5973f469699a/?f_id=25658&ulp=https%3A%2F%2Fwww.kinguin.net%2Fen%2Fcategory%2F94331%2Fjurassic-world-evolution-2-pc-steam-cd-key%3Fnosalesbooster%3D1%26currency%3DUSD",
    "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1244460/header.jpg?t=1750957701",
-   "checkedAt": "2026-12-19T14:33:38.556Z"
+   "checkedAt": "2026-12-20T14:48:01.570Z"
   },
   {
    "steamId": 933110,
@@ -532,38 +532,38 @@
     "total": 37558,
     "positivePct": 85
    },
-   "stock": 877,
+   "stock": 941,
    "region": "Steam REGION FREE",
    "url": "https://ficca2021.com/g/ai7w5urbcic9990a3d5973f469699a/?f_id=25658&ulp=https%3A%2F%2Fwww.kinguin.net%2Fen%2Fcategory%2F77411%2Fage-of-empires-iii-definitive-edition-pc-steam-cd-key%3Fnosalesbooster%3D1%26currency%3DUSD",
    "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/933110/0f85493ce793ef403f8619e5a0e1406f0c9058b2/header.jpg?t=1789060107",
-   "checkedAt": "2026-12-19T14:33:32.569Z"
+   "checkedAt": "2026-12-20T14:48:01.567Z"
   },
   {
    "steamId": 2186680,
    "title": "Warhammer 40,000: Rogue Trader",
    "kinguinName": "Warhammer 40,000: Rogue Trader PC Steam CD Key",
    "kinguinId": "200985",
-   "price": 6.77,
+   "price": 6.82,
    "steamPrice": 12.49,
    "steamWas": 49.99,
    "steamDiscountPct": 75,
-   "savingsPct": 46,
+   "savingsPct": 45,
    "reviews": {
     "total": 36025,
     "positivePct": 87
    },
-   "stock": 2306,
+   "stock": 2309,
    "region": "Steam REGION FREE",
    "url": "https://ficca2021.com/g/ai7w5urbcic9990a3d5973f469699a/?f_id=25658&ulp=https%3A%2F%2Fwww.kinguin.net%2Fen%2Fcategory%2F200985%2Fwarhammer-40-000-rogue-trader-pc-steam-cd-key%3Fnosalesbooster%3D1%26currency%3DUSD",
    "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2186680/c7b0bd6f233f6c03fa68eee2fd1108a183329230/header.jpg?t=1796743300",
-   "checkedAt": "2026-12-19T14:33:40.052Z"
+   "checkedAt": "2026-12-20T14:48:04.378Z"
   },
   {
    "steamId": 383980,
    "title": "Rivals of Aether",
    "kinguinName": "Rivals of Aether PC Steam CD Key",
    "kinguinId": "20585",
-   "price": 6.9,
+   "price": 6.89,
    "steamPrice": 14.99,
    "steamWas": 29.99,
    "steamDiscountPct": 50,
@@ -572,31 +572,11 @@
     "total": 33597,
     "positivePct": 96
    },
-   "stock": 422,
+   "stock": 414,
    "region": "Steam REGION FREE",
    "url": "https://ficca2021.com/g/ai7w5urbcic9990a3d5973f469699a/?f_id=25658&ulp=https%3A%2F%2Fwww.kinguin.net%2Fen%2Fcategory%2F20585%2Frivals-of-aether-pc-steam-cd-key%3Fnosalesbooster%3D1%26currency%3DUSD",
    "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/383980/header.jpg?t=1721063075",
-   "checkedAt": "2026-12-19T14:33:38.556Z"
-  },
-  {
-   "steamId": 1931770,
-   "title": "Chants of Sennaar",
-   "kinguinName": "Chants of Sennaar PC Steam CD Key",
-   "kinguinId": "181231",
-   "price": 5.88,
-   "steamPrice": 9.99,
-   "steamWas": 19.99,
-   "steamDiscountPct": 50,
-   "savingsPct": 41,
-   "reviews": {
-    "total": 32439,
-    "positivePct": 98
-   },
-   "stock": 618,
-   "region": "Steam REGION FREE",
-   "url": "https://ficca2021.com/g/ai7w5urbcic9990a3d5973f469699a/?f_id=25658&ulp=https%3A%2F%2Fwww.kinguin.net%2Fen%2Fcategory%2F181231%2Fchants-of-sennaar-pc-steam-cd-key%3Fnosalesbooster%3D1%26currency%3DUSD",
-   "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1931770/header.jpg?t=1797432275",
-   "checkedAt": "2026-12-19T14:33:41.555Z"
+   "checkedAt": "2026-12-20T14:48:01.570Z"
   },
   {
    "steamId": 2273430,
@@ -612,11 +592,11 @@
     "total": 31289,
     "positivePct": 94
    },
-   "stock": 1162,
+   "stock": 1159,
    "region": "Steam REGION FREE",
    "url": "https://ficca2021.com/g/ai7w5urbcic9990a3d5973f469699a/?f_id=25658&ulp=https%3A%2F%2Fwww.kinguin.net%2Fen%2Fcategory%2F178549%2Fblazblue-entropy-effect-pc-steam-cd-key%3Fnosalesbooster%3D1%26currency%3DUSD",
    "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2273430/header.jpg?t=1793089517",
-   "checkedAt": "2026-12-19T14:33:40.053Z"
+   "checkedAt": "2026-12-20T14:48:04.378Z"
   },
   {
    "steamId": 1268750,
@@ -632,98 +612,98 @@
     "total": 30020,
     "positivePct": 80
    },
-   "stock": 379,
+   "stock": 375,
    "region": "Steam REGION FREE",
    "url": "https://ficca2021.com/g/ai7w5urbcic9990a3d5973f469699a/?f_id=25658&ulp=https%3A%2F%2Fwww.kinguin.net%2Fen%2Fcategory%2F162941%2Fstarship-troopers-extermination-pc-steam-cd-key%3Fnosalesbooster%3D1%26currency%3DUSD",
    "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1268750/869a9503fbce71bc1bdf9e8d9daddaf968cfbad3/header_alt_assets_5.jpg?t=1796748218",
-   "checkedAt": "2026-12-19T14:33:41.555Z"
+   "checkedAt": "2026-12-20T14:48:07.382Z"
   },
   {
    "steamId": 337320,
    "title": "Paint the Town Red",
    "kinguinName": "Paint the Town Red Steam CD Key",
    "kinguinId": "21322",
-   "price": 6.09,
+   "price": 5.8,
    "steamPrice": 9.99,
    "steamWas": 19.99,
    "steamDiscountPct": 50,
-   "savingsPct": 39,
+   "savingsPct": 42,
    "reviews": {
     "total": 29500,
     "positivePct": 96
    },
-   "stock": 125,
+   "stock": 175,
    "region": "Steam REGION FREE",
    "url": "https://ficca2021.com/g/ai7w5urbcic9990a3d5973f469699a/?f_id=25658&ulp=https%3A%2F%2Fwww.kinguin.net%2Fen%2Fcategory%2F21322%2Fpaint-the-town-red-steam-cd-key%3Fnosalesbooster%3D1%26currency%3DUSD",
    "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/337320/header.jpg?t=1747124279",
-   "checkedAt": "2026-12-19T14:33:41.555Z"
+   "checkedAt": "2026-12-20T14:48:05.885Z"
   },
   {
    "steamId": 3180070,
    "title": "No, I'm not a Human",
    "kinguinName": "No I'm not a Human PC Steam CD Key",
    "kinguinId": "366223",
-   "price": 6.67,
+   "price": 6.96,
    "steamPrice": 11.99,
    "steamWas": 14.99,
    "steamDiscountPct": 20,
-   "savingsPct": 44,
+   "savingsPct": 42,
    "reviews": {
     "total": 28977,
     "positivePct": 93
    },
-   "stock": 743,
+   "stock": 1015,
    "region": "Steam REGION FREE",
    "url": "https://ficca2021.com/g/ai7w5urbcic9990a3d5973f469699a/?f_id=25658&ulp=https%3A%2F%2Fwww.kinguin.net%2Fen%2Fcategory%2F366223%2Fno-i-m-not-a-human-pc-steam-cd-key%3Fnosalesbooster%3D1%26currency%3DUSD",
    "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3180070/fadebc14211b17b5a6603926612ead9294cad9ce/header.jpg?t=1796127036",
-   "checkedAt": "2026-12-19T14:33:41.553Z"
+   "checkedAt": "2026-12-20T14:48:04.379Z"
   },
   {
    "steamId": 1169040,
    "title": "Necesse",
    "kinguinName": "Necesse Steam CD Key",
    "kinguinId": "122461",
-   "price": 5.61,
+   "price": 5.58,
    "steamPrice": 9.74,
    "steamWas": 14.99,
    "steamDiscountPct": 35,
-   "savingsPct": 42,
+   "savingsPct": 43,
    "reviews": {
     "total": 25109,
     "positivePct": 92
    },
-   "stock": 119,
+   "stock": 95,
    "region": "Steam REGION FREE",
    "url": "https://ficca2021.com/g/ai7w5urbcic9990a3d5973f469699a/?f_id=25658&ulp=https%3A%2F%2Fwww.kinguin.net%2Fen%2Fcategory%2F122461%2Fnecesse-steam-cd-key%3Fnosalesbooster%3D1%26currency%3DUSD",
    "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1169040/f174a1bf95172169ec5822676e56428fe3201b23/header_alt_assets_8.jpg?t=1796831983",
-   "checkedAt": "2026-12-19T14:33:41.555Z"
+   "checkedAt": "2026-12-20T14:48:08.937Z"
   },
   {
    "steamId": 1084600,
    "title": "My Time at Sandrock",
    "kinguinName": "My Time at Sandrock Steam CD Key",
    "kinguinId": "119594",
-   "price": 5.39,
+   "price": 5.54,
    "steamPrice": 11.99,
    "steamWas": 39.99,
    "steamDiscountPct": 70,
-   "savingsPct": 55,
+   "savingsPct": 54,
    "reviews": {
     "total": 24383,
     "positivePct": 88
    },
-   "stock": 957,
+   "stock": 944,
    "region": "Steam REGION FREE",
    "url": "https://ficca2021.com/g/ai7w5urbcic9990a3d5973f469699a/?f_id=25658&ulp=https%3A%2F%2Fwww.kinguin.net%2Fen%2Fcategory%2F119594%2Fmy-time-at-sandrock-steam-cd-key%3Fnosalesbooster%3D1%26currency%3DUSD",
    "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1084600/header.jpg?t=1796035160",
-   "checkedAt": "2026-12-19T14:33:40.053Z"
+   "checkedAt": "2026-12-20T14:48:04.379Z"
   },
   {
    "steamId": 1149620,
    "title": "Gas Station Simulator",
    "kinguinName": "Gas Station Simulator PC Steam CD Key",
    "kinguinId": "96236",
-   "price": 5.64,
+   "price": 5.63,
    "steamPrice": 8.99,
    "steamWas": 19.99,
    "steamDiscountPct": 55,
@@ -732,11 +712,11 @@
     "total": 24188,
     "positivePct": 88
    },
-   "stock": 714,
+   "stock": 672,
    "region": "Steam REGION FREE",
    "url": "https://ficca2021.com/g/ai7w5urbcic9990a3d5973f469699a/?f_id=25658&ulp=https%3A%2F%2Fwww.kinguin.net%2Fen%2Fcategory%2F96236%2Fgas-station-simulator-pc-steam-cd-key%3Fnosalesbooster%3D1%26currency%3DUSD",
    "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1149620/ba073f748dc99c26ea9bf8e2eacda8ef449802a2/header.jpg?t=1796920624",
-   "checkedAt": "2026-12-19T14:33:41.556Z"
+   "checkedAt": "2026-12-20T14:48:10.417Z"
   },
   {
    "steamId": 474960,
@@ -752,18 +732,18 @@
     "total": 23541,
     "positivePct": 86
    },
-   "stock": 2286,
+   "stock": 2267,
    "region": "Steam REGION FREE",
    "url": "https://ficca2021.com/g/ai7w5urbcic9990a3d5973f469699a/?f_id=25658&ulp=https%3A%2F%2Fwww.kinguin.net%2Fen%2Fcategory%2F29615%2Fquantum-break-steam-cd-key%3Fnosalesbooster%3D1%26currency%3DUSD",
    "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/474960/header.jpg?t=1773351175",
-   "checkedAt": "2026-12-19T14:33:41.554Z"
+   "checkedAt": "2026-12-20T14:48:05.884Z"
   },
   {
    "steamId": 447020,
    "title": "Farming Simulator 17",
    "kinguinName": "Farming Simulator 17 PC Steam CD Key",
    "kinguinId": "31408",
-   "price": 5.81,
+   "price": 5.82,
    "steamPrice": 14.99,
    "steamWas": 14.99,
    "steamDiscountPct": 0,
@@ -772,11 +752,11 @@
     "total": 23154,
     "positivePct": 93
    },
-   "stock": 259,
+   "stock": 305,
    "region": "Steam REGION FREE",
    "url": "https://ficca2021.com/g/ai7w5urbcic9990a3d5973f469699a/?f_id=25658&ulp=https%3A%2F%2Fwww.kinguin.net%2Fen%2Fcategory%2F31408%2Ffarming-simulator-17-pc-steam-cd-key%3Fnosalesbooster%3D1%26currency%3DUSD",
    "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/447020/header.jpg?t=1658488796",
-   "checkedAt": "2026-12-19T14:33:38.556Z"
+   "checkedAt": "2026-12-20T14:48:01.570Z"
   },
   {
    "steamId": 1948980,
@@ -796,7 +776,7 @@
    "region": "Steam REGION FREE",
    "url": "https://ficca2021.com/g/ai7w5urbcic9990a3d5973f469699a/?f_id=25658&ulp=https%3A%2F%2Fwww.kinguin.net%2Fen%2Fcategory%2F182063%2Fhero-s-adventure-road-to-passion-pc-steam-cd-key%3Fnosalesbooster%3D1%26currency%3DUSD",
    "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1948980/70d06e69886f0dd0fce3e73c453e6f886993bf55/header.jpg?t=1786720220",
-   "checkedAt": "2026-12-19T14:33:34.059Z"
+   "checkedAt": "2026-12-20T14:48:01.569Z"
   },
   {
    "steamId": 2138710,
@@ -812,11 +792,31 @@
     "total": 22928,
     "positivePct": 91
    },
-   "stock": 698,
+   "stock": 716,
    "region": "Steam REGION FREE",
    "url": "https://ficca2021.com/g/ai7w5urbcic9990a3d5973f469699a/?f_id=25658&ulp=https%3A%2F%2Fwww.kinguin.net%2Fen%2Fcategory%2F154729%2Fsifu-steam-cd-key%3Fnosalesbooster%3D1%26currency%3DUSD",
    "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2138710/header.jpg?t=1782742326",
-   "checkedAt": "2026-12-19T14:33:41.555Z"
+   "checkedAt": "2026-12-20T14:48:05.885Z"
+  },
+  {
+   "steamId": 1520370,
+   "title": "Mon Bazou",
+   "kinguinName": "Mon Bazou PC Steam CD Key",
+   "kinguinId": "126332",
+   "price": 4.9,
+   "steamPrice": 9.59,
+   "steamWas": 15.99,
+   "steamDiscountPct": 40,
+   "savingsPct": 49,
+   "reviews": {
+    "total": 20808,
+    "positivePct": 97
+   },
+   "stock": 491,
+   "region": "Steam REGION FREE",
+   "url": "https://ficca2021.com/g/ai7w5urbcic9990a3d5973f469699a/?f_id=25658&ulp=https%3A%2F%2Fwww.kinguin.net%2Fen%2Fcategory%2F126332%2Fmon-bazou-pc-steam-cd-key%3Fnosalesbooster%3D1%26currency%3DUSD",
+   "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1520370/header.jpg?t=1766248603",
+   "checkedAt": "2026-12-20T14:48:08.937Z"
   }
  ]
 }
