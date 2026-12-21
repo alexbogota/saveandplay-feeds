@@ -1,0 +1,220 @@
+{
+ "generatedAt": "2026-12-21T15:12:40.938Z",
+ "feed": {
+  "store": "gamesporium",
+  "feed": "ww",
+  "id": 26884,
+  "products": 3512,
+  "megabytes": 2.5,
+  "seconds": 46,
+  "lastModifiedInFeed": "2026-12-21T07:38:26.000Z"
+ },
+ "rules": {
+  "minSteamPrice": 5,
+  "minSavingsPct": 10,
+  "maxSavingsPct": 85,
+  "minReviews": 500,
+  "minPositive": 80
+ },
+ "count": 11,
+ "deals": [
+  {
+   "steamId": 445220,
+   "title": "Avorion",
+   "productName": "Avorion",
+   "productId": "61728930136394",
+   "price": 9.99,
+   "steamPrice": 12.49,
+   "steamWas": 24.99,
+   "steamDiscountPct": 50,
+   "savingsPct": 20,
+   "reviews": {
+    "total": 13165,
+    "positivePct": 89
+   },
+   "url": "https://flcoz.com/g/702d45gtwoc9990a3d599bfb4062ec/?f_id=26884&ulp=https%3A%2F%2Fgamesporium.com%2Fproducts%2Favorion%3Fvariant%3D61728930136394",
+   "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/445220/header.jpg?t=1797419610",
+   "checkedAt": "2026-12-21T15:12:36.342Z"
+  },
+  {
+   "steamId": 1218210,
+   "title": "Coromon",
+   "productName": "Coromon",
+   "productId": "62656566100298",
+   "price": 4.99,
+   "steamPrice": 5.99,
+   "steamWas": 19.99,
+   "steamDiscountPct": 70,
+   "savingsPct": 17,
+   "reviews": {
+    "total": 6434,
+    "positivePct": 85
+   },
+   "url": "https://flcoz.com/g/702d45gtwoc9990a3d599bfb4062ec/?f_id=26884&ulp=https%3A%2F%2Fgamesporium.com%2Fproducts%2Fcoromon%3Fvariant%3D62656566100298",
+   "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1218210/6005d622740cc34589b36ab64eb2850c406b5432/header.jpg?t=1797516021",
+   "checkedAt": "2026-12-21T15:12:34.863Z"
+  },
+  {
+   "steamId": 960690,
+   "title": "One Step From Eden",
+   "productName": "One Step From Eden",
+   "productId": "68299758928263",
+   "price": 5.99,
+   "steamPrice": 7.99,
+   "steamWas": 19.99,
+   "steamDiscountPct": 60,
+   "savingsPct": 25,
+   "reviews": {
+    "total": 6057,
+    "positivePct": 94
+   },
+   "url": "https://flcoz.com/g/702d45gtwoc9990a3d599bfb4062ec/?f_id=26884&ulp=https%3A%2F%2Fgamesporium.com%2Fproducts%2Fone-step-from-eden%3Fvariant%3D68299758928263",
+   "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/960690/header.jpg?t=1781020092",
+   "checkedAt": "2026-12-21T15:12:33.284Z"
+  },
+  {
+   "steamId": 620590,
+   "title": "Ancestors Legacy",
+   "productName": "Ancestors Legacy",
+   "productId": "61807108555082",
+   "price": 3.48,
+   "steamPrice": 6.99,
+   "steamWas": 34.99,
+   "steamDiscountPct": 80,
+   "savingsPct": 50,
+   "reviews": {
+    "total": 5836,
+    "positivePct": 80
+   },
+   "url": "https://flcoz.com/g/702d45gtwoc9990a3d599bfb4062ec/?f_id=26884&ulp=https%3A%2F%2Fgamesporium.com%2Fproducts%2Fancestors-legacy%3Fvariant%3D61807108555082",
+   "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/620590/header.jpg?t=1787601550",
+   "checkedAt": "2026-12-21T15:12:36.342Z"
+  },
+  {
+   "steamId": 2486740,
+   "title": "Sledders",
+   "productName": "Sledders",
+   "productId": "62657150648650",
+   "price": 16.49,
+   "steamPrice": 19.49,
+   "steamWas": 29.99,
+   "steamDiscountPct": 35,
+   "savingsPct": 15,
+   "reviews": {
+    "total": 4549,
+    "positivePct": 95
+   },
+   "url": "https://flcoz.com/g/702d45gtwoc9990a3d599bfb4062ec/?f_id=26884&ulp=https%3A%2F%2Fgamesporium.com%2Fproducts%2Fsledders%3Fvariant%3D62657150648650",
+   "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2486740/65dc6f79b88321c903fb7398ea4aa89849ce0cae/header.jpg?t=1796033628",
+   "checkedAt": "2026-12-21T15:12:40.938Z"
+  },
+  {
+   "steamId": 1805110,
+   "title": "Solarpunk™",
+   "productName": "Solarpunk™",
+   "productId": "62818503459146",
+   "price": 18.39,
+   "steamPrice": 22.99,
+   "steamWas": 22.99,
+   "steamDiscountPct": 0,
+   "savingsPct": 20,
+   "reviews": {
+    "total": 4226,
+    "positivePct": 82
+   },
+   "url": "https://flcoz.com/g/702d45gtwoc9990a3d599bfb4062ec/?f_id=26884&ulp=https%3A%2F%2Fgamesporium.com%2Fproducts%2Fsolarpunk%E2%84%A21%3Fvariant%3D62818503459146",
+   "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1805110/9512e707770080499c95c50976ff1b6f712a95ba/header.jpg?t=1796919441",
+   "checkedAt": "2026-12-21T15:12:39.353Z"
+  },
+  {
+   "steamId": 1644940,
+   "title": "Loddlenaut",
+   "productName": "Loddlenaut",
+   "productId": "62658291368266",
+   "price": 5.33,
+   "steamPrice": 5.99,
+   "steamWas": 19.99,
+   "steamDiscountPct": 70,
+   "savingsPct": 11,
+   "reviews": {
+    "total": 4000,
+    "positivePct": 98
+   },
+   "url": "https://flcoz.com/g/702d45gtwoc9990a3d599bfb4062ec/?f_id=26884&ulp=https%3A%2F%2Fgamesporium.com%2Fproducts%2Floddlenaut%3Fvariant%3D62658291368266",
+   "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1644940/header.jpg?t=1785749996",
+   "checkedAt": "2026-12-21T15:12:33.284Z"
+  },
+  {
+   "steamId": 2394650,
+   "title": "Crypt Custodian",
+   "productName": "Crypt Custodian",
+   "productId": "61980871688522",
+   "price": 7.99,
+   "steamPrice": 11.99,
+   "steamWas": 19.99,
+   "steamDiscountPct": 40,
+   "savingsPct": 33,
+   "reviews": {
+    "total": 3144,
+    "positivePct": 96
+   },
+   "url": "https://flcoz.com/g/702d45gtwoc9990a3d599bfb4062ec/?f_id=26884&ulp=https%3A%2F%2Fgamesporium.com%2Fproducts%2Fcrypt-custodian%3Fvariant%3D61980871688522",
+   "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2394650/header.jpg?t=1777417867",
+   "checkedAt": "2026-12-21T15:12:37.887Z"
+  },
+  {
+   "steamId": 1875060,
+   "title": "Reus 2",
+   "productName": "Reus 2",
+   "productId": "62655890424138",
+   "price": 7.49,
+   "steamPrice": 9.99,
+   "steamWas": 24.99,
+   "steamDiscountPct": 60,
+   "savingsPct": 25,
+   "reviews": {
+    "total": 2187,
+    "positivePct": 94
+   },
+   "url": "https://flcoz.com/g/702d45gtwoc9990a3d599bfb4062ec/?f_id=26884&ulp=https%3A%2F%2Fgamesporium.com%2Fproducts%2Freus-2%3Fvariant%3D62655890424138",
+   "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1875060/5a0b85fef95e5a64b16c4edc3c143e694bee2acf/header.jpg?t=1796848226",
+   "checkedAt": "2026-12-21T15:12:36.342Z"
+  },
+  {
+   "steamId": 2552310,
+   "title": "Dungeon Inn",
+   "productName": "Dungeon Inn",
+   "productId": "62884822057290",
+   "price": 10.39,
+   "steamPrice": 11.99,
+   "steamWas": 14.99,
+   "steamDiscountPct": 20,
+   "savingsPct": 13,
+   "reviews": {
+    "total": 827,
+    "positivePct": 90
+   },
+   "url": "https://flcoz.com/g/702d45gtwoc9990a3d599bfb4062ec/?f_id=26884&ulp=https%3A%2F%2Fgamesporium.com%2Fproducts%2Fdungeon-inn%3Fvariant%3D62884822057290",
+   "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2552310/f002dbb9fc50036d1284b7e9d40b3046af53cb7f/header.jpg?t=1796362107",
+   "checkedAt": "2026-12-21T15:12:39.353Z"
+  },
+  {
+   "steamId": 1011390,
+   "title": "Field of Glory: Empires",
+   "productName": "Field of Glory: Empires",
+   "productId": "61807993913674",
+   "price": 15.99,
+   "steamPrice": 19.99,
+   "steamWas": 39.99,
+   "steamDiscountPct": 50,
+   "savingsPct": 20,
+   "reviews": {
+    "total": 738,
+    "positivePct": 81
+   },
+   "url": "https://flcoz.com/g/702d45gtwoc9990a3d599bfb4062ec/?f_id=26884&ulp=https%3A%2F%2Fgamesporium.com%2Fproducts%2Ffield-of-glory-empires%3Fvariant%3D61807993913674",
+   "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1011390/header.jpg?t=1728379224",
+   "checkedAt": "2026-12-21T15:12:36.342Z"
+  }
+ ]
+}

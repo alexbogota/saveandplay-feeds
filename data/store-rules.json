@@ -1,0 +1,25 @@
+{
+  "about": "Stores whose product feed (Admitad) is read by scripts/store-deals.mjs: one block = one store, the result is data/<block name>.json, which the main site reads. A new store with a Steam number in its feed = a new block here and a line in data/feeds.json, no new code. feed = which feed of data/feeds.json. columns = the names of the feed's columns. keep = the row is used only when the column has one of these values. excludeNames = words in a product name that mean it is not a plain PC game key. minPrice, maxPrice = store price in USD. minSteamPrice = the current Steam price must be at least this; minSavingsPct = the store must be at least this % cheaper than the CURRENT Steam price (any Steam sale included); maxSavingsPct = cheaper than that looks like a mistake and is not shown. minReviews, minPositive, adultFlags = the Steam check (same as on the main site). minProducts = fewer products in the feed than this means a broken feed: nothing is written. maxOutput = how many games are written, best known first. Gamesporium (21 Dec 2026): the feed has no old price; its columns 'discount' (15%) and 'promotion_id' (WINTERSALE) are NOT included in 'price' (69% of the prices are equal to the current Steam price to the cent), so they are never used for a price.",
+  "gamesporium": {
+    "feed": "ww",
+    "columns": { "id": "id", "name": "name", "price": "price", "steamId": "steam_id", "url": "url", "picture": "picture", "modified": "modified_time" },
+    "keep": {
+      "available": ["true"],
+      "currencyId": ["USD"],
+      "activation_platform": ["Steam"],
+      "delivery_type": ["key"],
+      "edition": ["Game", "Base Game"]
+    },
+    "excludeNames": ["gift", "account", "soundtrack", "season pass", "dlc", "upgrade", "artbook", "wallpaper", "mac"],
+    "minPrice": 2,
+    "maxPrice": 80,
+    "minSteamPrice": 5,
+    "minSavingsPct": 10,
+    "maxSavingsPct": 85,
+    "minReviews": 500,
+    "minPositive": 80,
+    "adultFlags": [1, 3, 4],
+    "minProducts": 500,
+    "maxOutput": 40
+  }
+}

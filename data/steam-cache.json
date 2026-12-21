@@ -8626,6 +8626,12 @@
    "total": 72,
    "reviewsAt": "2026-10-15"
   },
+  "366970": {
+   "pos": 200,
+   "total": 222,
+   "pct": 90,
+   "reviewsAt": "2026-12-21"
+  },
   "367240": {
    "name": "Avenging Angel",
    "type": "game",
@@ -16062,6 +16068,21 @@
    "total": 1196,
    "reviewsAt": "2026-10-19"
   },
+  "620590": {
+   "pos": 4669,
+   "total": 5836,
+   "pct": 80,
+   "reviewsAt": "2026-12-21",
+   "name": "Ancestors Legacy",
+   "type": "game",
+   "age": 17,
+   "descriptors": [
+    2,
+    5
+   ],
+   "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/620590/header.jpg?t=1787601550",
+   "at": "2026-12-21"
+  },
   "620630": {
    "name": "Civil War: 1865",
    "type": "game",
@@ -16153,6 +16174,12 @@
    "pos": 419,
    "total": 508,
    "reviewsAt": "2026-10-11"
+  },
+  "623340": {
+   "pos": 704,
+   "total": 1135,
+   "pct": 62,
+   "reviewsAt": "2026-12-21"
   },
   "624270": {
    "name": "The Painscreek Killings",
@@ -19634,6 +19661,12 @@
    "total": 432,
    "pct": 74,
    "reviewsAt": "2026-12-16"
+  },
+  "783170": {
+   "pos": 595,
+   "total": 959,
+   "pct": 62,
+   "reviewsAt": "2026-12-21"
   },
   "783210": {
    "name": "Aggressors: Ancient Rome",
@@ -26050,6 +26083,12 @@
    "pct": 80,
    "reviewsAt": "2026-12-16"
   },
+  "1083190": {
+   "pos": 171,
+   "total": 211,
+   "pct": 81,
+   "reviewsAt": "2026-12-21"
+  },
   "1084120": {
    "name": "Hindsight 20/20 - Wrath of the Raakshasa",
    "type": "game",
@@ -26585,6 +26624,12 @@
    "total": 69,
    "pct": 76,
    "reviewsAt": "2026-12-16"
+  },
+  "1101790": {
+   "pos": 1328,
+   "total": 1845,
+   "pct": 72,
+   "reviewsAt": "2026-12-21"
   },
   "1102190": {
    "name": "Monster Train",
@@ -29647,6 +29692,18 @@
    "pos": 96606,
    "total": 103811,
    "reviewsAt": "2026-10-14"
+  },
+  "1218210": {
+   "pos": 5469,
+   "total": 6434,
+   "pct": 85,
+   "reviewsAt": "2026-12-21",
+   "name": "Coromon",
+   "type": "game",
+   "age": 0,
+   "descriptors": [],
+   "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1218210/6005d622740cc34589b36ab64eb2850c406b5432/header.jpg?t=1797516021",
+   "at": "2026-12-21"
   },
   "1218640": {
    "name": "Draco Knight",
@@ -33142,6 +33199,12 @@
    "total": 5902,
    "reviewsAt": "2026-12-17",
    "pct": 80
+  },
+  "1368870": {
+   "pos": 369,
+   "total": 429,
+   "pct": 86,
+   "reviewsAt": "2026-12-21"
   },
   "1369370": {
    "name": "Combat Mission Shock Force 2",
@@ -37036,6 +37099,12 @@
    "reviewsAt": "2026-12-17",
    "pct": 75
   },
+  "1538970": {
+   "pos": 1125,
+   "total": 1875,
+   "pct": 60,
+   "reviewsAt": "2026-12-21"
+  },
   "1539080": {
    "name": "The Immortal",
    "type": "game",
@@ -39091,6 +39160,12 @@
    "reviewsAt": "2026-12-17",
    "pct": 75
   },
+  "1633860": {
+   "pos": 69,
+   "total": 69,
+   "pct": 100,
+   "reviewsAt": "2026-12-21"
+  },
   "1634220": {
    "name": "Rytmos",
    "type": "game",
@@ -39296,6 +39371,18 @@
    "total": 645,
    "reviewsAt": "2026-12-17",
    "pct": 72
+  },
+  "1644940": {
+   "pos": 3920,
+   "total": 4000,
+   "pct": 98,
+   "reviewsAt": "2026-12-21",
+   "name": "Loddlenaut",
+   "type": "game",
+   "age": 0,
+   "descriptors": [],
+   "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1644940/header.jpg?t=1785749996",
+   "at": "2026-12-21"
   },
   "1645680": {
    "name": "Zombies Desert and Guns",
@@ -39571,9 +39658,10 @@
    "descriptors": [],
    "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1660840/header.jpg?t=1764600518",
    "at": "2026-10-10",
-   "pos": 591,
-   "total": 800,
-   "reviewsAt": "2026-10-10"
+   "pos": 470,
+   "total": 635,
+   "reviewsAt": "2026-12-21",
+   "pct": 74
   },
   "1660960": {
    "pos": 453,
@@ -42174,6 +42262,12 @@
    "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1780070/header.jpg?t=1790073725",
    "at": "2026-10-23"
   },
+  "1781010": {
+   "pos": 76,
+   "total": 80,
+   "pct": 95,
+   "reviewsAt": "2026-12-21"
+  },
   "1781110": {
    "name": "BlockStar VR",
    "type": "game",
@@ -42819,6 +42913,12 @@
    "total": 22,
    "reviewsAt": "2026-12-17",
    "pct": 72
+  },
+  "1823600": {
+   "pos": 491,
+   "total": 819,
+   "pct": 60,
+   "reviewsAt": "2026-12-21"
   },
   "1824960": {
    "name": "Propagation: Paradise Hotel",
@@ -44416,6 +44516,12 @@
    "reviewsAt": "2026-12-18",
    "pct": 82
   },
+  "1905530": {
+   "pos": 160,
+   "total": 197,
+   "pct": 81,
+   "reviewsAt": "2026-12-21"
+  },
   "1906020": {
    "name": "Drums Rock",
    "type": "game",
@@ -44997,6 +45103,12 @@
    "total": 156,
    "pct": 86,
    "reviewsAt": "2026-12-17"
+  },
+  "1934530": {
+   "pos": 27,
+   "total": 44,
+   "pct": 61,
+   "reviewsAt": "2026-12-21"
   },
   "1934900": {
    "name": "My Slow Life with the Princess Knight and Her Devoted Handmaiden",
@@ -47207,6 +47319,12 @@
    "total": 24,
    "reviewsAt": "2026-12-17",
    "pct": 95
+  },
+  "2067480": {
+   "pos": 23,
+   "total": 30,
+   "pct": 76,
+   "reviewsAt": "2026-12-21"
   },
   "2071430": {
    "name": "Roots of Yggdrasil",
@@ -50737,6 +50855,12 @@
    "reviewsAt": "2026-12-17",
    "pct": 47
   },
+  "2241030": {
+   "pos": 38,
+   "total": 42,
+   "pct": 90,
+   "reviewsAt": "2026-12-21"
+  },
   "2241220": {
    "name": "Beneath Her Starry Sky",
    "type": "game",
@@ -52376,6 +52500,12 @@
    "reviewsAt": "2026-12-17",
    "pct": 73
   },
+  "2337940": {
+   "pos": 13,
+   "total": 13,
+   "pct": 100,
+   "reviewsAt": "2026-12-21"
+  },
   "2338140": {
    "name": "Dokapon Kingdom: Connect",
    "type": "game",
@@ -52968,6 +53098,12 @@
    "total": 1355,
    "reviewsAt": "2026-12-17",
    "pct": 94
+  },
+  "2366050": {
+   "pos": 5,
+   "total": 6,
+   "pct": 83,
+   "reviewsAt": "2026-12-21"
   },
   "2366100": {
    "pos": 10,
@@ -55523,6 +55659,18 @@
    "reviewsAt": "2026-12-16",
    "pct": 55
   },
+  "2486740": {
+   "pos": 4322,
+   "total": 4549,
+   "pct": 95,
+   "reviewsAt": "2026-12-21",
+   "name": "Sledders",
+   "type": "game",
+   "age": 0,
+   "descriptors": [],
+   "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2486740/65dc6f79b88321c903fb7398ea4aa89849ce0cae/header.jpg?t=1796033628",
+   "at": "2026-12-21"
+  },
   "2487060": {
    "name": "Anonymous Hacker Simulator",
    "type": "game",
@@ -56944,6 +57092,18 @@
    "total": 62,
    "reviewsAt": "2026-12-17",
    "pct": 80
+  },
+  "2552310": {
+   "pos": 744,
+   "total": 827,
+   "pct": 90,
+   "reviewsAt": "2026-12-21",
+   "name": "Dungeon Inn",
+   "type": "game",
+   "age": 0,
+   "descriptors": [],
+   "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2552310/f002dbb9fc50036d1284b7e9d40b3046af53cb7f/header.jpg?t=1796362107",
+   "at": "2026-12-21"
   },
   "2552330": {
    "name": "AutoDepth Image Viewer",
@@ -60260,6 +60420,12 @@
    "pos": 86,
    "total": 119,
    "reviewsAt": "2026-10-20"
+  },
+  "2765930": {
+   "pos": 82,
+   "total": 242,
+   "pct": 34,
+   "reviewsAt": "2026-12-21"
   },
   "2766330": {
    "name": "The Visitor Effect: Not an experiment",
@@ -64105,6 +64271,22 @@
    "reviewsAt": "2026-12-17",
    "pct": 91
   },
+  "3029750": {
+   "pos": 1715,
+   "total": 2018,
+   "pct": 85,
+   "reviewsAt": "2026-12-21",
+   "name": "TurretGirls",
+   "type": "game",
+   "age": 0,
+   "descriptors": [
+    1,
+    4,
+    5
+   ],
+   "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3029750/95f1af7367174a4ab28f9f4a999efcdc4bad58b5/header.jpg?t=1797502264",
+   "at": "2026-12-21"
+  },
   "3029870": {
    "name": "TOLD GOD - The legacy of cthulhu",
    "type": "game",
@@ -65455,6 +65637,12 @@
    "total": 154,
    "reviewsAt": "2026-10-14"
   },
+  "3140320": {
+   "pos": 8,
+   "total": 9,
+   "pct": 88,
+   "reviewsAt": "2026-12-21"
+  },
   "3141580": {
    "name": "台北仲夏夜之梦",
    "type": "game",
@@ -65705,9 +65893,10 @@
    ],
    "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3168260/f71eb7d97da431faa327c82af553bd65ac78a101/header.jpg?t=1788364232",
    "at": "2026-10-12",
-   "pos": 669,
-   "total": 1009,
-   "reviewsAt": "2026-10-12"
+   "pos": 591,
+   "total": 895,
+   "reviewsAt": "2026-12-21",
+   "pct": 66
   },
   "3168310": {
    "name": "True Fear: Forsaken Souls Part 3",
@@ -65755,6 +65944,12 @@
    "total": 120,
    "reviewsAt": "2026-12-17",
    "pct": 96
+  },
+  "3170370": {
+   "pos": 12,
+   "total": 14,
+   "pct": 85,
+   "reviewsAt": "2026-12-21"
   },
   "3170570": {
    "name": "Backyard Football '99",
@@ -68495,9 +68690,10 @@
    "descriptors": [],
    "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3393240/cddf1d364b55c867151f3998097bb8fe0ccd88dd/header.jpg?t=1790694000",
    "at": "2026-10-20",
-   "pos": 478,
-   "total": 819,
-   "reviewsAt": "2026-10-20"
+   "pos": 456,
+   "total": 800,
+   "reviewsAt": "2026-12-21",
+   "pct": 57
   },
   "3394690": {
    "name": "Steel Judgment",
@@ -70771,9 +70967,10 @@
    "descriptors": [],
    "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3656800/ea750f90cc32c79a12a471b1e67fcc57e23173f9/header.jpg?t=1791210885",
    "at": "2026-10-10",
-   "pos": 3297,
-   "total": 4335,
-   "reviewsAt": "2026-10-10"
+   "pos": 2059,
+   "total": 2640,
+   "reviewsAt": "2026-12-21",
+   "pct": 78
   },
   "3657210": {
    "name": "Amanda the Adventurer 3",
@@ -71034,6 +71231,12 @@
    "pos": 34,
    "total": 35,
    "reviewsAt": "2026-10-19"
+  },
+  "3679930": {
+   "pos": 288,
+   "total": 406,
+   "pct": 71,
+   "reviewsAt": "2026-12-21"
   },
   "3680420": {
    "name": "Green Ember: Helmer in the Dragon Tomb",
@@ -71339,6 +71542,12 @@
    "total": 2713,
    "reviewsAt": "2026-12-17",
    "pct": 92
+  },
+  "3714450": {
+   "pos": 852,
+   "total": 1608,
+   "pct": 53,
+   "reviewsAt": "2026-12-21"
   },
   "3715390": {
    "name": "Star Gun",
@@ -73680,6 +73889,12 @@
    "reviewsAt": "2026-12-17",
    "pct": 65
   },
+  "4066520": {
+   "pos": 364,
+   "total": 391,
+   "pct": 93,
+   "reviewsAt": "2026-12-21"
+  },
   "4069260": {
    "name": "Cards Lie",
    "type": "game",
@@ -74444,6 +74659,12 @@
    "pct": 70,
    "reviewsAt": "2026-12-17"
   },
+  "4222670": {
+   "pos": 19,
+   "total": 22,
+   "pct": 86,
+   "reviewsAt": "2026-12-21"
+  },
   "4224220": {
    "name": "Skatesterre",
    "type": "game",
@@ -74757,6 +74978,12 @@
    "total": 13,
    "reviewsAt": "2026-12-17",
    "pct": 100
+  },
+  "4264440": {
+   "pos": 19,
+   "total": 19,
+   "pct": 100,
+   "reviewsAt": "2026-12-21"
   },
   "4265120": {
    "name": "PlatyGuard: Swarm Slayer",
@@ -75278,6 +75505,12 @@
    "descriptors": [],
    "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4369130/38e4fbdd2a2a1878e31bee04bd0bc65101465eec/header_alt_assets_2.jpg?t=1796392760",
    "at": "2026-12-17"
+  },
+  "4369750": {
+   "pos": 24,
+   "total": 28,
+   "pct": 85,
+   "reviewsAt": "2026-12-21"
   },
   "4371450": {
    "name": "Arctic Shift: Fuel Station",
@@ -76103,6 +76336,18 @@
    "total": 4,
    "pct": 100,
    "reviewsAt": "2026-12-17"
+  },
+  "4635240": {
+   "pos": 9,
+   "total": 14,
+   "pct": 64,
+   "reviewsAt": "2026-12-21"
+  },
+  "4635250": {
+   "pos": 7,
+   "total": 14,
+   "pct": 50,
+   "reviewsAt": "2026-12-21"
   },
   "4645200": {
    "name": "Rogue Realm: Guardian Grids",

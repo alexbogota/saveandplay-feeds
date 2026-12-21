@@ -4,6 +4,7 @@ name: Kinguin deals
 # GitHub -> Actions -> "Kinguin deals" -> Run workflow.
 # It reads the Kinguin product feed (Admitad), keeps the PC games whose key is clearly cheaper than the current Steam price,
 # checks them on Steam (reviews, content flags) and saves data/kinguin.json. The main site reads that small file.
+# Before that it does the same for the other stores with a feed (scripts/store-deals.mjs, settings in data/store-rules.json).
 # The run page (Summary) shows how many products dropped out at every step.
 # The access key comes from GitHub Secrets (ADMITAD_FEED_USER, ADMITAD_FEED_CODE) and is never printed or saved.
 # This repository is public on purpose: Actions minutes are free and unlimited here.
@@ -32,17 +33,28 @@ jobs:
         with:
           node-version: 22
 
+      # The other stores with a feed (data/store-rules.json: Gamesporium). About a minute. A store that fails must not stop Kinguin.
+      - name: Find the deals of the other stores
+        continue-on-error: true
+        timeout-minutes: 15
+        env:
+          ADMITAD_FEED_USER: ${{ secrets.ADMITAD_FEED_USER }}
+          ADMITAD_FEED_CODE: ${{ secrets.ADMITAD_FEED_CODE }}
+        run: node scripts/store-deals.mjs
+
       - name: Find the Kinguin deals
         env:
           ADMITAD_FEED_USER: ${{ secrets.ADMITAD_FEED_USER }}
           ADMITAD_FEED_CODE: ${{ secrets.ADMITAD_FEED_CODE }}
         run: node scripts/kinguin-deals.mjs
 
+      # Also after a Kinguin failure: the files of the other stores are ready by then, and each program writes its file only when it is complete.
       - name: Save the result
+        if: ${{ !cancelled() }}
         run: |
           git config user.name "saveandplay-bot"
           git config user.email "bot@saveandplay.com"
-          git add data/kinguin.json data/steam-cache.json reports/kinguin-summary.md
+          git add data/*.json reports/*.md
           if git diff --cached --quiet; then
             echo "Nothing changed."
             exit 0

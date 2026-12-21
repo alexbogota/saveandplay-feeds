@@ -6,5 +6,11 @@
       "uk-eur": 25659,
       "ingame-goods-en-eur": 25883
     }
+  },
+  "gamesporium": {
+    "site": 3008024,
+    "feeds": {
+      "ww": 26884
+    }
   }
 }
