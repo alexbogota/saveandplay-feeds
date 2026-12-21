@@ -7516,6 +7516,12 @@
    "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/339340/header.jpg?t=1768953920",
    "at": "2026-10-13"
   },
+  "339460": {
+   "pos": 20,
+   "total": 28,
+   "pct": 71,
+   "reviewsAt": "2026-12-21"
+  },
   "339690": {
    "name": "Paperbound",
    "type": "game",
@@ -27119,10 +27125,11 @@
    "age": 0,
    "descriptors": [],
    "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1121420/header.jpg?t=1606359579",
-   "at": "2026-10-14",
-   "pos": 1006,
-   "total": 1096,
-   "reviewsAt": "2026-10-14"
+   "at": "2026-12-21",
+   "pos": 959,
+   "total": 1054,
+   "reviewsAt": "2026-12-21",
+   "pct": 91
   },
   "1122690": {
    "name": "Last Stop",
@@ -44357,6 +44364,12 @@
    "total": 198,
    "reviewsAt": "2026-12-17",
    "pct": 67
+  },
+  "1897860": {
+   "pos": 92,
+   "total": 119,
+   "pct": 77,
+   "reviewsAt": "2026-12-21"
   },
   "1898290": {
    "name": "LEGO® Bricktales",
@@ -64579,6 +64592,18 @@
    "reviewsAt": "2026-12-17",
    "pct": 73
   },
+  "3053950": {
+   "pos": 3613,
+   "total": 3927,
+   "pct": 92,
+   "reviewsAt": "2026-12-21",
+   "name": "Dungeon Rampage Remastered",
+   "type": "game",
+   "age": 0,
+   "descriptors": [],
+   "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3053950/fbaba7766f2a8cfed0a87fc21c51e0884b16a861/header.jpg?t=1797285866",
+   "at": "2026-12-21"
+  },
   "3054690": {
    "name": "NORSE: Oath of Blood",
    "type": "game",
@@ -65571,6 +65596,18 @@
    "total": 787,
    "reviewsAt": "2026-12-17",
    "pct": 78
+  },
+  "3132930": {
+   "pos": 2128,
+   "total": 2288,
+   "pct": 93,
+   "reviewsAt": "2026-12-21",
+   "name": "Monument Valley 3",
+   "type": "game",
+   "age": 0,
+   "descriptors": [],
+   "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3132930/c0db70a357f790d3ab1ec4058f9bc746297032a4/header.jpg?t=1775663813",
+   "at": "2026-12-21"
   },
   "3133020": {
    "name": "Cozyrama",
@@ -69432,6 +69469,12 @@
    "total": 56,
    "reviewsAt": "2026-12-17",
    "pct": 100
+  },
+  "3462780": {
+   "pos": 14,
+   "total": 14,
+   "pct": 100,
+   "reviewsAt": "2026-12-21"
   },
   "3464970": {
    "pos": 305,
@@ -73937,6 +73980,12 @@
    "reviewsAt": "2026-12-17",
    "pct": 85
   },
+  "4076070": {
+   "pos": 4,
+   "total": 4,
+   "pct": 100,
+   "reviewsAt": "2026-12-21"
+  },
   "4078160": {
    "pos": 13,
    "total": 14,
@@ -74514,6 +74563,12 @@
    "total": 94,
    "pct": 72,
    "reviewsAt": "2026-12-17"
+  },
+  "4193010": {
+   "pos": 55,
+   "total": 74,
+   "pct": 74,
+   "reviewsAt": "2026-12-21"
   },
   "4194550": {
    "name": "ElectroFix Simulator",
@@ -76228,6 +76283,12 @@
    "pct": 57,
    "reviewsAt": "2026-12-18"
   },
+  "4583020": {
+   "pos": 10,
+   "total": 10,
+   "pct": 100,
+   "reviewsAt": "2026-12-21"
+  },
   "4584440": {
    "pos": 1,
    "total": 3,
@@ -76883,6 +76944,12 @@
    "pos": 0,
    "total": 0,
    "reviewsAt": "2026-10-18"
+  },
+  "4854120": {
+   "pos": 56,
+   "total": 65,
+   "pct": 86,
+   "reviewsAt": "2026-12-21"
   },
   "4868390": {
    "pos": 19,

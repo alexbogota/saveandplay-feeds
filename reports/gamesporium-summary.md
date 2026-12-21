@@ -1,6 +1,6 @@
 # gamesporium deals, 2026-12-21
 
-Games written to data/gamesporium.json: **11**. Feed: 3512 products, 2.5 MB, all together 46 s.
+Games written to data/gamesporium.json: **11**. Feed: 3512 products, 2.5 MB, all together 36 s.
 
 | Step | Count |
 |---|---|
