@@ -1,6 +1,6 @@
 # Kinguin deals, 2026-12-21
 
-Games written to data/kinguin.json: **40**. Feed: 147254 products, 206.1 MB, 121 s. Steam requests: 129 (failed: 0).
+Games written to data/kinguin.json: **40**. Feed: 147254 products, 206.1 MB, 144 s. Steam requests: 126 (failed: 0).
 
 | Step | Count |
 |---|---|
@@ -19,18 +19,18 @@ Games written to data/kinguin.json: **40**. Feed: 147254 products, 206.1 MB, 121
 | steam price: asked | 12492 |
 | steam price: noSteamPrice | 1675 |
 | steam price: steamUnknown | 0 |
-| steam price: steamTooCheap | 6674 |
-| steam price: notCheaperEnough | 2195 |
+| steam price: steamTooCheap | 6676 |
+| steam price: notCheaperEnough | 2193 |
 | steam price: tooGoodToBeTrue | 20 |
 | steam price: passed | 1928 |
 | quality: looked | 1928 |
-| quality: fewReviews | 1393 |
+| quality: fewReviews | 1394 |
 | quality: lowScore | 166 |
 | quality: notAGame | 0 |
 | quality: otherEdition | 48 |
 | quality: adult | 25 |
 | quality: steamError | 0 |
-| quality: accepted | 296 |
+| quality: accepted | 295 |
 
 | Game | Kinguin | Steam now | Cheaper | Reviews |
 |---|---|---|---|---|
