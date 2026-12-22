@@ -6201,9 +6201,10 @@
    "descriptors": [],
    "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/307960/header.jpg?t=1796806045",
    "at": "2026-12-11",
-   "pos": 7918,
-   "total": 10001,
-   "reviewsAt": "2026-10-12"
+   "pos": 7019,
+   "total": 8885,
+   "reviewsAt": "2026-12-22",
+   "pct": 79
   },
   "307980": {
    "name": "Cricket Captain 2014",
@@ -9762,6 +9763,18 @@
    ],
    "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/400910/header.jpg?t=1728971155",
    "at": "2026-10-15"
+  },
+  "400940": {
+   "pos": 1348,
+   "total": 1664,
+   "pct": 81,
+   "reviewsAt": "2026-12-22",
+   "name": "Budget Cuts",
+   "type": "game",
+   "age": 0,
+   "descriptors": [],
+   "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/400940/header.jpg?t=1743712406",
+   "at": "2026-12-22"
   },
   "401290": {
    "name": "Nusakana",
@@ -14979,6 +14992,18 @@
    "pct": 77,
    "reviewsAt": "2026-12-17"
   },
+  "586140": {
+   "pos": 8978,
+   "total": 10319,
+   "pct": 87,
+   "reviewsAt": "2026-12-22",
+   "name": "BlazBlue Centralfiction",
+   "type": "game",
+   "age": 0,
+   "descriptors": [],
+   "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/586140/header.jpg?t=1788400289",
+   "at": "2026-12-22"
+  },
   "586200": {
    "pos": 1724,
    "total": 2428,
@@ -16115,7 +16140,11 @@
    "age": 0,
    "descriptors": [],
    "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/621060/header.jpg?t=1653555111",
-   "at": "2026-10-23"
+   "at": "2026-12-22",
+   "pos": 39268,
+   "total": 42224,
+   "pct": 93,
+   "reviewsAt": "2026-12-22"
   },
   "621220": {
    "name": "Nantucket",
@@ -31426,11 +31455,12 @@
    "type": "game",
    "age": 0,
    "descriptors": [],
-   "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1290760/0597c37eda9adcf38d403e14b3d454d5b3ed8f72/header.jpg?t=1782911717",
-   "at": "2026-10-14",
-   "pos": 745,
-   "total": 775,
-   "reviewsAt": "2026-10-14"
+   "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1290760/0597c37eda9adcf38d403e14b3d454d5b3ed8f72/header.jpg?t=1793104811",
+   "at": "2026-12-22",
+   "pos": 712,
+   "total": 749,
+   "reviewsAt": "2026-12-22",
+   "pct": 95
   },
   "1290780": {
    "name": "Residual",
@@ -34499,6 +34529,18 @@
    "descriptors": [],
    "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1427340/header.jpg?t=1778534672",
    "at": "2026-12-17"
+  },
+  "1428100": {
+   "pos": 1309,
+   "total": 1438,
+   "pct": 91,
+   "reviewsAt": "2026-12-22",
+   "name": "Instruments of Destruction",
+   "type": "game",
+   "age": 0,
+   "descriptors": [],
+   "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1428100/header.jpg?t=1796122993",
+   "at": "2026-12-22"
   },
   "1428520": {
    "pos": 691,
@@ -38221,9 +38263,10 @@
    "descriptors": [],
    "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1591530/header.jpg?t=1775536145",
    "at": "2026-11-29",
-   "pos": 1293,
-   "total": 1577,
-   "reviewsAt": "2026-10-11"
+   "pos": 1077,
+   "total": 1330,
+   "reviewsAt": "2026-12-22",
+   "pct": 81
   },
   "1591560": {
    "name": "Tiny Vikings",
@@ -42964,6 +43007,12 @@
    "total": 35,
    "reviewsAt": "2026-12-17",
    "pct": 97
+  },
+  "1829370": {
+   "pos": 61,
+   "total": 76,
+   "pct": 80,
+   "reviewsAt": "2026-12-22"
   },
   "1829450": {
    "pos": 47,
@@ -59339,10 +59388,11 @@
     5
    ],
    "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2695430/header.jpg?t=1774544326",
-   "at": "2026-10-12",
-   "pos": 1187,
-   "total": 1426,
-   "reviewsAt": "2026-10-12"
+   "at": "2026-12-22",
+   "pos": 755,
+   "total": 932,
+   "reviewsAt": "2026-12-22",
+   "pct": 81
   },
   "2695940": {
    "name": "PANICORE",
@@ -64576,9 +64626,10 @@
    "descriptors": [],
    "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3051490/a5765a85a3ee42660385315efb0a4e3c59c00b02/header.jpg?t=1786450661",
    "at": "2026-10-12",
-   "pos": 49,
-   "total": 56,
-   "reviewsAt": "2026-10-12"
+   "pos": 38,
+   "total": 41,
+   "reviewsAt": "2026-12-22",
+   "pct": 92
   },
   "3052500": {
    "name": "ColdRidge",
@@ -64673,10 +64724,11 @@
     5
    ],
    "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3065030/42250e3fa39c282922ae9452bf751560120bda58/header.jpg?t=1783444311",
-   "at": "2026-10-20",
-   "pos": 640,
-   "total": 703,
-   "reviewsAt": "2026-10-20"
+   "at": "2026-12-22",
+   "pos": 677,
+   "total": 744,
+   "reviewsAt": "2026-12-22",
+   "pct": 91
   },
   "3065870": {
    "name": "Varthos - Heir to the Throne",
@@ -65214,6 +65266,21 @@
    "pct": 81,
    "reviewsAt": "2026-12-17"
   },
+  "3100310": {
+   "pos": 1988,
+   "total": 2259,
+   "pct": 88,
+   "reviewsAt": "2026-12-22",
+   "name": "Arms of God",
+   "type": "game",
+   "age": 0,
+   "descriptors": [
+    2,
+    5
+   ],
+   "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3100310/5a7dfaf53d8dafd1bc87c6d15b530bcf21e853e4/header_alt_assets_9.jpg?t=1797579582",
+   "at": "2026-12-22"
+  },
   "3101230": {
    "pos": 2,
    "total": 4,
@@ -65673,6 +65740,12 @@
    "pos": 132,
    "total": 154,
    "reviewsAt": "2026-10-14"
+  },
+  "3140180": {
+   "pos": 311,
+   "total": 389,
+   "pct": 80,
+   "reviewsAt": "2026-12-22"
   },
   "3140320": {
    "pos": 8,
@@ -71655,6 +71728,21 @@
    "reviewsAt": "2026-12-17",
    "pct": 66
   },
+  "3722330": {
+   "pos": 13299,
+   "total": 14943,
+   "pct": 89,
+   "reviewsAt": "2026-12-22",
+   "name": "Shift At Midnight",
+   "type": "game",
+   "age": 0,
+   "descriptors": [
+    2,
+    5
+   ],
+   "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3722330/49ecbe3893d5369ffedb17dc3d14a47d702f883a/header_alt_assets_2.jpg?t=1797350071",
+   "at": "2026-12-22"
+  },
   "3725650": {
    "name": "Deliria",
    "type": "game",
@@ -76386,6 +76474,12 @@
    "pct": 33,
    "reviewsAt": "2026-12-17"
   },
+  "4617520": {
+   "pos": 0,
+   "total": 0,
+   "pct": 0,
+   "reviewsAt": "2026-12-22"
+  },
   "4618670": {
    "pos": 69,
    "total": 89,
@@ -76691,6 +76785,12 @@
    "total": 9,
    "pct": 33,
    "reviewsAt": "2026-12-17"
+  },
+  "4756230": {
+   "pos": 1,
+   "total": 1,
+   "pct": 100,
+   "reviewsAt": "2026-12-22"
   },
   "4758150": {
    "pos": 3,
@@ -77590,6 +77690,12 @@
    "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5101960/b410c700f03fb3f65478e393cf864f90e7a1a57c/header.jpg?t=1794521753",
    "at": "2026-12-17"
   },
+  "5102360": {
+   "pos": 0,
+   "total": 0,
+   "pct": 0,
+   "reviewsAt": "2026-12-22"
+  },
   "5107750": {
    "pos": 0,
    "total": 1,
@@ -77943,6 +78049,12 @@
    "total": 0,
    "pct": 0,
    "reviewsAt": "2026-12-17"
+  },
+  "5454600": {
+   "pos": 35,
+   "total": 38,
+   "pct": 92,
+   "reviewsAt": "2026-12-22"
   },
   "5469830": {
    "pos": 11,
