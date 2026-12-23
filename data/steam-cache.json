@@ -7839,6 +7839,18 @@
    "pct": 76,
    "reviewsAt": "2026-12-17"
   },
+  "347800": {
+   "pos": 848,
+   "total": 1010,
+   "pct": 84,
+   "reviewsAt": "2026-12-23",
+   "name": "Ghost Song",
+   "type": "game",
+   "age": 0,
+   "descriptors": [],
+   "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/347800/header.jpg?t=1773693849",
+   "at": "2026-12-23"
+  },
   "347940": {
    "name": "Forsaken Isle",
    "type": "game",
@@ -10667,6 +10679,12 @@
    "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/427730/header.jpg?t=1797378819",
    "at": "2026-12-17"
   },
+  "428370": {
+   "pos": 606,
+   "total": 798,
+   "pct": 76,
+   "reviewsAt": "2026-12-23"
+  },
   "428510": {
    "name": "Solitaire Christmas. Match 2 Cards",
    "type": "game",
@@ -12340,10 +12358,11 @@
    "age": 13,
    "descriptors": [],
    "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/492720/header.jpg?t=1755702256",
-   "at": "2026-10-11",
-   "pos": 25962,
-   "total": 29595,
-   "reviewsAt": "2026-10-11"
+   "at": "2026-12-23",
+   "pos": 17501,
+   "total": 20116,
+   "reviewsAt": "2026-12-23",
+   "pct": 87
   },
   "493310": {
    "name": "Requiem: Avenging Angel",
@@ -22890,7 +22909,11 @@
     5
    ],
    "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/945710/d0a5afaad9a8996be70798dc66b337139e0d10a4/header.jpg?t=1788176821",
-   "at": "2026-10-13"
+   "at": "2026-10-13",
+   "pos": 1388,
+   "total": 1876,
+   "pct": 74,
+   "reviewsAt": "2026-12-23"
   },
   "946030": {
    "name": "Axiom Verge 2",
@@ -34759,9 +34782,10 @@
    "descriptors": [],
    "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1435790/413708a2da512607f70bb22b29270359586c6e5f/header.jpg?t=1795254692",
    "at": "2026-11-29",
-   "pos": 18260,
-   "total": 19453,
-   "reviewsAt": "2026-10-14"
+   "pos": 15569,
+   "total": 16741,
+   "reviewsAt": "2026-12-23",
+   "pct": 93
   },
   "1435970": {
    "name": "Anomalous",
@@ -36654,6 +36678,12 @@
    "total": 146,
    "pct": 61,
    "reviewsAt": "2026-12-17"
+  },
+  "1515570": {
+   "pos": 29,
+   "total": 41,
+   "pct": 70,
+   "reviewsAt": "2026-12-23"
   },
   "1515900": {
    "name": "Heaven Dust 2",
@@ -59724,6 +59754,12 @@
    "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2716400/header.jpg?t=1782893698",
    "at": "2026-12-17"
   },
+  "2716830": {
+   "pos": 74,
+   "total": 85,
+   "pct": 87,
+   "reviewsAt": "2026-12-23"
+  },
   "2717010": {
    "name": "KALPA: Cosmic Symphony",
    "type": "game",
@@ -66618,6 +66654,12 @@
    "pos": 66,
    "total": 76,
    "reviewsAt": "2026-10-19"
+  },
+  "3212820": {
+   "pos": 61,
+   "total": 82,
+   "pct": 74,
+   "reviewsAt": "2026-12-23"
   },
   "3213120": {
    "name": "Machinefall",
@@ -73567,6 +73609,12 @@
    "reviewsAt": "2026-12-17",
    "pct": 100
   },
+  "3989790": {
+   "pos": 107,
+   "total": 115,
+   "pct": 93,
+   "reviewsAt": "2026-12-23"
+  },
   "3992260": {
    "pos": 427,
    "total": 469,
@@ -75023,6 +75071,12 @@
    "pos": 491,
    "total": 660,
    "reviewsAt": "2026-10-19"
+  },
+  "4250370": {
+   "pos": 12,
+   "total": 17,
+   "pct": 70,
+   "reviewsAt": "2026-12-23"
   },
   "4251370": {
    "pos": 93,

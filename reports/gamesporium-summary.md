@@ -1,19 +1,19 @@
-# gamesporium deals, 2026-12-22
+# gamesporium deals, 2026-12-23
 
-Games written to data/gamesporium.json: **12**. Feed: 3579 products, 2.5 MB, all together 39 s.
+Games written to data/gamesporium.json: **12**. Feed: 3578 products, 2.5 MB, all together 36 s.
 
 | Step | Count |
 |---|---|
-| feed: products | 3579 |
+| feed: products | 3578 |
 | feed: kept | 3349 |
 | feed: withSteamNumber | 2926 |
 | feed: nameOk | 2830 |
 | feed: priceInRange | 2318 |
-| feed: uniqueGames | 2290 |
+| feed: uniqueGames | 2288 |
 | steam price: noAnswer | 0 |
-| steam price: noPrice | 16 |
-| steam price: steamTooCheap | 1018 |
-| steam price: notCheaperEnough | 1198 |
+| steam price: noPrice | 14 |
+| steam price: steamTooCheap | 1016 |
+| steam price: notCheaperEnough | 1200 |
 | steam price: tooCheap | 0 |
 | steam price: passed | 58 |
 | quality: fewReviews | 32 |

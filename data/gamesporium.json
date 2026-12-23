@@ -1,13 +1,13 @@
 {
- "generatedAt": "2026-12-22T16:00:51.404Z",
+ "generatedAt": "2026-12-23T15:55:10.846Z",
  "feed": {
   "store": "gamesporium",
   "feed": "ww",
   "id": 26884,
-  "products": 3579,
+  "products": 3578,
   "megabytes": 2.5,
-  "seconds": 39,
-  "lastModifiedInFeed": "2026-12-22T07:43:48.000Z"
+  "seconds": 36,
+  "lastModifiedInFeed": "2026-12-23T07:39:26.000Z"
  },
  "rules": {
   "minSteamPrice": 5,
@@ -34,7 +34,7 @@
    },
    "url": "https://flcoz.com/g/702d45gtwoc9990a3d599bfb4062ec/?f_id=26884&ulp=https%3A%2F%2Fgamesporium.com%2Fproducts%2Favorion%3Fvariant%3D61728930136394",
    "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/445220/header.jpg?t=1797419610",
-   "checkedAt": "2026-12-22T16:00:51.403Z"
+   "checkedAt": "2026-12-23T15:55:10.846Z"
   },
   {
    "steamId": 1218210,
@@ -52,7 +52,7 @@
    },
    "url": "https://flcoz.com/g/702d45gtwoc9990a3d599bfb4062ec/?f_id=26884&ulp=https%3A%2F%2Fgamesporium.com%2Fproducts%2Fcoromon%3Fvariant%3D62656566100298",
    "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1218210/6005d622740cc34589b36ab64eb2850c406b5432/header.jpg?t=1797516021",
-   "checkedAt": "2026-12-22T16:00:51.403Z"
+   "checkedAt": "2026-12-23T15:55:10.846Z"
   },
   {
    "steamId": 960690,
@@ -70,7 +70,7 @@
    },
    "url": "https://flcoz.com/g/702d45gtwoc9990a3d599bfb4062ec/?f_id=26884&ulp=https%3A%2F%2Fgamesporium.com%2Fproducts%2Fone-step-from-eden%3Fvariant%3D68299758928263",
    "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/960690/header.jpg?t=1781020092",
-   "checkedAt": "2026-12-22T16:00:51.403Z"
+   "checkedAt": "2026-12-23T15:55:10.845Z"
   },
   {
    "steamId": 620590,
@@ -88,7 +88,7 @@
    },
    "url": "https://flcoz.com/g/702d45gtwoc9990a3d599bfb4062ec/?f_id=26884&ulp=https%3A%2F%2Fgamesporium.com%2Fproducts%2Fancestors-legacy%3Fvariant%3D61807108555082",
    "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/620590/header.jpg?t=1787601550",
-   "checkedAt": "2026-12-22T16:00:51.403Z"
+   "checkedAt": "2026-12-23T15:55:10.846Z"
   },
   {
    "steamId": 2486740,
@@ -106,7 +106,7 @@
    },
    "url": "https://flcoz.com/g/702d45gtwoc9990a3d599bfb4062ec/?f_id=26884&ulp=https%3A%2F%2Fgamesporium.com%2Fproducts%2Fsledders%3Fvariant%3D62657150648650",
    "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2486740/65dc6f79b88321c903fb7398ea4aa89849ce0cae/header.jpg?t=1796033628",
-   "checkedAt": "2026-12-22T16:00:51.404Z"
+   "checkedAt": "2026-12-23T15:55:10.846Z"
   },
   {
    "steamId": 1805110,
@@ -124,7 +124,7 @@
    },
    "url": "https://flcoz.com/g/702d45gtwoc9990a3d599bfb4062ec/?f_id=26884&ulp=https%3A%2F%2Fgamesporium.com%2Fproducts%2Fsolarpunk%E2%84%A21%3Fvariant%3D62818503459146",
    "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1805110/9512e707770080499c95c50976ff1b6f712a95ba/header.jpg?t=1796919441",
-   "checkedAt": "2026-12-22T16:00:51.404Z"
+   "checkedAt": "2026-12-23T15:55:10.846Z"
   },
   {
    "steamId": 1644940,
@@ -142,7 +142,7 @@
    },
    "url": "https://flcoz.com/g/702d45gtwoc9990a3d599bfb4062ec/?f_id=26884&ulp=https%3A%2F%2Fgamesporium.com%2Fproducts%2Floddlenaut%3Fvariant%3D62658291368266",
    "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1644940/header.jpg?t=1785749996",
-   "checkedAt": "2026-12-22T16:00:50.005Z"
+   "checkedAt": "2026-12-23T15:55:10.845Z"
   },
   {
    "steamId": 2394650,
@@ -160,7 +160,7 @@
    },
    "url": "https://flcoz.com/g/702d45gtwoc9990a3d599bfb4062ec/?f_id=26884&ulp=https%3A%2F%2Fgamesporium.com%2Fproducts%2Fcrypt-custodian%3Fvariant%3D61980871688522",
    "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2394650/header.jpg?t=1777417867",
-   "checkedAt": "2026-12-22T16:00:51.403Z"
+   "checkedAt": "2026-12-23T15:55:10.846Z"
   },
   {
    "steamId": 1875060,
@@ -178,7 +178,7 @@
    },
    "url": "https://flcoz.com/g/702d45gtwoc9990a3d599bfb4062ec/?f_id=26884&ulp=https%3A%2F%2Fgamesporium.com%2Fproducts%2Freus-2%3Fvariant%3D62655890424138",
    "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1875060/5a0b85fef95e5a64b16c4edc3c143e694bee2acf/header.jpg?t=1796848226",
-   "checkedAt": "2026-12-22T16:00:51.403Z"
+   "checkedAt": "2026-12-23T15:55:10.846Z"
   },
   {
    "steamId": 1428100,
@@ -196,7 +196,7 @@
    },
    "url": "https://flcoz.com/g/702d45gtwoc9990a3d599bfb4062ec/?f_id=26884&ulp=https%3A%2F%2Fgamesporium.com%2Fproducts%2Finstruments-of-destruction%3Fvariant%3D62605667991882",
    "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1428100/header.jpg?t=1796122993",
-   "checkedAt": "2026-12-22T16:00:51.403Z"
+   "checkedAt": "2026-12-23T15:55:10.845Z"
   },
   {
    "steamId": 2552310,
@@ -214,7 +214,7 @@
    },
    "url": "https://flcoz.com/g/702d45gtwoc9990a3d599bfb4062ec/?f_id=26884&ulp=https%3A%2F%2Fgamesporium.com%2Fproducts%2Fdungeon-inn%3Fvariant%3D62884822057290",
    "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2552310/f002dbb9fc50036d1284b7e9d40b3046af53cb7f/header.jpg?t=1796362107",
-   "checkedAt": "2026-12-22T16:00:51.403Z"
+   "checkedAt": "2026-12-23T15:55:10.846Z"
   },
   {
    "steamId": 1011390,
@@ -232,7 +232,7 @@
    },
    "url": "https://flcoz.com/g/702d45gtwoc9990a3d599bfb4062ec/?f_id=26884&ulp=https%3A%2F%2Fgamesporium.com%2Fproducts%2Ffield-of-glory-empires%3Fvariant%3D61807993913674",
    "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1011390/header.jpg?t=1728379224",
-   "checkedAt": "2026-12-22T16:00:51.403Z"
+   "checkedAt": "2026-12-23T15:55:10.846Z"
   }
  ]
 }
