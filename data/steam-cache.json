@@ -4362,6 +4362,12 @@
    "total": 27745,
    "reviewsAt": "2026-10-20"
   },
+  "260530": {
+   "pos": 63,
+   "total": 69,
+   "pct": 91,
+   "reviewsAt": "2026-12-24"
+  },
   "260550": {
    "name": "Haunted",
    "type": "game",
@@ -9736,6 +9742,12 @@
    "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/398000/c9b5a0ed870914082be9a597e906a58ff6e56404/header.jpg?t=1790110043",
    "at": "2026-12-16"
   },
+  "398640": {
+   "pos": 50,
+   "total": 97,
+   "pct": 52,
+   "reviewsAt": "2026-12-24"
+  },
   "400170": {
    "name": "The Incredible Adventures of Van Helsing: Final Cut",
    "type": "game",
@@ -13085,7 +13097,11 @@
    "age": 0,
    "descriptors": [],
    "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/520440/header.jpg?t=1667365271",
-   "at": "2026-10-20"
+   "at": "2026-12-24",
+   "pos": 7578,
+   "total": 8062,
+   "pct": 94,
+   "reviewsAt": "2026-12-24"
   },
   "520610": {
    "pos": 74,
@@ -13854,11 +13870,12 @@
    "descriptors": [
     5
    ],
-   "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/548430/37b58a6c4816ee60b0ca97cb6724d6e904c58c41/header.jpg?t=1791554128",
-   "at": "2026-10-11",
-   "pos": 369834,
-   "total": 380861,
-   "reviewsAt": "2026-10-11"
+   "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/548430/9de0aefcb4b03e71147d8b0b8c0085944fa4a27c/header_alt_assets_29.jpg?t=1797509141",
+   "at": "2026-12-24",
+   "pos": 298825,
+   "total": 308067,
+   "reviewsAt": "2026-12-24",
+   "pct": 97
   },
   "548570": {
    "name": "RAGE 2",
@@ -15350,9 +15367,10 @@
    ],
    "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/594650/8cf55bcd74fc14c93f3a9cc7d0a442afabab6f88/header_alt_assets_29.jpg?t=1791385253",
    "at": "2026-10-11",
-   "pos": 206261,
-   "total": 279915,
-   "reviewsAt": "2026-10-11"
+   "pos": 160839,
+   "total": 217350,
+   "reviewsAt": "2026-12-24",
+   "pct": 74
   },
   "595420": {
    "name": "Franchise Hockey Manager 4",
@@ -20069,10 +20087,11 @@
    "age": 0,
    "descriptors": [],
    "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/801630/header.jpg?t=1667365341",
-   "at": "2026-10-12",
-   "pos": 3647,
-   "total": 3863,
-   "reviewsAt": "2026-10-12"
+   "at": "2026-12-24",
+   "pos": 2646,
+   "total": 2815,
+   "reviewsAt": "2026-12-24",
+   "pct": 94
   },
   "801750": {
    "name": "Hot Shot Burn",
@@ -27145,6 +27164,12 @@
    "pct": 79,
    "reviewsAt": "2026-12-16"
   },
+  "1119970": {
+   "pos": 37,
+   "total": 68,
+   "pct": 54,
+   "reviewsAt": "2026-12-24"
+  },
   "1121320": {
    "name": "Chains of Fury",
    "type": "game",
@@ -33956,9 +33981,10 @@
    "descriptors": [],
    "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1397390/a2da861f3bbf89f64e32d2b8410a9d41bedebaf3/header.jpg?t=1794227139",
    "at": "2026-11-29",
-   "pos": 2273,
-   "total": 2623,
-   "reviewsAt": "2026-10-14"
+   "pos": 1787,
+   "total": 2054,
+   "reviewsAt": "2026-12-24",
+   "pct": 87
   },
   "1398740": {
    "name": "The Chrono Jotter",
@@ -48150,6 +48176,12 @@
    "reviewsAt": "2026-12-16",
    "pct": 50
   },
+  "2097940": {
+   "pos": 138,
+   "total": 206,
+   "pct": 67,
+   "reviewsAt": "2026-12-24"
+  },
   "2098010": {
    "name": "DinoLife",
    "type": "game",
@@ -59086,6 +59118,12 @@
    "reviewsAt": "2026-12-16",
    "pct": 0
   },
+  "2679790": {
+   "pos": 59,
+   "total": 131,
+   "pct": 45,
+   "reviewsAt": "2026-12-24"
+  },
   "2680010": {
    "name": "The First Berserker: Khazan",
    "type": "game",
@@ -65432,6 +65470,12 @@
    "total": 92,
    "pct": 91,
    "reviewsAt": "2026-12-17"
+  },
+  "3115130": {
+   "pos": 24,
+   "total": 28,
+   "pct": 85,
+   "reviewsAt": "2026-12-24"
   },
   "3115650": {
    "name": "Tactic Legends",
@@ -72018,6 +72062,12 @@
    "pct": 47,
    "reviewsAt": "2026-12-17"
   },
+  "3769010": {
+   "pos": 15,
+   "total": 15,
+   "pct": 100,
+   "reviewsAt": "2026-12-24"
+  },
   "3772960": {
    "pos": 916,
    "total": 1104,
@@ -74048,8 +74098,12 @@
     2,
     5
    ],
-   "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4064510/60fb8a75026cf12766973a335f00dc360b30b61b/header.jpg?t=1786543749",
-   "at": "2026-10-23"
+   "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4064510/2cfdd7060680a2de6337cb065fb9835e4839eb0d/header_alt_assets_0.jpg?t=1793036499",
+   "at": "2026-12-24",
+   "pos": 4226,
+   "total": 4357,
+   "pct": 97,
+   "reviewsAt": "2026-12-24"
   },
   "4065580": {
    "name": "Alfred's Alien Abduction Adventure",
@@ -75685,6 +75739,12 @@
    "pct": 78,
    "reviewsAt": "2026-12-17"
   },
+  "4359120": {
+   "pos": 7,
+   "total": 10,
+   "pct": 70,
+   "reviewsAt": "2026-12-24"
+  },
   "4366250": {
    "name": "SELF MADE: Investment Life Sim",
    "type": "game",
@@ -76797,6 +76857,12 @@
    "pct": 100,
    "reviewsAt": "2026-12-17"
   },
+  "4729710": {
+   "pos": 32,
+   "total": 39,
+   "pct": 82,
+   "reviewsAt": "2026-12-24"
+  },
   "4736090": {
    "pos": 1,
    "total": 4,
@@ -77907,6 +77973,12 @@
    "total": 14,
    "reviewsAt": "2026-10-18"
   },
+  "5195100": {
+   "pos": 1,
+   "total": 9,
+   "pct": 11,
+   "reviewsAt": "2026-12-24"
+  },
   "5218850": {
    "name": "Geo-Political Simulator 2027 Edition",
    "type": "game",
@@ -78187,6 +78259,12 @@
    "total": 0,
    "pct": 0,
    "reviewsAt": "2026-12-17"
+  },
+  "5684650": {
+   "pos": 54,
+   "total": 59,
+   "pct": 91,
+   "reviewsAt": "2026-12-24"
   }
  }
 }

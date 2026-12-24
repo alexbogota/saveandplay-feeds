@@ -1,19 +1,19 @@
-# gamesporium deals, 2026-12-23
+# gamesporium deals, 2026-12-24
 
-Games written to data/gamesporium.json: **12**. Feed: 3578 products, 2.5 MB, all together 36 s.
+Games written to data/gamesporium.json: **12**. Feed: 3574 products, 2.5 MB, all together 39 s.
 
 | Step | Count |
 |---|---|
-| feed: products | 3578 |
-| feed: kept | 3349 |
+| feed: products | 3574 |
+| feed: kept | 3344 |
 | feed: withSteamNumber | 2926 |
 | feed: nameOk | 2830 |
-| feed: priceInRange | 2318 |
-| feed: uniqueGames | 2288 |
+| feed: priceInRange | 2317 |
+| feed: uniqueGames | 2286 |
 | steam price: noAnswer | 0 |
 | steam price: noPrice | 14 |
 | steam price: steamTooCheap | 1016 |
-| steam price: notCheaperEnough | 1200 |
+| steam price: notCheaperEnough | 1198 |
 | steam price: tooCheap | 0 |
 | steam price: passed | 58 |
 | quality: fewReviews | 32 |
@@ -32,7 +32,7 @@ Games written to data/gamesporium.json: **12**. Feed: 3578 products, 2.5 MB, all
 | Ancestors Legacy | $3.48 | $6.99 | 50% | 80% of 5836 |
 | Sledders | $16.49 | $19.49 | 15% | 95% of 4549 |
 | Solarpunk™ | $18.39 | $22.99 | 20% | 82% of 4226 |
-| Loddlenaut | $5.34 | $5.99 | 11% | 98% of 4000 |
+| Loddlenaut | $5.33 | $5.99 | 11% | 98% of 4000 |
 | Crypt Custodian | $7.99 | $11.99 | 33% | 96% of 3144 |
 | Reus 2 | $7.49 | $9.99 | 25% | 94% of 2187 |
 | Instruments of Destruction | $7.99 | $9.99 | 20% | 91% of 1438 |
