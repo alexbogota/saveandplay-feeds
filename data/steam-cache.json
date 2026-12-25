@@ -47955,6 +47955,12 @@
    "pct": 81,
    "reviewsAt": "2026-12-17"
   },
+  "2090650": {
+   "pos": 46,
+   "total": 67,
+   "pct": 68,
+   "reviewsAt": "2026-12-25"
+  },
   "2090980": {
    "name": "Ninja or Die: Shadow of the Sun",
    "type": "game",
@@ -51274,6 +51280,12 @@
    "pct": 76,
    "reviewsAt": "2026-12-17"
   },
+  "2265440": {
+   "pos": 14,
+   "total": 15,
+   "pct": 93,
+   "reviewsAt": "2026-12-25"
+  },
   "2265760": {
    "name": "Chosun Zombie Defense",
    "type": "game",
@@ -51828,6 +51840,18 @@
    "total": 780,
    "reviewsAt": "2026-12-16",
    "pct": 90
+  },
+  "2296380": {
+   "pos": 564,
+   "total": 620,
+   "pct": 91,
+   "reviewsAt": "2026-12-25",
+   "name": "I Expect You To Die 3: Cog in the Machine",
+   "type": "game",
+   "age": 0,
+   "descriptors": [],
+   "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2296380/13e40d7c85024a3c5840c78d10d06c5009ddadd5/header.jpg?t=1785432070",
+   "at": "2026-12-25"
   },
   "2296750": {
    "name": "On Point",
@@ -57067,6 +57091,18 @@
    "reviewsAt": "2026-12-17",
    "pct": 97
   },
+  "2543180": {
+   "pos": 3026,
+   "total": 3478,
+   "pct": 87,
+   "reviewsAt": "2026-12-25",
+   "name": "POPUCOM",
+   "type": "game",
+   "age": 0,
+   "descriptors": [],
+   "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2543180/df67c9096023cbff9bd766d9b146fb08f85fba38/header.jpg?t=1795154890",
+   "at": "2026-12-25"
+  },
   "2543350": {
    "name": "KoroNeko",
    "type": "game",
@@ -58207,6 +58243,12 @@
    "total": 81,
    "pct": 56,
    "reviewsAt": "2026-12-17"
+  },
+  "2622820": {
+   "pos": 437,
+   "total": 480,
+   "pct": 91,
+   "reviewsAt": "2026-12-25"
   },
   "2622850": {
    "name": "Avium",
@@ -67720,9 +67762,10 @@
    ],
    "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3291080/9595a5def7c03ec2ce6fd68f3c09c4b47c7e4dc0/header.jpg?t=1782115782",
    "at": "2026-10-10",
-   "pos": 35,
-   "total": 39,
-   "reviewsAt": "2026-10-10"
+   "pos": 31,
+   "total": 35,
+   "reviewsAt": "2026-12-25",
+   "pct": 88
   },
   "3291690": {
    "name": "Legends BMX",
@@ -68145,6 +68188,12 @@
    "total": 26,
    "pct": 96,
    "reviewsAt": "2026-12-17"
+  },
+  "3322630": {
+   "pos": 193,
+   "total": 248,
+   "pct": 78,
+   "reviewsAt": "2026-12-25"
   },
   "3323460": {
    "pos": 4,
@@ -74715,6 +74764,12 @@
    "pct": 73,
    "reviewsAt": "2026-12-17"
   },
+  "4183530": {
+   "pos": 17,
+   "total": 22,
+   "pct": 77,
+   "reviewsAt": "2026-12-25"
+  },
   "4184810": {
    "pos": 76,
    "total": 78,
@@ -77385,6 +77440,12 @@
    "pos": 47,
    "total": 50,
    "reviewsAt": "2026-10-18"
+  },
+  "4976010": {
+   "pos": 40,
+   "total": 51,
+   "pct": 78,
+   "reviewsAt": "2026-12-25"
   },
   "4979160": {
    "pos": 35,
