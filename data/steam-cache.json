@@ -9205,9 +9205,10 @@
    "descriptors": [],
    "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/384250/header.jpg?t=1546792414",
    "at": "2026-10-15",
-   "pos": 107,
-   "total": 178,
-   "reviewsAt": "2026-10-15"
+   "pos": 20,
+   "total": 22,
+   "reviewsAt": "2026-12-26",
+   "pct": 90
   },
   "384490": {
    "name": "NECROPOLIS: BRUTAL EDITION",
@@ -17118,8 +17119,9 @@
    "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/663250/header.jpg?t=1727966920",
    "at": "2026-10-20",
    "pos": 4,
-   "total": 9,
-   "reviewsAt": "2026-10-20"
+   "total": 7,
+   "reviewsAt": "2026-12-26",
+   "pct": 57
   },
   "664830": {
    "name": "Zombotron",
@@ -31025,6 +31027,12 @@
    "reviewsAt": "2026-12-17",
    "pct": 51
   },
+  "1271150": {
+   "pos": 114,
+   "total": 120,
+   "pct": 95,
+   "reviewsAt": "2026-12-26"
+  },
   "1271700": {
    "name": "HOT WHEELS UNLEASHED™",
    "type": "game",
@@ -32333,9 +32341,10 @@
    "descriptors": [],
    "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1327920/45884f99c65c5f77d52716fd7cdab33caf46cf1e/header.jpg?t=1790949600",
    "at": "2026-10-12",
-   "pos": 88,
-   "total": 135,
-   "reviewsAt": "2026-10-12"
+   "pos": 78,
+   "total": 120,
+   "reviewsAt": "2026-12-26",
+   "pct": 65
   },
   "1328350": {
    "name": "Turbo Overkill",
@@ -41769,7 +41778,11 @@
     5
    ],
    "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1751730/f0d6813c83d1d00df70c78ac20a4230aff9d2852/header.jpg?t=1792344163",
-   "at": "2026-10-21"
+   "at": "2026-10-21",
+   "pos": 166,
+   "total": 182,
+   "pct": 91,
+   "reviewsAt": "2026-12-26"
   },
   "1752400": {
    "name": "Blade and Ham",
@@ -50696,6 +50709,12 @@
    "total": 90,
    "reviewsAt": "2026-12-17",
    "pct": 86
+  },
+  "2228450": {
+   "pos": 0,
+   "total": 0,
+   "pct": 0,
+   "reviewsAt": "2026-12-26"
   },
   "2228720": {
    "name": "Hack 'n' Stack",
@@ -62908,6 +62927,12 @@
    "pct": 61,
    "reviewsAt": "2026-12-17"
   },
+  "2921670": {
+   "pos": 33,
+   "total": 60,
+   "pct": 55,
+   "reviewsAt": "2026-12-26"
+  },
   "2922980": {
    "name": "Arsene Lupin - Once a Thief",
    "type": "game",
@@ -63661,6 +63686,12 @@
    "total": 2,
    "reviewsAt": "2026-12-17",
    "pct": 50
+  },
+  "2972820": {
+   "pos": 4,
+   "total": 4,
+   "pct": 100,
+   "reviewsAt": "2026-12-26"
   },
   "2973830": {
    "name": "Crime Shop Simulator: A Prison Boss Game",
@@ -74325,6 +74356,21 @@
    "total": 5,
    "reviewsAt": "2026-10-18"
   },
+  "4108460": {
+   "pos": 459,
+   "total": 560,
+   "pct": 82,
+   "reviewsAt": "2026-12-26",
+   "name": "PatriotMemoirs",
+   "type": "game",
+   "age": 0,
+   "descriptors": [
+    1,
+    5
+   ],
+   "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4108460/2a073edc3bf141cbf11b54da238e98c3fdb92e96/header.jpg?t=1795401283",
+   "at": "2026-12-26"
+  },
   "4109210": {
    "name": "Blood in the Panopticon",
    "type": "game",
@@ -77377,6 +77423,12 @@
    "pct": 93,
    "reviewsAt": "2026-12-17"
   },
+  "4933500": {
+   "pos": 148,
+   "total": 159,
+   "pct": 93,
+   "reviewsAt": "2026-12-26"
+  },
   "4936840": {
    "name": "Explorers of Palan",
    "type": "game",
@@ -77877,6 +77929,12 @@
    "pct": 0,
    "reviewsAt": "2026-12-22"
   },
+  "5105490": {
+   "pos": 0,
+   "total": 0,
+   "pct": 0,
+   "reviewsAt": "2026-12-26"
+  },
   "5107750": {
    "pos": 0,
    "total": 1,
@@ -78243,6 +78301,12 @@
    "pct": 92,
    "reviewsAt": "2026-12-22"
   },
+  "5467120": {
+   "pos": 283,
+   "total": 368,
+   "pct": 77,
+   "reviewsAt": "2026-12-26"
+  },
   "5469830": {
    "pos": 11,
    "total": 15,
@@ -78254,6 +78318,12 @@
    "total": 1,
    "pct": 0,
    "reviewsAt": "2026-12-17"
+  },
+  "5478070": {
+   "pos": 5,
+   "total": 5,
+   "pct": 100,
+   "reviewsAt": "2026-12-26"
   },
   "5480000": {
    "pos": 1,
