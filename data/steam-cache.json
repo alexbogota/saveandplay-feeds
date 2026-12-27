@@ -18550,6 +18550,12 @@
    "total": 1170,
    "reviewsAt": "2026-10-11"
   },
+  "724330": {
+   "pos": 27,
+   "total": 39,
+   "pct": 69,
+   "reviewsAt": "2026-12-27"
+  },
   "724970": {
    "name": "神舞幻想 Faith of Danschant",
    "type": "game",
@@ -23529,6 +23535,12 @@
    "pos": 713,
    "total": 897,
    "reviewsAt": "2026-10-21"
+  },
+  "972450": {
+   "pos": 53,
+   "total": 74,
+   "pct": 71,
+   "reviewsAt": "2026-12-27"
   },
   "972660": {
    "name": "Spiritfarer®: Farewell Edition",
@@ -32396,7 +32408,11 @@
    "age": 0,
    "descriptors": [],
    "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1329880/2619bc7f3907d36001177eca428670ab3508f93b/header.jpg?t=1774006419",
-   "at": "2026-10-23"
+   "at": "2026-10-23",
+   "pos": 653,
+   "total": 1719,
+   "pct": 38,
+   "reviewsAt": "2026-12-27"
   },
   "1330470": {
    "name": "F.I.S.T.: Forged In Shadow Torch",
@@ -51164,6 +51180,12 @@
    "pct": 78,
    "reviewsAt": "2026-12-17"
   },
+  "2249060": {
+   "pos": 19,
+   "total": 22,
+   "pct": 86,
+   "reviewsAt": "2026-12-27"
+  },
   "2252680": {
    "name": "Farlands",
    "type": "game",
@@ -59966,6 +59988,12 @@
    "reviewsAt": "2026-12-17",
    "pct": 55
   },
+  "2723180": {
+   "pos": 1,
+   "total": 2,
+   "pct": 50,
+   "reviewsAt": "2026-12-27"
+  },
   "2724180": {
    "name": "Youra The Game",
    "type": "game",
@@ -60139,6 +60167,12 @@
    "total": 5,
    "reviewsAt": "2026-12-17",
    "pct": 100
+  },
+  "2736930": {
+   "pos": 0,
+   "total": 2,
+   "pct": 0,
+   "reviewsAt": "2026-12-27"
   },
   "2737070": {
    "name": "Crime Simulator",
