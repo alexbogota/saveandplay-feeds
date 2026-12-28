@@ -6533,9 +6533,10 @@
    "descriptors": [],
    "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/314320/header.jpg?t=1447362716",
    "at": "2026-10-21",
-   "pos": 306,
-   "total": 399,
-   "reviewsAt": "2026-10-21"
+   "pos": 234,
+   "total": 300,
+   "reviewsAt": "2026-12-28",
+   "pct": 78
   },
   "314360": {
    "name": "Aritana and the Harpy's Feather",
@@ -8758,6 +8759,12 @@
    "total": 502,
    "reviewsAt": "2026-12-16",
    "pct": 64
+  },
+  "369550": {
+   "pos": 74,
+   "total": 96,
+   "pct": 77,
+   "reviewsAt": "2026-12-28"
   },
   "369990": {
    "name": "Gremlins, Inc.",
@@ -11846,6 +11853,12 @@
    "total": 274,
    "reviewsAt": "2026-12-16",
    "pct": 74
+  },
+  "465180": {
+   "pos": 61,
+   "total": 70,
+   "pct": 87,
+   "reviewsAt": "2026-12-28"
   },
   "465750": {
    "name": "Tank Battle: North Africa",
@@ -15293,6 +15306,12 @@
    "reviewsAt": "2026-12-17",
    "pct": 93
   },
+  "591990": {
+   "pos": 6,
+   "total": 11,
+   "pct": 54,
+   "reviewsAt": "2026-12-28"
+  },
   "592270": {
    "name": "Neko Navy",
    "type": "game",
@@ -15499,6 +15518,12 @@
    "total": 2187,
    "reviewsAt": "2026-12-17",
    "pct": 78
+  },
+  "599510": {
+   "pos": 5,
+   "total": 14,
+   "pct": 35,
+   "reviewsAt": "2026-12-28"
   },
   "599610": {
    "name": "Lost Words: Beyond the Page",
@@ -20969,6 +20994,12 @@
    "reviewsAt": "2026-12-16",
    "pct": 0
   },
+  "842140": {
+   "pos": 49,
+   "total": 56,
+   "pct": 87,
+   "reviewsAt": "2026-12-28"
+  },
   "843010": {
    "pos": 18,
    "total": 24,
@@ -23876,9 +23907,10 @@
    "descriptors": [],
    "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/987330/header.jpg?t=1746026672",
    "at": "2026-10-13",
-   "pos": 39,
-   "total": 78,
-   "reviewsAt": "2026-10-13"
+   "pos": 40,
+   "total": 72,
+   "reviewsAt": "2026-12-28",
+   "pct": 55
   },
   "987720": {
    "name": "ONINAKI",
@@ -44908,6 +44940,12 @@
    "reviewsAt": "2026-12-16",
    "pct": 49
   },
+  "1918850": {
+   "pos": 8,
+   "total": 10,
+   "pct": 80,
+   "reviewsAt": "2026-12-28"
+  },
   "1918880": {
    "name": "Tales of Autumn",
    "type": "game",
@@ -53068,11 +53106,12 @@
    "type": "game",
    "age": 0,
    "descriptors": [],
-   "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2350790/header.jpg?t=1789131935",
-   "at": "2026-10-12",
-   "pos": 3410,
-   "total": 4189,
-   "reviewsAt": "2026-10-12"
+   "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2350790/header.jpg?t=1796732597",
+   "at": "2026-12-28",
+   "pos": 3009,
+   "total": 3761,
+   "reviewsAt": "2026-12-28",
+   "pct": 80
   },
   "2351560": {
    "name": "Apocalypse Party",
@@ -57156,6 +57195,12 @@
    "reviewsAt": "2026-12-17",
    "pct": 97
   },
+  "2543830": {
+   "pos": 1697,
+   "total": 2357,
+   "pct": 72,
+   "reviewsAt": "2026-12-28"
+  },
   "2544110": {
    "name": "Broken Sword - Shadow of the Templars: Reforged",
    "type": "game",
@@ -57617,11 +57662,12 @@
    "type": "game",
    "age": 0,
    "descriptors": [],
-   "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2572040/60f14b7f6220285a6d74f137ad12d17edd0e5cc4/header.jpg?t=1791200602",
-   "at": "2026-10-15",
-   "pos": 1408,
-   "total": 1428,
-   "reviewsAt": "2026-10-15"
+   "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2572040/60f14b7f6220285a6d74f137ad12d17edd0e5cc4/header.jpg?t=1797529592",
+   "at": "2026-12-28",
+   "pos": 1853,
+   "total": 1891,
+   "reviewsAt": "2026-12-28",
+   "pct": 98
   },
   "2572060": {
    "pos": 51,
@@ -60705,11 +60751,12 @@
    "type": "game",
    "age": 0,
    "descriptors": [],
-   "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2769240/327aa5daaef0f1fa88760a29ecde0f723dd76835/header.jpg?t=1786442437",
-   "at": "2026-10-21",
-   "pos": 611,
-   "total": 634,
-   "reviewsAt": "2026-10-21"
+   "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2769240/327aa5daaef0f1fa88760a29ecde0f723dd76835/header.jpg?t=1793725604",
+   "at": "2026-12-28",
+   "pos": 623,
+   "total": 649,
+   "reviewsAt": "2026-12-28",
+   "pct": 96
   },
   "2769290": {
    "name": "Ringo's Roundup",
@@ -64874,6 +64921,12 @@
    "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3058360/feeb159213c2d07de5d8de775fabf967c4d338fa/header.jpg?t=1796290370",
    "at": "2026-12-17"
   },
+  "3059040": {
+   "pos": 4,
+   "total": 5,
+   "pct": 80,
+   "reviewsAt": "2026-12-28"
+  },
   "3062040": {
    "name": "Hot Rod Mayhem",
    "type": "game",
@@ -66211,6 +66264,12 @@
    "total": 126,
    "pct": 97,
    "reviewsAt": "2026-12-17"
+  },
+  "3169360": {
+   "pos": 94,
+   "total": 100,
+   "pct": 94,
+   "reviewsAt": "2026-12-28"
   },
   "3169670": {
    "pos": 3,
@@ -68280,6 +68339,12 @@
    "reviewsAt": "2026-12-17",
    "pct": 94
   },
+  "3325950": {
+   "pos": 8,
+   "total": 8,
+   "pct": 100,
+   "reviewsAt": "2026-12-28"
+  },
   "3326000": {
    "name": "Exot",
    "type": "game",
@@ -68322,9 +68387,10 @@
    "descriptors": [],
    "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3328180/5c8ef4eecab6217b622413f52b8568311d337cf6/header.jpg?t=1760111304",
    "at": "2026-10-12",
-   "pos": 79,
-   "total": 87,
-   "reviewsAt": "2026-10-12"
+   "pos": 64,
+   "total": 71,
+   "reviewsAt": "2026-12-28",
+   "pct": 90
   },
   "3328720": {
    "name": "Flash Doll",
@@ -71197,6 +71263,12 @@
    "total": 11,
    "pct": 100,
    "reviewsAt": "2026-12-17"
+  },
+  "3646950": {
+   "pos": 30,
+   "total": 43,
+   "pct": 69,
+   "reviewsAt": "2026-12-28"
   },
   "3649530": {
    "pos": 16,
@@ -74778,6 +74850,12 @@
    "total": 68,
    "reviewsAt": "2026-12-17",
    "pct": 75
+  },
+  "4178540": {
+   "pos": 22,
+   "total": 32,
+   "pct": 68,
+   "reviewsAt": "2026-12-28"
   },
   "4179020": {
    "name": "Summer’s Heartbeat",
