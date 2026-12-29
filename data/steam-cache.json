@@ -953,6 +953,12 @@
    "reviewsAt": "2026-12-16",
    "pct": 78
   },
+  "32750": {
+   "pos": 267,
+   "total": 293,
+   "pct": 91,
+   "reviewsAt": "2026-12-29"
+  },
   "32770": {
    "name": "Joint Operations: Combined Arms Gold",
    "type": "game",
@@ -2815,7 +2821,7 @@
    "age": 0,
    "descriptors": [],
    "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/224820/header.jpg?t=1733239240",
-   "at": "2026-11-29",
+   "at": "2026-12-29",
    "pos": 1417,
    "total": 1476,
    "reviewsAt": "2026-12-16",
@@ -12648,7 +12654,7 @@
    "age": 0,
    "descriptors": [],
    "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/499520/header.jpg?t=1770271682",
-   "at": "2026-11-29",
+   "at": "2026-12-29",
    "pos": 5445,
    "total": 6259,
    "reviewsAt": "2026-12-16",
@@ -12899,7 +12905,7 @@
    "age": 0,
    "descriptors": [],
    "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/509250/header.jpg?t=1569022917",
-   "at": "2026-11-29",
+   "at": "2026-12-29",
    "pos": 613,
    "total": 705,
    "reviewsAt": "2026-12-16",
@@ -15164,8 +15170,8 @@
     2,
     5
    ],
-   "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/588650/header.jpg?t=1779086887",
-   "at": "2026-11-29",
+   "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/588650/header.jpg?t=1796953849",
+   "at": "2026-12-29",
    "pos": 153444,
    "total": 158190,
    "reviewsAt": "2026-12-16",
@@ -18581,6 +18587,12 @@
    "pct": 69,
    "reviewsAt": "2026-12-27"
   },
+  "724930": {
+   "pos": 25,
+   "total": 34,
+   "pct": 73,
+   "reviewsAt": "2026-12-29"
+  },
   "724970": {
    "name": "神舞幻想 Faith of Danschant",
    "type": "game",
@@ -19594,7 +19606,7 @@
    "age": 0,
    "descriptors": [],
    "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/774201/header.jpg?t=1736524066",
-   "at": "2026-11-29",
+   "at": "2026-12-29",
    "pos": 1679,
    "total": 1999,
    "reviewsAt": "2026-12-18",
@@ -21407,7 +21419,7 @@
     5
    ],
    "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/857980/header.jpg?t=1760415502",
-   "at": "2026-11-29",
+   "at": "2026-12-29",
    "pos": 3355,
    "total": 3901,
    "reviewsAt": "2026-12-16",
@@ -22116,8 +22128,8 @@
    "type": "game",
    "age": 0,
    "descriptors": [],
-   "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/890550/header.jpg?t=1795794775",
-   "at": "2026-11-29",
+   "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/890550/header.jpg?t=1796401446",
+   "at": "2026-12-29",
    "pos": 2756,
    "total": 3168,
    "pct": 87,
@@ -25132,9 +25144,10 @@
    ],
    "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1041720/header.jpg?t=1725013769",
    "at": "2026-11-11",
-   "pos": 6370,
-   "total": 8239,
-   "reviewsAt": "2026-10-11"
+   "pos": 5012,
+   "total": 6426,
+   "reviewsAt": "2026-12-29",
+   "pct": 78
   },
   "1041840": {
    "name": "Fight Angel Special Edition",
@@ -25883,7 +25896,7 @@
    "age": 0,
    "descriptors": [],
    "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1066890/4ec180b6bc16ce430f12bfbc88f420c93cb48313/header.jpg?t=1781533387",
-   "at": "2026-11-29",
+   "at": "2026-12-29",
    "pos": 11362,
    "total": 12486,
    "reviewsAt": "2026-12-16",
@@ -28295,7 +28308,7 @@
    "age": 0,
    "descriptors": [],
    "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1154840/00bc94f1d94b3cb21b5faec72bc85d974f8a11f8/header.jpg?t=1775745441",
-   "at": "2026-11-29",
+   "at": "2026-12-29",
    "pos": 1210,
    "total": 1476,
    "reviewsAt": "2026-12-16",
@@ -29655,6 +29668,12 @@
    "pct": 72,
    "reviewsAt": "2026-12-17"
   },
+  "1210850": {
+   "pos": 3,
+   "total": 6,
+   "pct": 50,
+   "reviewsAt": "2026-12-29"
+  },
   "1211020": {
    "name": "Wobbly Life",
    "type": "game",
@@ -30695,7 +30714,7 @@
    "age": 0,
    "descriptors": [],
    "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1260520/header.jpg?t=1745611653",
-   "at": "2026-11-29",
+   "at": "2026-12-29",
    "pos": 5035,
    "total": 5086,
    "reviewsAt": "2026-12-16",
@@ -30792,7 +30811,7 @@
    "age": 0,
    "descriptors": [],
    "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1264520/header.jpg?t=1782843355",
-   "at": "2026-11-29",
+   "at": "2026-12-29",
    "pos": 562,
    "total": 573,
    "reviewsAt": "2026-12-16",
@@ -31751,7 +31770,7 @@
     5
    ],
    "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1295920/header.jpg?t=1772040295",
-   "at": "2026-11-29",
+   "at": "2026-12-29",
    "pos": 6802,
    "total": 7394,
    "pct": 92,
@@ -32888,6 +32907,21 @@
    "total": 8193,
    "reviewsAt": "2026-12-17",
    "pct": 96
+  },
+  "1350200": {
+   "pos": 1517,
+   "total": 1806,
+   "pct": 84,
+   "reviewsAt": "2026-12-29",
+   "name": "IMMORTALITY",
+   "type": "game",
+   "age": 0,
+   "descriptors": [
+    1,
+    5
+   ],
+   "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1350200/header.jpg?t=1793927213",
+   "at": "2026-12-29"
   },
   "1351080": {
    "name": "Pharaoh™: A New Era",
@@ -34037,7 +34071,7 @@
    "age": 0,
    "descriptors": [],
    "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1397390/a2da861f3bbf89f64e32d2b8410a9d41bedebaf3/header.jpg?t=1794227139",
-   "at": "2026-11-29",
+   "at": "2026-12-29",
    "pos": 1787,
    "total": 2054,
    "reviewsAt": "2026-12-24",
@@ -34321,6 +34355,12 @@
    ],
    "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1411910/ea0eae1151766edce750962ac20a748144c8d252/header.jpg?t=1788574985",
    "at": "2026-12-17"
+  },
+  "1412780": {
+   "pos": 109,
+   "total": 154,
+   "pct": 71,
+   "reviewsAt": "2026-12-29"
   },
   "1412850": {
    "name": "Spacelines from the Far Out",
@@ -34863,8 +34903,8 @@
    "type": "game",
    "age": 0,
    "descriptors": [],
-   "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1435790/413708a2da512607f70bb22b29270359586c6e5f/header.jpg?t=1795254692",
-   "at": "2026-11-29",
+   "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1435790/413708a2da512607f70bb22b29270359586c6e5f/header.jpg?t=1797029606",
+   "at": "2026-12-29",
    "pos": 15569,
    "total": 16741,
    "reviewsAt": "2026-12-23",
@@ -36015,7 +36055,7 @@
    "age": 0,
    "descriptors": [],
    "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1484900/header.jpg?t=1726253553",
-   "at": "2026-11-29",
+   "at": "2026-12-29",
    "pos": 2315,
    "total": 2601,
    "reviewsAt": "2026-12-16",
@@ -63774,6 +63814,12 @@
    "pct": 100,
    "reviewsAt": "2026-12-26"
   },
+  "2972900": {
+   "pos": 26,
+   "total": 26,
+   "pct": 100,
+   "reviewsAt": "2026-12-29"
+  },
   "2973830": {
    "name": "Crime Shop Simulator: A Prison Boss Game",
    "type": "game",
@@ -65484,6 +65530,12 @@
    "total": 150,
    "reviewsAt": "2026-12-17",
    "pct": 81
+  },
+  "3098340": {
+   "pos": 43,
+   "total": 52,
+   "pct": 82,
+   "reviewsAt": "2026-12-29"
   },
   "3099660": {
    "name": "Love is All Around: Echoes of Yesterday",
@@ -69900,6 +69952,12 @@
    "total": 26667,
    "pct": 66,
    "reviewsAt": "2026-12-17"
+  },
+  "3473440": {
+   "pos": 40,
+   "total": 41,
+   "pct": 97,
+   "reviewsAt": "2026-12-29"
   },
   "3473580": {
    "pos": 19,
@@ -78065,6 +78123,12 @@
    "pct": 81,
    "reviewsAt": "2026-12-17"
   },
+  "5127690": {
+   "pos": 15,
+   "total": 15,
+   "pct": 100,
+   "reviewsAt": "2026-12-29"
+  },
   "5128280": {
    "pos": 1,
    "total": 1,
@@ -78298,6 +78362,12 @@
    ],
    "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5342930/d60f8d81a5883693cbc0cd54854340290b1451d4/header.jpg?t=1792528486",
    "at": "2026-10-23"
+  },
+  "5353780": {
+   "pos": 1,
+   "total": 2,
+   "pct": 50,
+   "reviewsAt": "2026-12-29"
   },
   "5359300": {
    "pos": 0,
