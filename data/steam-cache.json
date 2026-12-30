@@ -948,9 +948,9 @@
    "descriptors": [],
    "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/32650/header.jpg?t=1733246358",
    "at": "2026-10-20",
-   "pos": 142,
-   "total": 182,
-   "reviewsAt": "2026-12-16",
+   "pos": 143,
+   "total": 183,
+   "reviewsAt": "2026-12-30",
    "pct": 78
   },
   "32750": {
@@ -971,7 +971,7 @@
    "at": "2026-11-29",
    "pos": 227,
    "total": 264,
-   "reviewsAt": "2026-12-16",
+   "reviewsAt": "2026-12-30",
    "pct": 86
   },
   "32900": {
@@ -1289,7 +1289,7 @@
    "at": "2026-10-18",
    "pos": 61,
    "total": 89,
-   "reviewsAt": "2026-12-16",
+   "reviewsAt": "2026-12-30",
    "pct": 69
   },
   "46770": {
@@ -1408,7 +1408,7 @@
    "at": "2026-10-20",
    "pos": 167,
    "total": 201,
-   "reviewsAt": "2026-12-16",
+   "reviewsAt": "2026-12-30",
    "pct": 83
   },
   "55020": {
@@ -1459,9 +1459,9 @@
    ],
    "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/55150/header.jpg?t=1773791506",
    "at": "2026-12-16",
-   "pos": 17297,
-   "total": 18801,
-   "reviewsAt": "2026-12-16",
+   "pos": 17299,
+   "total": 18803,
+   "reviewsAt": "2026-12-30",
    "pct": 92
   },
   "57300": {
@@ -1622,10 +1622,10 @@
    ],
    "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/72850/header.jpg?t=1788199504",
    "at": "2026-12-16",
-   "pos": 170105,
-   "total": 180963,
+   "pos": 170104,
+   "total": 180962,
    "pct": 94,
-   "reviewsAt": "2026-12-16"
+   "reviewsAt": "2026-12-30"
   },
   "73170": {
    "name": "Darkest Hour: A Hearts of Iron Game",
@@ -1708,7 +1708,7 @@
    "at": "2026-12-16",
    "pos": 614,
    "total": 653,
-   "reviewsAt": "2026-12-16",
+   "reviewsAt": "2026-12-30",
    "pct": 94
   },
   "94400": {
@@ -1927,7 +1927,7 @@
    "at": "2026-10-16",
    "pos": 0,
    "total": 0,
-   "reviewsAt": "2026-12-16",
+   "reviewsAt": "2026-12-30",
    "pct": 0
   },
   "201810": {
@@ -2432,7 +2432,7 @@
    "at": "2026-10-21",
    "pos": 45,
    "total": 141,
-   "reviewsAt": "2026-12-16",
+   "reviewsAt": "2026-12-30",
    "pct": 32
   },
   "217790": {
@@ -2523,7 +2523,7 @@
    "at": "2026-10-13",
    "pos": 881,
    "total": 1191,
-   "reviewsAt": "2026-12-16",
+   "reviewsAt": "2026-12-30",
    "pct": 74
   },
   "219190": {
@@ -2680,7 +2680,7 @@
    "pos": 80815,
    "total": 85068,
    "pct": 95,
-   "reviewsAt": "2026-12-16",
+   "reviewsAt": "2026-12-30",
    "name": "Age of Empires II (Retired)",
    "type": "game",
    "age": 0,
@@ -2824,7 +2824,7 @@
    "at": "2026-12-29",
    "pos": 1417,
    "total": 1476,
-   "reviewsAt": "2026-12-16",
+   "reviewsAt": "2026-12-30",
    "pct": 96
   },
   "225260": {
@@ -2912,7 +2912,7 @@
    "at": "2026-10-16",
    "pos": 205,
    "total": 336,
-   "reviewsAt": "2026-12-16",
+   "reviewsAt": "2026-12-30",
    "pct": 61
   },
   "227260": {
@@ -3734,7 +3734,7 @@
    "pos": 12,
    "total": 61,
    "pct": 19,
-   "reviewsAt": "2026-12-16"
+   "reviewsAt": "2026-12-30"
   },
   "246900": {
    "name": "Viscera Cleanup Detail",
@@ -4081,9 +4081,9 @@
    "descriptors": [],
    "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/252450/header.jpg?t=1599049935",
    "at": "2026-11-29",
-   "pos": 1065,
-   "total": 1936,
-   "reviewsAt": "2026-12-16",
+   "pos": 1066,
+   "total": 1938,
+   "reviewsAt": "2026-12-30",
    "pct": 55
   },
   "252490": {
@@ -4482,7 +4482,7 @@
    "pos": 10,
    "total": 20,
    "pct": 50,
-   "reviewsAt": "2026-12-16"
+   "reviewsAt": "2026-12-30"
   },
   "262390": {
    "name": "Cloudbuilt",
@@ -4517,7 +4517,7 @@
    "at": "2026-12-16",
    "pos": 453,
    "total": 552,
-   "reviewsAt": "2026-12-16",
+   "reviewsAt": "2026-12-30",
    "pct": 82
   },
   "262830": {
@@ -4554,9 +4554,9 @@
    "descriptors": [],
    "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/263200/header.jpg?t=1787930581",
    "at": "2026-10-16",
-   "pos": 607,
-   "total": 788,
-   "reviewsAt": "2026-12-16",
+   "pos": 611,
+   "total": 793,
+   "reviewsAt": "2026-12-30",
    "pct": 77
   },
   "263340": {
@@ -4741,7 +4741,7 @@
    "at": "2026-12-16",
    "pos": 953,
    "total": 1135,
-   "reviewsAt": "2026-12-16",
+   "reviewsAt": "2026-12-30",
    "pct": 84
   },
   "269230": {
@@ -5015,9 +5015,9 @@
    "descriptors": [],
    "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/275850/84d0df065c36eb8ded7bdf0d8fccd19d43b6c005/header.jpg?t=1795617043",
    "at": "2026-12-16",
-   "pos": 273036,
-   "total": 325043,
-   "reviewsAt": "2026-12-16",
+   "pos": 273045,
+   "total": 325054,
+   "reviewsAt": "2026-12-30",
    "pct": 84
   },
   "276340": {
@@ -5086,7 +5086,7 @@
    "at": "2026-10-17",
    "pos": 48,
    "total": 75,
-   "reviewsAt": "2026-12-16",
+   "reviewsAt": "2026-12-30",
    "pct": 64
   },
   "280160": {
@@ -5137,7 +5137,7 @@
    "at": "2026-12-16",
    "pos": 2844,
    "total": 3196,
-   "reviewsAt": "2026-12-16",
+   "reviewsAt": "2026-12-30",
    "pct": 89
   },
   "281990": {
@@ -5219,7 +5219,7 @@
    "pos": 1346,
    "total": 1584,
    "pct": 85,
-   "reviewsAt": "2026-12-16",
+   "reviewsAt": "2026-12-30",
    "name": "DeadCore",
    "type": "game",
    "age": 0,
@@ -5416,7 +5416,7 @@
    "at": "2026-10-15",
    "pos": 118,
    "total": 171,
-   "reviewsAt": "2026-12-16",
+   "reviewsAt": "2026-12-30",
    "pct": 69
   },
   "289070": {
@@ -5646,7 +5646,7 @@
    "at": "2026-10-15",
    "pos": 433,
    "total": 498,
-   "reviewsAt": "2026-12-16",
+   "reviewsAt": "2026-12-30",
    "pct": 87
   },
   "294460": {
@@ -5817,7 +5817,7 @@
    "at": "2026-10-11",
    "pos": 15204,
    "total": 23036,
-   "reviewsAt": "2026-12-16",
+   "reviewsAt": "2026-12-30",
    "pct": 66
   },
   "300340": {
@@ -6044,7 +6044,7 @@
    "at": "2026-10-19",
    "pos": 46,
    "total": 56,
-   "reviewsAt": "2026-12-16",
+   "reviewsAt": "2026-12-30",
    "pct": 83
   },
   "304650": {
@@ -6121,7 +6121,7 @@
    "at": "2026-12-11",
    "pos": 232,
    "total": 298,
-   "reviewsAt": "2026-12-16",
+   "reviewsAt": "2026-12-30",
    "pct": 78
   },
   "306660": {
@@ -6255,9 +6255,9 @@
    "descriptors": [],
    "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/310080/header.jpg?t=1777053977",
    "at": "2026-12-16",
-   "pos": 5211,
-   "total": 5544,
-   "reviewsAt": "2026-12-16",
+   "pos": 5210,
+   "total": 5543,
+   "reviewsAt": "2026-12-30",
    "pct": 94
   },
   "310390": {
@@ -6281,7 +6281,7 @@
    "at": "2026-10-20",
    "pos": 4,
    "total": 18,
-   "reviewsAt": "2026-12-16",
+   "reviewsAt": "2026-12-30",
    "pct": 22
   },
   "310470": {
@@ -6326,9 +6326,9 @@
    "descriptors": [],
    "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/310950/header.jpg?t=1759109525",
    "at": "2026-10-20",
-   "pos": 20114,
-   "total": 27936,
-   "reviewsAt": "2026-12-16",
+   "pos": 20115,
+   "total": 27938,
+   "reviewsAt": "2026-12-30",
    "pct": 72
   },
   "310990": {
@@ -6340,7 +6340,7 @@
    "at": "2026-10-20",
    "pos": 1,
    "total": 1,
-   "reviewsAt": "2026-12-16",
+   "reviewsAt": "2026-12-30",
    "pct": 100
   },
   "311260": {
@@ -6400,7 +6400,7 @@
    "pos": 205,
    "total": 263,
    "pct": 78,
-   "reviewsAt": "2026-12-16"
+   "reviewsAt": "2026-12-30"
   },
   "312360": {
    "name": "To End All Wars",
@@ -6517,7 +6517,7 @@
    "at": "2026-12-16",
    "pos": 657,
    "total": 722,
-   "reviewsAt": "2026-12-16",
+   "reviewsAt": "2026-12-30",
    "pct": 91
   },
   "314240": {
@@ -6951,7 +6951,7 @@
    "at": "2026-12-16",
    "pos": 3722,
    "total": 4135,
-   "reviewsAt": "2026-12-16",
+   "reviewsAt": "2026-12-30",
    "pct": 90
   },
   "323380": {
@@ -6989,7 +6989,7 @@
    "at": "2026-10-20",
    "pos": 21,
    "total": 34,
-   "reviewsAt": "2026-12-16",
+   "reviewsAt": "2026-12-30",
    "pct": 61
   },
   "324090": {
@@ -7029,7 +7029,7 @@
    "pos": 629,
    "total": 899,
    "pct": 70,
-   "reviewsAt": "2026-12-16"
+   "reviewsAt": "2026-12-30"
   },
   "326840": {
    "name": "Heart&Slash",
@@ -7096,7 +7096,7 @@
    "at": "2026-10-15",
    "pos": 43,
    "total": 179,
-   "reviewsAt": "2026-12-16",
+   "reviewsAt": "2026-12-30",
    "pct": 24
   },
   "328310": {
@@ -7207,7 +7207,7 @@
    "at": "2026-10-17",
    "pos": 148,
    "total": 192,
-   "reviewsAt": "2026-12-16",
+   "reviewsAt": "2026-12-30",
    "pct": 77
   },
   "331670": {
@@ -7696,7 +7696,7 @@
    "pos": 260,
    "total": 347,
    "pct": 75,
-   "reviewsAt": "2026-12-16"
+   "reviewsAt": "2026-12-30"
   },
   "342360": {
    "name": "Train of Afterlife",
@@ -7761,7 +7761,7 @@
    "at": "2026-11-29",
    "pos": 128,
    "total": 139,
-   "reviewsAt": "2026-12-16",
+   "reviewsAt": "2026-12-30",
    "pct": 92
   },
   "344850": {
@@ -8112,7 +8112,7 @@
    "at": "2026-10-20",
    "pos": 21,
    "total": 32,
-   "reviewsAt": "2026-12-16",
+   "reviewsAt": "2026-12-30",
    "pct": 65
   },
   "354430": {
@@ -8485,7 +8485,7 @@
    "at": "2026-11-29",
    "pos": 79,
    "total": 291,
-   "reviewsAt": "2026-12-16",
+   "reviewsAt": "2026-12-30",
    "pct": 27
   },
   "363620": {
@@ -8576,7 +8576,7 @@
    "at": "2026-10-16",
    "pos": 33,
    "total": 47,
-   "reviewsAt": "2026-12-16",
+   "reviewsAt": "2026-12-30",
    "pct": 70
   },
   "365760": {
@@ -8599,7 +8599,7 @@
    "at": "2026-11-29",
    "pos": 479,
    "total": 694,
-   "reviewsAt": "2026-12-16",
+   "reviewsAt": "2026-12-30",
    "pct": 69
   },
   "365890": {
@@ -8617,7 +8617,7 @@
    "at": "2026-11-29",
    "pos": 1354,
    "total": 1881,
-   "reviewsAt": "2026-12-16",
+   "reviewsAt": "2026-12-30",
    "pct": 72
   },
   "366380": {
@@ -8810,7 +8810,7 @@
    "at": "2026-12-11",
    "pos": 397,
    "total": 441,
-   "reviewsAt": "2026-12-16",
+   "reviewsAt": "2026-12-30",
    "pct": 90
   },
   "370690": {
@@ -8862,7 +8862,7 @@
    "pos": 2001,
    "total": 2248,
    "pct": 89,
-   "reviewsAt": "2026-12-16"
+   "reviewsAt": "2026-12-30"
   },
   "373340": {
    "name": "Pillars of Eternity - The White March Part I",
@@ -8972,7 +8972,7 @@
    "at": "2026-10-18",
    "pos": 5,
    "total": 5,
-   "reviewsAt": "2026-12-16",
+   "reviewsAt": "2026-12-30",
    "pct": 100
   },
   "375820": {
@@ -9206,9 +9206,9 @@
    "descriptors": [],
    "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/383980/header.jpg?t=1721063075",
    "at": "2026-12-16",
-   "pos": 32253,
-   "total": 33597,
-   "reviewsAt": "2026-12-16",
+   "pos": 32252,
+   "total": 33596,
+   "reviewsAt": "2026-12-30",
    "pct": 96
   },
   "384250": {
@@ -9292,7 +9292,7 @@
    "at": "2026-11-29",
    "pos": 128,
    "total": 285,
-   "reviewsAt": "2026-12-16",
+   "reviewsAt": "2026-12-30",
    "pct": 45
   },
   "386540": {
@@ -9430,7 +9430,7 @@
    "at": "2026-12-16",
    "pos": 2341,
    "total": 2439,
-   "reviewsAt": "2026-12-16",
+   "reviewsAt": "2026-12-30",
    "pct": 96
   },
   "389730": {
@@ -9546,7 +9546,7 @@
    "at": "2026-10-13",
    "pos": 290,
    "total": 367,
-   "reviewsAt": "2026-12-16",
+   "reviewsAt": "2026-12-30",
    "pct": 79
   },
   "392110": {
@@ -9700,7 +9700,7 @@
    "at": "2026-11-29",
    "pos": 32,
    "total": 52,
-   "reviewsAt": "2026-12-16",
+   "reviewsAt": "2026-12-30",
    "pct": 61
   },
   "397330": {
@@ -9875,7 +9875,7 @@
    "at": "2026-10-21",
    "pos": 71,
    "total": 100,
-   "reviewsAt": "2026-12-16",
+   "reviewsAt": "2026-12-30",
    "pct": 71
   },
   "402020": {
@@ -10778,7 +10778,7 @@
    "at": "2026-10-17",
    "pos": 7,
    "total": 8,
-   "reviewsAt": "2026-12-16",
+   "reviewsAt": "2026-12-30",
    "pct": 87
   },
   "430960": {
@@ -10922,7 +10922,7 @@
    "at": "2026-10-16",
    "pos": 6,
    "total": 9,
-   "reviewsAt": "2026-12-16",
+   "reviewsAt": "2026-12-30",
    "pct": 66
   },
   "436670": {
@@ -10934,7 +10934,7 @@
    "at": "2026-12-16",
    "pos": 2125,
    "total": 2261,
-   "reviewsAt": "2026-12-16",
+   "reviewsAt": "2026-12-30",
    "pct": 94
   },
   "436690": {
@@ -11252,7 +11252,7 @@
    "pos": 3,
    "total": 3,
    "pct": 100,
-   "reviewsAt": "2026-12-16"
+   "reviewsAt": "2026-12-30"
   },
   "446600": {
    "name": "Magi Trials",
@@ -11394,7 +11394,7 @@
    "at": "2026-10-16",
    "pos": 170,
    "total": 193,
-   "reviewsAt": "2026-12-16",
+   "reviewsAt": "2026-12-30",
    "pct": 88
   },
   "451340": {
@@ -11746,10 +11746,10 @@
    "descriptors": [],
    "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/462700/header.jpg?t=1738600989",
    "at": "2026-10-18",
-   "pos": 24,
-   "total": 41,
-   "reviewsAt": "2026-12-16",
-   "pct": 58
+   "pos": 23,
+   "total": 40,
+   "reviewsAt": "2026-12-30",
+   "pct": 57
   },
   "462940": {
    "name": "Making History: The Second World War",
@@ -11804,10 +11804,10 @@
    "descriptors": [],
    "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/463980/header.jpg?t=1758657707",
    "at": "2026-10-19",
-   "pos": 336,
-   "total": 436,
-   "reviewsAt": "2026-12-16",
-   "pct": 77
+   "pos": 341,
+   "total": 437,
+   "reviewsAt": "2026-12-30",
+   "pct": 78
   },
   "464060": {
    "pos": 9222,
@@ -11961,7 +11961,7 @@
    "at": "2026-10-13",
    "pos": 1162,
    "total": 1471,
-   "reviewsAt": "2026-12-16",
+   "reviewsAt": "2026-12-30",
    "pct": 79
   },
   "471010": {
@@ -12084,7 +12084,7 @@
    "at": "2026-10-15",
    "pos": 65,
    "total": 138,
-   "reviewsAt": "2026-12-16",
+   "reviewsAt": "2026-12-30",
    "pct": 47
   },
   "480490": {
@@ -12188,7 +12188,7 @@
    "at": "2026-11-29",
    "pos": 1,
    "total": 1,
-   "reviewsAt": "2026-12-16",
+   "reviewsAt": "2026-12-30",
    "pct": 100
   },
   "485260": {
@@ -12319,7 +12319,7 @@
    "at": "2026-10-15",
    "pos": 11,
    "total": 29,
-   "reviewsAt": "2026-12-16",
+   "reviewsAt": "2026-12-30",
    "pct": 37
   },
   "489830": {
@@ -12657,7 +12657,7 @@
    "at": "2026-12-29",
    "pos": 5445,
    "total": 6259,
-   "reviewsAt": "2026-12-16",
+   "reviewsAt": "2026-12-30",
    "pct": 87
   },
   "500170": {
@@ -12744,7 +12744,7 @@
    "pos": 48,
    "total": 56,
    "pct": 85,
-   "reviewsAt": "2026-12-16"
+   "reviewsAt": "2026-12-30"
   },
   "503580": {
    "name": "Duck Season",
@@ -12908,7 +12908,7 @@
    "at": "2026-12-29",
    "pos": 613,
    "total": 705,
-   "reviewsAt": "2026-12-16",
+   "reviewsAt": "2026-12-30",
    "pct": 87
   },
   "510490": {
@@ -13139,7 +13139,7 @@
    "pos": 1088,
    "total": 1343,
    "pct": 81,
-   "reviewsAt": "2026-12-16"
+   "reviewsAt": "2026-12-30"
   },
   "521890": {
    "name": "Hello Neighbor",
@@ -13596,7 +13596,7 @@
    "at": "2026-11-29",
    "pos": 16,
    "total": 23,
-   "reviewsAt": "2026-12-16",
+   "reviewsAt": "2026-12-30",
    "pct": 69
   },
   "539320": {
@@ -13608,7 +13608,7 @@
    "at": "2026-10-12",
    "pos": 93,
    "total": 125,
-   "reviewsAt": "2026-12-16",
+   "reviewsAt": "2026-12-30",
    "pct": 74
   },
   "541200": {
@@ -13745,7 +13745,7 @@
    "at": "2026-11-29",
    "pos": 1,
    "total": 8,
-   "reviewsAt": "2026-12-16",
+   "reviewsAt": "2026-12-30",
    "pct": 12
   },
   "544410": {
@@ -13757,7 +13757,7 @@
    "at": "2026-10-18",
    "pos": 10,
    "total": 17,
-   "reviewsAt": "2026-12-16",
+   "reviewsAt": "2026-12-30",
    "pct": 58
   },
   "545400": {
@@ -14084,9 +14084,9 @@
    "descriptors": [],
    "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/552970/header.jpg?t=1726568323",
    "at": "2026-10-18",
-   "pos": 429,
-   "total": 543,
-   "reviewsAt": "2026-12-16",
+   "pos": 430,
+   "total": 544,
+   "reviewsAt": "2026-12-30",
    "pct": 79
   },
   "553330": {
@@ -14099,7 +14099,7 @@
    "pos": 4,
    "total": 4,
    "pct": 100,
-   "reviewsAt": "2026-12-16"
+   "reviewsAt": "2026-12-30"
   },
   "553480": {
    "name": "The Pirate's Fate",
@@ -14161,7 +14161,7 @@
    "pos": 73,
    "total": 95,
    "pct": 77,
-   "reviewsAt": "2026-12-16"
+   "reviewsAt": "2026-12-30"
   },
   "555370": {
    "name": "1812: The Invasion of Canada",
@@ -14342,10 +14342,10 @@
    "pct": 100
   },
   "561590": {
-   "pos": 14,
-   "total": 26,
-   "pct": 53,
-   "reviewsAt": "2026-12-16"
+   "pos": 13,
+   "total": 25,
+   "pct": 52,
+   "reviewsAt": "2026-12-30"
   },
   "561600": {
    "name": "MXGP3 - The Official Motocross Videogame",
@@ -14375,7 +14375,7 @@
    "pos": 22,
    "total": 72,
    "pct": 31,
-   "reviewsAt": "2026-12-16"
+   "reviewsAt": "2026-12-30"
   },
   "562470": {
    "name": "Empire of Angels IV",
@@ -14462,7 +14462,7 @@
    "at": "2026-10-19",
    "pos": 21,
    "total": 27,
-   "reviewsAt": "2026-12-16",
+   "reviewsAt": "2026-12-30",
    "pct": 77
   },
   "567640": {
@@ -14490,7 +14490,7 @@
    "pos": 30,
    "total": 36,
    "pct": 83,
-   "reviewsAt": "2026-12-16"
+   "reviewsAt": "2026-12-30"
   },
   "569570": {
    "name": "Light Apprentice - The Comic Book RPG",
@@ -14585,10 +14585,10 @@
    "descriptors": [],
    "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/571260/header.jpg?t=1727160512",
    "at": "2026-12-16",
-   "pos": 2778,
-   "total": 3388,
+   "pos": 2781,
+   "total": 3391,
    "pct": 82,
-   "reviewsAt": "2026-12-16"
+   "reviewsAt": "2026-12-30"
   },
   "571310": {
    "name": "SteamWorld Dig 2",
@@ -14844,7 +14844,7 @@
    "at": "2026-11-29",
    "pos": 37,
    "total": 49,
-   "reviewsAt": "2026-12-16",
+   "reviewsAt": "2026-12-30",
    "pct": 75
   },
   "580590": {
@@ -14856,7 +14856,7 @@
    "at": "2026-10-18",
    "pos": 4,
    "total": 5,
-   "reviewsAt": "2026-12-16",
+   "reviewsAt": "2026-12-30",
    "pct": 80
   },
   "580710": {
@@ -15172,9 +15172,9 @@
    ],
    "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/588650/header.jpg?t=1796953849",
    "at": "2026-12-29",
-   "pos": 153444,
-   "total": 158190,
-   "reviewsAt": "2026-12-16",
+   "pos": 153648,
+   "total": 158400,
+   "reviewsAt": "2026-12-30",
    "pct": 97
   },
   "588800": {
@@ -15340,7 +15340,7 @@
    "pos": 304,
    "total": 342,
    "pct": 89,
-   "reviewsAt": "2026-12-16"
+   "reviewsAt": "2026-12-30"
   },
   "593960": {
    "name": "Lorelai",
@@ -15368,7 +15368,7 @@
    "at": "2026-12-16",
    "pos": 7495,
    "total": 8923,
-   "reviewsAt": "2026-12-16",
+   "reviewsAt": "2026-12-30",
    "pct": 84
   },
   "594350": {
@@ -15407,7 +15407,7 @@
    "at": "2026-10-14",
    "pos": 77,
    "total": 127,
-   "reviewsAt": "2026-12-16",
+   "reviewsAt": "2026-12-30",
    "pct": 61
   },
   "595500": {
@@ -15669,9 +15669,9 @@
    ],
    "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/602960/c0d46191eb25aea4e146feb6d6b509f36a7de1cd/header.jpg?t=1796221614",
    "at": "2026-12-16",
-   "pos": 59643,
-   "total": 64132,
-   "reviewsAt": "2026-12-16",
+   "pos": 59756,
+   "total": 64254,
+   "reviewsAt": "2026-12-30",
    "pct": 93
   },
   "603330": {
@@ -15916,7 +15916,7 @@
    "pos": 1014,
    "total": 1193,
    "pct": 85,
-   "reviewsAt": "2026-12-16"
+   "reviewsAt": "2026-12-30"
   },
   "611180": {
    "name": "Super Street: The Game",
@@ -15991,7 +15991,7 @@
    "pos": 0,
    "total": 1,
    "pct": 0,
-   "reviewsAt": "2026-12-16"
+   "reviewsAt": "2026-12-30"
   },
   "613830": {
    "name": "CHRONO TRIGGER®",
@@ -16338,7 +16338,7 @@
    "at": "2026-12-16",
    "pos": 815,
    "total": 876,
-   "reviewsAt": "2026-12-16",
+   "reviewsAt": "2026-12-30",
    "pct": 93
   },
   "626630": {
@@ -16368,7 +16368,7 @@
    "pos": 33,
    "total": 43,
    "pct": 76,
-   "reviewsAt": "2026-12-16"
+   "reviewsAt": "2026-12-30"
   },
   "627910": {
    "name": "Bubsy: The Woolies Strike Back",
@@ -16403,7 +16403,7 @@
    "at": "2026-12-11",
    "pos": 1163,
    "total": 1211,
-   "reviewsAt": "2026-12-16",
+   "reviewsAt": "2026-12-30",
    "pct": 96
   },
   "629820": {
@@ -16504,10 +16504,10 @@
    "descriptors": [],
    "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/632360/header.jpg?t=1791475448",
    "at": "2026-12-16",
-   "pos": 226920,
-   "total": 244000,
+   "pos": 226977,
+   "total": 244061,
    "pct": 93,
-   "reviewsAt": "2026-12-16"
+   "reviewsAt": "2026-12-30"
   },
   "632710": {
    "name": "Princess Evangile W Happiness - Steam Edition",
@@ -16550,7 +16550,7 @@
    "pos": 1337,
    "total": 1807,
    "pct": 74,
-   "reviewsAt": "2026-12-16"
+   "reviewsAt": "2026-12-30"
   },
   "635260": {
    "name": "CarX Drift Racing Online",
@@ -16673,7 +16673,7 @@
    "at": "2026-12-11",
    "pos": 120,
    "total": 138,
-   "reviewsAt": "2026-12-16",
+   "reviewsAt": "2026-12-30",
    "pct": 87
   },
   "639130": {
@@ -16857,7 +16857,7 @@
    "at": "2026-11-29",
    "pos": 7,
    "total": 29,
-   "reviewsAt": "2026-12-16",
+   "reviewsAt": "2026-12-30",
    "pct": 24
   },
   "646270": {
@@ -16892,7 +16892,7 @@
    "at": "2026-10-17",
    "pos": 124,
    "total": 136,
-   "reviewsAt": "2026-12-16",
+   "reviewsAt": "2026-12-30",
    "pct": 91
   },
   "648350": {
@@ -17311,7 +17311,7 @@
    "at": "2026-10-17",
    "pos": 66,
    "total": 112,
-   "reviewsAt": "2026-12-16",
+   "reviewsAt": "2026-12-30",
    "pct": 59
   },
   "671900": {
@@ -17361,7 +17361,7 @@
    "at": "2026-12-16",
    "pos": 858,
    "total": 1073,
-   "reviewsAt": "2026-12-16",
+   "reviewsAt": "2026-12-30",
    "pct": 80
   },
   "673600": {
@@ -17829,7 +17829,7 @@
    "at": "2026-11-29",
    "pos": 26,
    "total": 45,
-   "reviewsAt": "2026-12-16",
+   "reviewsAt": "2026-12-30",
    "pct": 57
   },
   "692890": {
@@ -18144,9 +18144,9 @@
    "descriptors": [],
    "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/703080/header.jpg?t=1765896213",
    "at": "2026-12-16",
-   "pos": 73737,
-   "total": 81930,
-   "reviewsAt": "2026-12-16",
+   "pos": 73738,
+   "total": 81931,
+   "reviewsAt": "2026-12-30",
    "pct": 90
   },
   "703180": {
@@ -18184,7 +18184,7 @@
    "at": "2026-12-11",
    "pos": 66,
    "total": 72,
-   "reviewsAt": "2026-12-16",
+   "reviewsAt": "2026-12-30",
    "pct": 91
   },
   "704000": {
@@ -18350,7 +18350,7 @@
    "at": "2026-10-18",
    "pos": 0,
    "total": 0,
-   "reviewsAt": "2026-12-16",
+   "reviewsAt": "2026-12-30",
    "pct": 0
   },
   "710740": {
@@ -18466,9 +18466,9 @@
    ],
    "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/715400/header.jpg?t=1716898541",
    "at": "2026-11-29",
-   "pos": 1368,
-   "total": 2243,
-   "reviewsAt": "2026-12-16",
+   "pos": 1371,
+   "total": 2247,
+   "reviewsAt": "2026-12-30",
    "pct": 61
   },
   "715410": {
@@ -18704,7 +18704,7 @@
    "at": "2026-10-13",
    "pos": 285,
    "total": 366,
-   "reviewsAt": "2026-12-16",
+   "reviewsAt": "2026-12-30",
    "pct": 78
   },
   "731040": {
@@ -18727,7 +18727,7 @@
    "at": "2026-10-19",
    "pos": 12,
    "total": 12,
-   "reviewsAt": "2026-12-16",
+   "reviewsAt": "2026-12-30",
    "pct": 100
   },
   "732160": {
@@ -18792,7 +18792,7 @@
    "at": "2026-10-18",
    "pos": 4,
    "total": 5,
-   "reviewsAt": "2026-12-16",
+   "reviewsAt": "2026-12-30",
    "pct": 80
   },
   "736190": {
@@ -19281,7 +19281,7 @@
    "at": "2026-10-19",
    "pos": 40,
    "total": 79,
-   "reviewsAt": "2026-12-16",
+   "reviewsAt": "2026-12-30",
    "pct": 50
   },
   "758330": {
@@ -19341,7 +19341,7 @@
    "at": "2026-12-16",
    "pos": 11927,
    "total": 13401,
-   "reviewsAt": "2026-12-16",
+   "reviewsAt": "2026-12-30",
    "pct": 89
   },
   "760630": {
@@ -19509,7 +19509,7 @@
    "at": "2026-10-21",
    "pos": 11,
    "total": 12,
-   "reviewsAt": "2026-12-16",
+   "reviewsAt": "2026-12-30",
    "pct": 91
   },
   "771380": {
@@ -19523,7 +19523,7 @@
    "at": "2026-10-21",
    "pos": 11,
    "total": 12,
-   "reviewsAt": "2026-12-16",
+   "reviewsAt": "2026-12-30",
    "pct": 91
   },
   "771700": {
@@ -19762,9 +19762,9 @@
    ],
    "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/782330/feaf8293bcd2d078422faa547bc0d707c08f606e/header.jpg?t=1783432602",
    "at": "2026-12-16",
-   "pos": 171484,
-   "total": 188444,
-   "reviewsAt": "2026-12-16",
+   "pos": 171622,
+   "total": 188596,
+   "reviewsAt": "2026-12-30",
    "pct": 91
   },
   "782570": {
@@ -19943,7 +19943,7 @@
    "pos": 100,
    "total": 105,
    "pct": 95,
-   "reviewsAt": "2026-12-16"
+   "reviewsAt": "2026-12-30"
   },
   "789940": {
    "pos": 73,
@@ -20041,7 +20041,7 @@
    "at": "2026-10-20",
    "pos": 4,
    "total": 10,
-   "reviewsAt": "2026-12-16",
+   "reviewsAt": "2026-12-30",
    "pct": 40
   },
   "794490": {
@@ -20343,7 +20343,7 @@
    "at": "2026-10-13",
    "pos": 4,
    "total": 8,
-   "reviewsAt": "2026-12-16",
+   "reviewsAt": "2026-12-30",
    "pct": 50
   },
   "809720": {
@@ -20404,7 +20404,7 @@
    "at": "2026-12-11",
    "pos": 203,
    "total": 398,
-   "reviewsAt": "2026-12-16",
+   "reviewsAt": "2026-12-30",
    "pct": 51
   },
   "812560": {
@@ -20457,7 +20457,7 @@
    "at": "2026-11-29",
    "pos": 14,
    "total": 21,
-   "reviewsAt": "2026-12-16",
+   "reviewsAt": "2026-12-30",
    "pct": 66
   },
   "814400": {
@@ -20838,6 +20838,12 @@
    "total": 83,
    "reviewsAt": "2026-10-10"
   },
+  "833990": {
+   "pos": 39,
+   "total": 42,
+   "pct": 92,
+   "reviewsAt": "2026-12-30"
+  },
   "834280": {
    "name": "Fishing Sim World®: Pro Tour",
    "type": "game",
@@ -20906,7 +20912,7 @@
    "at": "2026-10-19",
    "pos": 189,
    "total": 259,
-   "reviewsAt": "2026-12-16",
+   "reviewsAt": "2026-12-30",
    "pct": 73
   },
   "837430": {
@@ -20941,7 +20947,7 @@
    "at": "2026-10-20",
    "pos": 33,
    "total": 37,
-   "reviewsAt": "2026-12-16",
+   "reviewsAt": "2026-12-30",
    "pct": 89
   },
   "838350": {
@@ -21003,7 +21009,7 @@
    "at": "2026-10-18",
    "pos": 0,
    "total": 0,
-   "reviewsAt": "2026-12-16",
+   "reviewsAt": "2026-12-30",
    "pct": 0
   },
   "842140": {
@@ -21262,7 +21268,7 @@
    "pos": 890,
    "total": 1000,
    "pct": 89,
-   "reviewsAt": "2026-12-16"
+   "reviewsAt": "2026-12-30"
   },
   "850860": {
    "name": "The Battle Of Evil",
@@ -21422,7 +21428,7 @@
    "at": "2026-12-29",
    "pos": 3355,
    "total": 3901,
-   "reviewsAt": "2026-12-16",
+   "reviewsAt": "2026-12-30",
    "pct": 86
   },
   "858100": {
@@ -21436,7 +21442,7 @@
    "at": "2026-10-14",
    "pos": 63,
    "total": 93,
-   "reviewsAt": "2026-12-16",
+   "reviewsAt": "2026-12-30",
    "pct": 68
   },
   "858630": {
@@ -21484,7 +21490,7 @@
    "at": "2026-11-29",
    "pos": 0,
    "total": 2,
-   "reviewsAt": "2026-12-16",
+   "reviewsAt": "2026-12-30",
    "pct": 0
   },
   "860890": {
@@ -21542,7 +21548,7 @@
    "at": "2026-11-29",
    "pos": 18,
    "total": 19,
-   "reviewsAt": "2026-12-16",
+   "reviewsAt": "2026-12-30",
    "pct": 94
   },
   "865360": {
@@ -21654,7 +21660,7 @@
    "at": "2026-11-29",
    "pos": 14,
    "total": 14,
-   "reviewsAt": "2026-12-16",
+   "reviewsAt": "2026-12-30",
    "pct": 100
   },
   "872410": {
@@ -21748,7 +21754,7 @@
    "at": "2026-11-29",
    "pos": 139,
    "total": 196,
-   "reviewsAt": "2026-12-16",
+   "reviewsAt": "2026-12-30",
    "pct": 71
   },
   "876650": {
@@ -21821,7 +21827,7 @@
    "pos": 79,
    "total": 138,
    "pct": 57,
-   "reviewsAt": "2026-12-16"
+   "reviewsAt": "2026-12-30"
   },
   "880750": {
    "name": "Astra Exodus",
@@ -22023,7 +22029,7 @@
    "at": "2026-10-12",
    "pos": 36,
    "total": 49,
-   "reviewsAt": "2026-12-16",
+   "reviewsAt": "2026-12-30",
    "pct": 73
   },
   "887570": {
@@ -22033,9 +22039,9 @@
    "descriptors": [],
    "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/887570/header.jpg?t=1796833205",
    "at": "2026-12-16",
-   "pos": 3357,
-   "total": 4145,
-   "reviewsAt": "2026-12-16",
+   "pos": 3358,
+   "total": 4146,
+   "reviewsAt": "2026-12-30",
    "pct": 81
   },
   "888130": {
@@ -22130,10 +22136,10 @@
    "descriptors": [],
    "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/890550/header.jpg?t=1796401446",
    "at": "2026-12-29",
-   "pos": 2756,
-   "total": 3168,
+   "pos": 2755,
+   "total": 3167,
    "pct": 87,
-   "reviewsAt": "2026-12-16"
+   "reviewsAt": "2026-12-30"
   },
   "892970": {
    "pos": 468949,
@@ -22278,7 +22284,7 @@
    "pos": 448,
    "total": 477,
    "pct": 94,
-   "reviewsAt": "2026-12-16"
+   "reviewsAt": "2026-12-30"
   },
   "903950": {
    "name": "Last Oasis",
@@ -22598,7 +22604,7 @@
    "at": "2026-12-16",
    "pos": 6504,
    "total": 7652,
-   "reviewsAt": "2026-12-16",
+   "reviewsAt": "2026-12-30",
    "pct": 85
   },
   "917940": {
@@ -22846,7 +22852,7 @@
    "at": "2026-10-19",
    "pos": 12,
    "total": 23,
-   "reviewsAt": "2026-12-16",
+   "reviewsAt": "2026-12-30",
    "pct": 52
   },
   "935570": {
@@ -23436,7 +23442,7 @@
    "at": "2026-10-18",
    "pos": 0,
    "total": 0,
-   "reviewsAt": "2026-12-16",
+   "reviewsAt": "2026-12-30",
    "pct": 0
   },
   "965230": {
@@ -23653,7 +23659,7 @@
    "at": "2026-10-12",
    "pos": 3292,
    "total": 4332,
-   "reviewsAt": "2026-12-16",
+   "reviewsAt": "2026-12-30",
    "pct": 76
   },
   "977460": {
@@ -23813,7 +23819,7 @@
    "at": "2026-10-17",
    "pos": 11,
    "total": 12,
-   "reviewsAt": "2026-12-16",
+   "reviewsAt": "2026-12-30",
    "pct": 91
   },
   "983670": {
@@ -23852,7 +23858,7 @@
    "at": "2026-10-11",
    "pos": 22,
    "total": 27,
-   "reviewsAt": "2026-12-16",
+   "reviewsAt": "2026-12-30",
    "pct": 81
   },
   "984780": {
@@ -23949,7 +23955,7 @@
    "pos": 44,
    "total": 56,
    "pct": 78,
-   "reviewsAt": "2026-12-16"
+   "reviewsAt": "2026-12-30"
   },
   "987840": {
    "name": "Expeditions: Rome",
@@ -23981,7 +23987,7 @@
    "pos": 3,
    "total": 3,
    "pct": 100,
-   "reviewsAt": "2026-12-16"
+   "reviewsAt": "2026-12-30"
   },
   "989440": {
    "name": "Phantom Abyss",
@@ -24131,7 +24137,7 @@
    "at": "2026-10-11",
    "pos": 1816,
    "total": 2389,
-   "reviewsAt": "2026-12-16",
+   "reviewsAt": "2026-12-30",
    "pct": 76
   },
   "999340": {
@@ -24143,7 +24149,7 @@
    "at": "2026-10-19",
    "pos": 2,
    "total": 7,
-   "reviewsAt": "2026-12-16",
+   "reviewsAt": "2026-12-30",
    "pct": 28
   },
   "999660": {
@@ -24343,7 +24349,7 @@
    "at": "2026-10-12",
    "pos": 9,
    "total": 23,
-   "reviewsAt": "2026-12-16",
+   "reviewsAt": "2026-12-30",
    "pct": 39
   },
   "1005920": {
@@ -24358,7 +24364,7 @@
    "at": "2026-10-18",
    "pos": 1,
    "total": 1,
-   "reviewsAt": "2026-12-16",
+   "reviewsAt": "2026-12-30",
    "pct": 100
   },
   "1005930": {
@@ -24725,7 +24731,7 @@
    "at": "2026-12-11",
    "pos": 92,
    "total": 208,
-   "reviewsAt": "2026-12-16",
+   "reviewsAt": "2026-12-30",
    "pct": 44
   },
   "1023690": {
@@ -24807,9 +24813,9 @@
    "descriptors": [],
    "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1028310/header.jpg?t=1762944591",
    "at": "2026-12-16",
-   "pos": 3762,
-   "total": 4227,
-   "reviewsAt": "2026-12-16",
+   "pos": 3770,
+   "total": 4236,
+   "reviewsAt": "2026-12-30",
    "pct": 89
   },
   "1028520": {
@@ -25197,7 +25203,7 @@
    "at": "2026-11-29",
    "pos": 29,
    "total": 35,
-   "reviewsAt": "2026-12-16",
+   "reviewsAt": "2026-12-30",
    "pct": 82
   },
   "1044620": {
@@ -25291,7 +25297,7 @@
    "at": "2026-10-15",
    "pos": 35,
    "total": 40,
-   "reviewsAt": "2026-12-16",
+   "reviewsAt": "2026-12-30",
    "pct": 87
   },
   "1048350": {
@@ -25353,7 +25359,7 @@
    "at": "2026-10-18",
    "pos": 3,
    "total": 5,
-   "reviewsAt": "2026-12-16",
+   "reviewsAt": "2026-12-30",
    "pct": 60
   },
   "1049320": {
@@ -25400,7 +25406,7 @@
    "at": "2026-10-18",
    "pos": 14,
    "total": 15,
-   "reviewsAt": "2026-12-16",
+   "reviewsAt": "2026-12-30",
    "pct": 93
   },
   "1051580": {
@@ -25412,7 +25418,7 @@
    "at": "2026-10-17",
    "pos": 14,
    "total": 19,
-   "reviewsAt": "2026-12-16",
+   "reviewsAt": "2026-12-30",
    "pct": 73
   },
   "1051630": {
@@ -25627,7 +25633,7 @@
    "pos": 279,
    "total": 310,
    "pct": 90,
-   "reviewsAt": "2026-12-16"
+   "reviewsAt": "2026-12-30"
   },
   "1058280": {
    "name": "Speed Limit",
@@ -25897,9 +25903,9 @@
    "descriptors": [],
    "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1066890/4ec180b6bc16ce430f12bfbc88f420c93cb48313/header.jpg?t=1781533387",
    "at": "2026-12-29",
-   "pos": 11362,
-   "total": 12486,
-   "reviewsAt": "2026-12-16",
+   "pos": 11477,
+   "total": 12612,
+   "reviewsAt": "2026-12-30",
    "pct": 91
   },
   "1067220": {
@@ -25970,7 +25976,7 @@
    "pos": 0,
    "total": 0,
    "pct": 0,
-   "reviewsAt": "2026-12-16"
+   "reviewsAt": "2026-12-30"
   },
   "1072040": {
    "name": "Panzer Corps 2",
@@ -25979,10 +25985,10 @@
    "descriptors": [],
    "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1072040/896ed1a696ca7282aad24da6af01c17bf2066bf8/header.jpg?t=1796917136",
    "at": "2026-12-16",
-   "pos": 3028,
-   "total": 3562,
+   "pos": 3029,
+   "total": 3563,
    "pct": 85,
-   "reviewsAt": "2026-12-16"
+   "reviewsAt": "2026-12-30"
   },
   "1072150": {
    "name": "Hedon Bloodrite",
@@ -25995,10 +26001,10 @@
    ],
    "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1072150/header.jpg?t=1764773947",
    "at": "2026-12-16",
-   "pos": 1476,
-   "total": 1587,
-   "pct": 93,
-   "reviewsAt": "2026-12-16"
+   "pos": 1495,
+   "total": 1590,
+   "pct": 94,
+   "reviewsAt": "2026-12-30"
   },
   "1072420": {
    "name": "DRAGON QUEST BUILDERS™ 2",
@@ -26032,7 +26038,7 @@
    "at": "2026-11-29",
    "pos": 345,
    "total": 397,
-   "reviewsAt": "2026-12-16",
+   "reviewsAt": "2026-12-30",
    "pct": 87
   },
   "1075190": {
@@ -26066,7 +26072,7 @@
    "at": "2026-12-11",
    "pos": 1242,
    "total": 1461,
-   "reviewsAt": "2026-12-16",
+   "reviewsAt": "2026-12-30",
    "pct": 85
   },
   "1076550": {
@@ -26185,7 +26191,7 @@
    "at": "2026-10-19",
    "pos": 1,
    "total": 5,
-   "reviewsAt": "2026-12-16",
+   "reviewsAt": "2026-12-30",
    "pct": 20
   },
   "1082680": {
@@ -26201,7 +26207,7 @@
    "pos": 431,
    "total": 936,
    "pct": 46,
-   "reviewsAt": "2026-12-16"
+   "reviewsAt": "2026-12-30"
   },
   "1082930": {
    "name": "The Signifier Director's Cut",
@@ -26234,7 +26240,7 @@
    "at": "2026-10-16",
    "pos": 9,
    "total": 16,
-   "reviewsAt": "2026-12-16",
+   "reviewsAt": "2026-12-30",
    "pct": 56
   },
   "1084160": {
@@ -26258,9 +26264,9 @@
    "descriptors": [],
    "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1084600/header.jpg?t=1796035160",
    "at": "2026-12-16",
-   "pos": 21457,
-   "total": 24383,
-   "reviewsAt": "2026-12-16",
+   "pos": 21458,
+   "total": 24384,
+   "reviewsAt": "2026-12-30",
    "pct": 88
   },
   "1084790": {
@@ -26476,7 +26482,7 @@
    "pos": 30,
    "total": 35,
    "pct": 85,
-   "reviewsAt": "2026-12-16"
+   "reviewsAt": "2026-12-30"
   },
   "1093360": {
    "name": "Ghost Parade",
@@ -26612,7 +26618,7 @@
    "at": "2026-12-11",
    "pos": 346,
    "total": 380,
-   "reviewsAt": "2026-12-16",
+   "reviewsAt": "2026-12-30",
    "pct": 91
   },
   "1097100": {
@@ -26834,7 +26840,7 @@
    "at": "2026-10-16",
    "pos": 0,
    "total": 0,
-   "reviewsAt": "2026-12-16",
+   "reviewsAt": "2026-12-30",
    "pct": 0
   },
   "1104280": {
@@ -26955,7 +26961,7 @@
    "pos": 123,
    "total": 183,
    "pct": 67,
-   "reviewsAt": "2026-12-16"
+   "reviewsAt": "2026-12-30"
   },
   "1109680": {
    "pos": 2492,
@@ -27145,7 +27151,7 @@
    "at": "2026-10-21",
    "pos": 0,
    "total": 3,
-   "reviewsAt": "2026-12-16",
+   "reviewsAt": "2026-12-30",
    "pct": 0
   },
   "1116480": {
@@ -27252,7 +27258,7 @@
    "at": "2026-10-17",
    "pos": 4,
    "total": 6,
-   "reviewsAt": "2026-12-16",
+   "reviewsAt": "2026-12-30",
    "pct": 66
   },
   "1121420": {
@@ -27511,7 +27517,7 @@
    "at": "2026-10-19",
    "pos": 164,
    "total": 252,
-   "reviewsAt": "2026-12-16",
+   "reviewsAt": "2026-12-30",
    "pct": 65
   },
   "1128860": {
@@ -27523,7 +27529,7 @@
    "at": "2026-10-10",
    "pos": 3359,
    "total": 5693,
-   "reviewsAt": "2026-12-16",
+   "reviewsAt": "2026-12-30",
    "pct": 59
   },
   "1128920": {
@@ -27901,7 +27907,7 @@
    "at": "2026-10-17",
    "pos": 4,
    "total": 10,
-   "reviewsAt": "2026-12-16",
+   "reviewsAt": "2026-12-30",
    "pct": 40
   },
   "1141070": {
@@ -28090,9 +28096,9 @@
    "descriptors": [],
    "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1149620/ba073f748dc99c26ea9bf8e2eacda8ef449802a2/header.jpg?t=1796920624",
    "at": "2026-12-16",
-   "pos": 21285,
-   "total": 24188,
-   "reviewsAt": "2026-12-16",
+   "pos": 21311,
+   "total": 24217,
+   "reviewsAt": "2026-12-30",
    "pct": 88
   },
   "1149710": {
@@ -28211,7 +28217,7 @@
    "at": "2026-10-19",
    "pos": 23,
    "total": 26,
-   "reviewsAt": "2026-12-16",
+   "reviewsAt": "2026-12-30",
    "pct": 88
   },
   "1151680": {
@@ -28311,7 +28317,7 @@
    "at": "2026-12-29",
    "pos": 1210,
    "total": 1476,
-   "reviewsAt": "2026-12-16",
+   "reviewsAt": "2026-12-30",
    "pct": 82
   },
   "1157390": {
@@ -28324,9 +28330,9 @@
    ],
    "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1157390/header.jpg?t=1747739790",
    "at": "2026-12-16",
-   "pos": 5667,
-   "total": 6828,
-   "reviewsAt": "2026-12-16",
+   "pos": 5668,
+   "total": 6829,
+   "reviewsAt": "2026-12-30",
    "pct": 83
   },
   "1158310": {
@@ -28593,7 +28599,7 @@
    "pos": 2,
    "total": 2,
    "pct": 100,
-   "reviewsAt": "2026-12-16"
+   "reviewsAt": "2026-12-30"
   },
   "1164690": {
    "pos": 658,
@@ -28661,7 +28667,7 @@
    "pos": 3,
    "total": 8,
    "pct": 37,
-   "reviewsAt": "2026-12-16"
+   "reviewsAt": "2026-12-30"
   },
   "1167300": {
    "name": "Battle Axe",
@@ -28691,7 +28697,7 @@
    "pos": 122,
    "total": 144,
    "pct": 85,
-   "reviewsAt": "2026-12-16"
+   "reviewsAt": "2026-12-30"
   },
   "1169040": {
    "pos": 23100,
@@ -29130,7 +29136,7 @@
    "at": "2026-11-29",
    "pos": 4,
    "total": 6,
-   "reviewsAt": "2026-12-16",
+   "reviewsAt": "2026-12-30",
    "pct": 66
   },
   "1187840": {
@@ -29196,7 +29202,7 @@
    "at": "2026-10-15",
    "pos": 11,
    "total": 20,
-   "reviewsAt": "2026-12-16",
+   "reviewsAt": "2026-12-30",
    "pct": 55
   },
   "1191940": {
@@ -29288,7 +29294,7 @@
    "pos": 2398,
    "total": 3475,
    "pct": 69,
-   "reviewsAt": "2026-12-16"
+   "reviewsAt": "2026-12-30"
   },
   "1195070": {
    "name": "Ninja JaJaMaru: The Great Yokai Battle + Hell",
@@ -29494,10 +29500,10 @@
    "pct": 40
   },
   "1203620": {
-   "pos": 93171,
-   "total": 108338,
+   "pos": 93711,
+   "total": 108966,
    "pct": 86,
-   "reviewsAt": "2026-12-16",
+   "reviewsAt": "2026-12-30",
    "name": "Enshrouded",
    "type": "game",
    "age": 0,
@@ -29531,7 +29537,7 @@
    "at": "2026-10-16",
    "pos": 35,
    "total": 51,
-   "reviewsAt": "2026-12-16",
+   "reviewsAt": "2026-12-30",
    "pct": 68
   },
   "1204320": {
@@ -29577,11 +29583,11 @@
    "type": "game",
    "age": 0,
    "descriptors": [],
-   "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1205970/95c60ae07c38d7b7a9d8f81fde86e030c7964e14/header.jpg?t=1791298700",
-   "at": "2026-11-29",
-   "pos": 3966,
-   "total": 4836,
-   "reviewsAt": "2026-12-16",
+   "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1205970/95c60ae07c38d7b7a9d8f81fde86e030c7964e14/header.jpg?t=1796057748",
+   "at": "2026-12-30",
+   "pos": 4031,
+   "total": 4916,
+   "reviewsAt": "2026-12-30",
    "pct": 82
   },
   "1206060": {
@@ -29696,7 +29702,7 @@
    "at": "2026-10-16",
    "pos": 1,
    "total": 1,
-   "reviewsAt": "2026-12-16",
+   "reviewsAt": "2026-12-30",
    "pct": 100
   },
   "1211240": {
@@ -30033,7 +30039,7 @@
    "at": "2026-10-11",
    "pos": 0,
    "total": 1,
-   "reviewsAt": "2026-12-16",
+   "reviewsAt": "2026-12-30",
    "pct": 0
   },
   "1229020": {
@@ -30072,9 +30078,9 @@
    ],
    "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1229490/header.jpg?t=1797378517",
    "at": "2026-12-16",
-   "pos": 216132,
-   "total": 222817,
-   "reviewsAt": "2026-12-16",
+   "pos": 216448,
+   "total": 223142,
+   "reviewsAt": "2026-12-30",
    "pct": 97
   },
   "1229500": {
@@ -30367,7 +30373,7 @@
    "at": "2026-12-16",
    "pos": 36011,
    "total": 40012,
-   "reviewsAt": "2026-12-16",
+   "reviewsAt": "2026-12-30",
    "pct": 90
   },
   "1245560": {
@@ -30563,7 +30569,7 @@
    "pos": 4,
    "total": 5,
    "pct": 80,
-   "reviewsAt": "2026-12-16"
+   "reviewsAt": "2026-12-30"
   },
   "1255260": {
    "name": "Hunting Simulator 2 Bear Hunter Pack",
@@ -30717,7 +30723,7 @@
    "at": "2026-12-29",
    "pos": 5035,
    "total": 5086,
-   "reviewsAt": "2026-12-16",
+   "reviewsAt": "2026-12-30",
    "pct": 99
   },
   "1261020": {
@@ -30814,7 +30820,7 @@
    "at": "2026-12-29",
    "pos": 562,
    "total": 573,
-   "reviewsAt": "2026-12-16",
+   "reviewsAt": "2026-12-30",
    "pct": 98
   },
   "1265040": {
@@ -30949,7 +30955,7 @@
    "pos": 1837,
    "total": 2325,
    "pct": 79,
-   "reviewsAt": "2026-12-16"
+   "reviewsAt": "2026-12-30"
   },
   "1266840": {
    "name": "The Last Stand: Aftermath",
@@ -31037,9 +31043,9 @@
    ],
    "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1268750/869a9503fbce71bc1bdf9e8d9daddaf968cfbad3/header_alt_assets_5.jpg?t=1796748218",
    "at": "2026-12-16",
-   "pos": 24016,
-   "total": 30020,
-   "reviewsAt": "2026-12-16",
+   "pos": 24074,
+   "total": 30093,
+   "reviewsAt": "2026-12-30",
    "pct": 80
   },
   "1268900": {
@@ -31051,7 +31057,7 @@
    "at": "2026-11-29",
    "pos": 110,
    "total": 256,
-   "reviewsAt": "2026-12-16",
+   "reviewsAt": "2026-12-30",
    "pct": 43
   },
   "1269370": {
@@ -31223,10 +31229,10 @@
    ],
    "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1275660/header.jpg?t=1616754126",
    "at": "2026-10-17",
-   "pos": 32,
-   "total": 52,
-   "reviewsAt": "2026-12-16",
-   "pct": 61
+   "pos": 33,
+   "total": 53,
+   "reviewsAt": "2026-12-30",
+   "pct": 62
   },
   "1275760": {
    "name": "Street Power Football",
@@ -31293,7 +31299,7 @@
    "pos": 13,
    "total": 14,
    "pct": 92,
-   "reviewsAt": "2026-12-16"
+   "reviewsAt": "2026-12-30"
   },
   "1277930": {
    "name": "Riddle Joker",
@@ -31424,7 +31430,7 @@
    "at": "2026-10-19",
    "pos": 0,
    "total": 0,
-   "reviewsAt": "2026-12-16",
+   "reviewsAt": "2026-12-30",
    "pct": 0
   },
   "1284730": {
@@ -31500,7 +31506,7 @@
    "at": "2026-11-29",
    "pos": 98,
    "total": 122,
-   "reviewsAt": "2026-12-16",
+   "reviewsAt": "2026-12-30",
    "pct": 80
   },
   "1287840": {
@@ -31715,9 +31721,9 @@
    ],
    "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1295500/c94470f9f07b0b18c64fa330fe65ac75a1864211/header.jpg?t=1796835416",
    "at": "2026-12-16",
-   "pos": 4540,
-   "total": 5159,
-   "reviewsAt": "2026-12-16",
+   "pos": 4550,
+   "total": 5170,
+   "reviewsAt": "2026-12-30",
    "pct": 88
   },
   "1295510": {
@@ -31774,7 +31780,7 @@
    "pos": 6802,
    "total": 7394,
    "pct": 92,
-   "reviewsAt": "2026-12-16"
+   "reviewsAt": "2026-12-30"
   },
   "1296400": {
    "name": "Architect Life: A House Design Simulator",
@@ -31986,7 +31992,7 @@
    "at": "2026-10-15",
    "pos": 81,
    "total": 84,
-   "reviewsAt": "2026-12-16",
+   "reviewsAt": "2026-12-30",
    "pct": 97
   },
   "1306210": {
@@ -32126,7 +32132,7 @@
    "at": "2026-10-16",
    "pos": 6,
    "total": 7,
-   "reviewsAt": "2026-12-16",
+   "reviewsAt": "2026-12-30",
    "pct": 85
   },
   "1314140": {
@@ -32334,7 +32340,7 @@
    "at": "2026-10-12",
    "pos": 736,
    "total": 969,
-   "reviewsAt": "2026-12-16",
+   "reviewsAt": "2026-12-30",
    "pct": 76
   },
   "1324130": {
@@ -32451,7 +32457,7 @@
    "pos": 71,
    "total": 119,
    "pct": 60,
-   "reviewsAt": "2026-12-16"
+   "reviewsAt": "2026-12-30"
   },
   "1329880": {
    "name": "Wild West Legacy",
@@ -32821,7 +32827,7 @@
    "pos": 84,
    "total": 120,
    "pct": 70,
-   "reviewsAt": "2026-12-16"
+   "reviewsAt": "2026-12-30"
   },
   "1345850": {
    "name": "The V Anomaly",
@@ -32893,7 +32899,7 @@
    "at": "2026-10-20",
    "pos": 5,
    "total": 8,
-   "reviewsAt": "2026-12-16",
+   "reviewsAt": "2026-12-30",
    "pct": 62
   },
   "1349230": {
@@ -32951,7 +32957,7 @@
    "at": "2026-10-18",
    "pos": 2881,
    "total": 4647,
-   "reviewsAt": "2026-12-16",
+   "reviewsAt": "2026-12-30",
    "pct": 62
   },
   "1351450": {
@@ -32975,7 +32981,7 @@
    "pos": 84,
    "total": 88,
    "pct": 95,
-   "reviewsAt": "2026-12-16"
+   "reviewsAt": "2026-12-30"
   },
   "1352890": {
    "name": "Seekers Alliance: Hero's Journey",
@@ -33075,7 +33081,7 @@
    "at": "2026-10-15",
    "pos": 9,
    "total": 13,
-   "reviewsAt": "2026-12-16",
+   "reviewsAt": "2026-12-30",
    "pct": 69
   },
   "1358140": {
@@ -33223,9 +33229,9 @@
    "descriptors": [],
    "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1361510/header.jpg?t=1782982752",
    "at": "2026-12-16",
-   "pos": 12324,
-   "total": 13111,
-   "reviewsAt": "2026-12-16",
+   "pos": 12334,
+   "total": 13121,
+   "reviewsAt": "2026-12-30",
    "pct": 94
   },
   "1362760": {
@@ -33536,6 +33542,18 @@
    "total": 555,
    "reviewsAt": "2026-10-20"
   },
+  "1374860": {
+   "pos": 883,
+   "total": 901,
+   "pct": 98,
+   "reviewsAt": "2026-12-30",
+   "name": "Nocturne",
+   "type": "game",
+   "age": 0,
+   "descriptors": [],
+   "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1374860/33997028ecd8fa49eb10dd01f6115c4920628916/header.jpg?t=1797539171",
+   "at": "2026-12-30"
+  },
   "1374960": {
    "name": "SpaceVenture",
    "type": "game",
@@ -33573,7 +33591,7 @@
    "pos": 5,
    "total": 9,
    "pct": 55,
-   "reviewsAt": "2026-12-16"
+   "reviewsAt": "2026-12-30"
   },
   "1375290": {
    "name": "Working Zombies Steam Edition",
@@ -34030,7 +34048,7 @@
    "pos": 439,
    "total": 488,
    "pct": 90,
-   "reviewsAt": "2026-12-16"
+   "reviewsAt": "2026-12-30"
   },
   "1394960": {
    "name": "Winter Survival",
@@ -34280,7 +34298,7 @@
    "at": "2026-10-17",
    "pos": 5,
    "total": 6,
-   "reviewsAt": "2026-12-16",
+   "reviewsAt": "2026-12-30",
    "pct": 83
   },
   "1409640": {
@@ -34631,7 +34649,7 @@
    "at": "2026-10-21",
    "pos": 6,
    "total": 8,
-   "reviewsAt": "2026-12-16",
+   "reviewsAt": "2026-12-30",
    "pct": 75
   },
   "1426010": {
@@ -34865,7 +34883,7 @@
    "pos": 17,
    "total": 17,
    "pct": 100,
-   "reviewsAt": "2026-12-16"
+   "reviewsAt": "2026-12-30"
   },
   "1434310": {
    "pos": 31,
@@ -35236,7 +35254,7 @@
    "pos": 10,
    "total": 11,
    "pct": 90,
-   "reviewsAt": "2026-12-16"
+   "reviewsAt": "2026-12-30"
   },
   "1449630": {
    "pos": 228,
@@ -35345,7 +35363,7 @@
    "at": "2026-10-16",
    "pos": 9,
    "total": 15,
-   "reviewsAt": "2026-12-16",
+   "reviewsAt": "2026-12-30",
    "pct": 60
   },
   "1451940": {
@@ -35402,7 +35420,7 @@
    "at": "2026-10-11",
    "pos": 48,
    "total": 59,
-   "reviewsAt": "2026-12-16",
+   "reviewsAt": "2026-12-30",
    "pct": 81
   },
   "1454960": {
@@ -35539,7 +35557,7 @@
    "at": "2026-10-18",
    "pos": 14,
    "total": 16,
-   "reviewsAt": "2026-12-16",
+   "reviewsAt": "2026-12-30",
    "pct": 87
   },
   "1464320": {
@@ -35555,7 +35573,7 @@
    "pos": 2,
    "total": 10,
    "pct": 20,
-   "reviewsAt": "2026-12-16"
+   "reviewsAt": "2026-12-30"
   },
   "1464500": {
    "name": "Ruvato: Original Complex",
@@ -35788,7 +35806,7 @@
    "at": "2026-10-17",
    "pos": 4,
    "total": 4,
-   "reviewsAt": "2026-12-16",
+   "reviewsAt": "2026-12-30",
    "pct": 100
   },
   "1474300": {
@@ -35994,7 +36012,7 @@
    "at": "2026-10-21",
    "pos": 32,
    "total": 34,
-   "reviewsAt": "2026-12-16",
+   "reviewsAt": "2026-12-30",
    "pct": 94
   },
   "1483190": {
@@ -36058,7 +36076,7 @@
    "at": "2026-12-29",
    "pos": 2315,
    "total": 2601,
-   "reviewsAt": "2026-12-16",
+   "reviewsAt": "2026-12-30",
    "pct": 89
   },
   "1485690": {
@@ -36372,7 +36390,7 @@
    "at": "2026-10-13",
    "pos": 1376,
    "total": 1911,
-   "reviewsAt": "2026-12-16",
+   "reviewsAt": "2026-12-30",
    "pct": 72
   },
   "1494260": {
@@ -36395,7 +36413,7 @@
    "at": "2026-10-13",
    "pos": 17,
    "total": 24,
-   "reviewsAt": "2026-12-16",
+   "reviewsAt": "2026-12-30",
    "pct": 70
   },
   "1494560": {
@@ -36582,7 +36600,7 @@
    "pos": 95,
    "total": 154,
    "pct": 62,
-   "reviewsAt": "2026-12-16"
+   "reviewsAt": "2026-12-30"
   },
   "1501310": {
    "name": "The Ranchers",
@@ -36640,7 +36658,7 @@
    "at": "2026-10-12",
    "pos": 1,
    "total": 4,
-   "reviewsAt": "2026-12-16",
+   "reviewsAt": "2026-12-30",
    "pct": 25
   },
   "1504100": {
@@ -36831,7 +36849,7 @@
    "at": "2026-10-10",
    "pos": 344,
    "total": 414,
-   "reviewsAt": "2026-12-16",
+   "reviewsAt": "2026-12-30",
    "pct": 83
   },
   "1516680": {
@@ -37174,7 +37192,7 @@
    "at": "2026-10-16",
    "pos": 35,
    "total": 35,
-   "reviewsAt": "2026-12-16",
+   "reviewsAt": "2026-12-30",
    "pct": 100
   },
   "1530860": {
@@ -37196,10 +37214,10 @@
    "reviewsAt": "2026-12-18"
   },
   "1533420": {
-   "pos": 17024,
-   "total": 17551,
+   "pos": 17023,
+   "total": 17549,
    "pct": 97,
-   "reviewsAt": "2026-12-16",
+   "reviewsAt": "2026-12-30",
    "name": "Neon White",
    "type": "game",
    "age": 0,
@@ -37275,7 +37293,7 @@
    "pos": 18,
    "total": 30,
    "pct": 60,
-   "reviewsAt": "2026-12-16"
+   "reviewsAt": "2026-12-30"
   },
   "1538710": {
    "name": "StellaGale: The Trials Of Faith",
@@ -37346,7 +37364,7 @@
    "at": "2026-10-14",
    "pos": 0,
    "total": 0,
-   "reviewsAt": "2026-12-16",
+   "reviewsAt": "2026-12-30",
    "pct": 0
   },
   "1542060": {
@@ -37482,7 +37500,7 @@
    "pos": 10402,
    "total": 13167,
    "pct": 79,
-   "reviewsAt": "2026-12-16"
+   "reviewsAt": "2026-12-30"
   },
   "1549850": {
    "name": "Virtual Hunter",
@@ -37576,7 +37594,7 @@
    "at": "2026-12-11",
    "pos": 95,
    "total": 158,
-   "reviewsAt": "2026-12-16",
+   "reviewsAt": "2026-12-30",
    "pct": 60
   },
   "1551980": {
@@ -37756,7 +37774,7 @@
    "at": "2026-10-17",
    "pos": 20,
    "total": 29,
-   "reviewsAt": "2026-12-16",
+   "reviewsAt": "2026-12-30",
    "pct": 68
   },
   "1560250": {
@@ -37807,10 +37825,10 @@
    "descriptors": [],
    "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1562700/header.jpg?t=1764564242",
    "at": "2026-12-16",
-   "pos": 41319,
-   "total": 42597,
+   "pos": 41321,
+   "total": 42599,
    "pct": 97,
-   "reviewsAt": "2026-12-16"
+   "reviewsAt": "2026-12-30"
   },
   "1562920": {
    "name": "7 Years From Now",
@@ -37850,7 +37868,7 @@
    "pos": 343,
    "total": 440,
    "pct": 78,
-   "reviewsAt": "2026-12-16"
+   "reviewsAt": "2026-12-30"
   },
   "1564700": {
    "name": "House Cleaning Survival",
@@ -37896,7 +37914,7 @@
    "at": "2026-10-12",
    "pos": 7599,
    "total": 11690,
-   "reviewsAt": "2026-12-16",
+   "reviewsAt": "2026-12-30",
    "pct": 65
   },
   "1567190": {
@@ -38155,7 +38173,7 @@
    "at": "2026-11-29",
    "pos": 4,
    "total": 4,
-   "reviewsAt": "2026-12-16",
+   "reviewsAt": "2026-12-30",
    "pct": 100
   },
   "1576970": {
@@ -38356,7 +38374,7 @@
    "at": "2026-10-17",
    "pos": 2,
    "total": 3,
-   "reviewsAt": "2026-12-16",
+   "reviewsAt": "2026-12-30",
    "pct": 66
   },
   "1588760": {
@@ -38621,7 +38639,7 @@
    "at": "2026-10-21",
    "pos": 5,
    "total": 9,
-   "reviewsAt": "2026-12-16",
+   "reviewsAt": "2026-12-30",
    "pct": 55
   },
   "1600460": {
@@ -38701,7 +38719,7 @@
    "at": "2026-11-29",
    "pos": 26,
    "total": 37,
-   "reviewsAt": "2026-12-16",
+   "reviewsAt": "2026-12-30",
    "pct": 70
   },
   "1603410": {
@@ -38898,7 +38916,7 @@
    "pos": 28,
    "total": 33,
    "pct": 84,
-   "reviewsAt": "2026-12-16"
+   "reviewsAt": "2026-12-30"
   },
   "1610460": {
    "name": "Monster Energy Supercross - The Official Videogame 5",
@@ -38925,7 +38943,7 @@
    "pos": 114,
    "total": 259,
    "pct": 44,
-   "reviewsAt": "2026-12-16"
+   "reviewsAt": "2026-12-30"
   },
   "1611060": {
    "name": "LA FORET DE PAGO 2 : SOUVENIR DE GLACE",
@@ -39106,7 +39124,7 @@
    "at": "2026-10-19",
    "pos": 2,
    "total": 3,
-   "reviewsAt": "2026-12-16",
+   "reviewsAt": "2026-12-30",
    "pct": 66
   },
   "1621310": {
@@ -39625,7 +39643,7 @@
    "at": "2026-10-11",
    "pos": 22,
    "total": 39,
-   "reviewsAt": "2026-12-16",
+   "reviewsAt": "2026-12-30",
    "pct": 56
   },
   "1647310": {
@@ -39721,7 +39739,7 @@
    "at": "2026-10-14",
    "pos": 14,
    "total": 19,
-   "reviewsAt": "2026-12-16",
+   "reviewsAt": "2026-12-30",
    "pct": 73
   },
   "1651520": {
@@ -39745,7 +39763,7 @@
    "at": "2026-11-29",
    "pos": 3,
    "total": 3,
-   "reviewsAt": "2026-12-16",
+   "reviewsAt": "2026-12-30",
    "pct": 100
   },
   "1655910": {
@@ -39941,7 +39959,7 @@
    "at": "2026-11-29",
    "pos": 9,
    "total": 11,
-   "reviewsAt": "2026-12-16",
+   "reviewsAt": "2026-12-30",
    "pct": 81
   },
   "1665500": {
@@ -39965,7 +39983,7 @@
    "at": "2026-10-12",
    "pos": 8,
    "total": 16,
-   "reviewsAt": "2026-12-16",
+   "reviewsAt": "2026-12-30",
    "pct": 50
   },
   "1666250": {
@@ -40011,7 +40029,7 @@
    "at": "2026-10-18",
    "pos": 1,
    "total": 4,
-   "reviewsAt": "2026-12-16",
+   "reviewsAt": "2026-12-30",
    "pct": 25
   },
   "1669000": {
@@ -40270,7 +40288,7 @@
    "at": "2026-10-15",
    "pos": 8,
    "total": 9,
-   "reviewsAt": "2026-12-16",
+   "reviewsAt": "2026-12-30",
    "pct": 88
   },
   "1677970": {
@@ -40362,7 +40380,7 @@
    "at": "2026-10-18",
    "pos": 8,
    "total": 8,
-   "reviewsAt": "2026-12-16",
+   "reviewsAt": "2026-12-30",
    "pct": 100
   },
   "1681600": {
@@ -40437,7 +40455,7 @@
    "at": "2026-10-12",
    "pos": 213,
    "total": 266,
-   "reviewsAt": "2026-12-16",
+   "reviewsAt": "2026-12-30",
    "pct": 80
   },
   "1683270": {
@@ -40707,7 +40725,7 @@
    "pos": 6,
    "total": 14,
    "pct": 42,
-   "reviewsAt": "2026-12-16"
+   "reviewsAt": "2026-12-30"
   },
   "1699900": {
    "name": "Alexandria IV",
@@ -40741,10 +40759,10 @@
    "descriptors": [],
    "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1700870/header.jpg?t=1796739041",
    "at": "2026-12-16",
-   "pos": 3525,
-   "total": 3874,
+   "pos": 3529,
+   "total": 3878,
    "pct": 91,
-   "reviewsAt": "2026-12-16"
+   "reviewsAt": "2026-12-30"
   },
   "1701560": {
    "name": "RUINSMAGUS",
@@ -40873,14 +40891,14 @@
    "at": "2026-10-19",
    "pos": 0,
    "total": 0,
-   "reviewsAt": "2026-12-16",
+   "reviewsAt": "2026-12-30",
    "pct": 0
   },
   "1707610": {
    "pos": 4,
    "total": 10,
    "pct": 40,
-   "reviewsAt": "2026-12-16"
+   "reviewsAt": "2026-12-30"
   },
   "1707870": {
    "name": "RiffTrax: The Game",
@@ -41957,7 +41975,7 @@
    "at": "2026-10-10",
    "pos": 147,
    "total": 216,
-   "reviewsAt": "2026-12-16",
+   "reviewsAt": "2026-12-30",
    "pct": 68
   },
   "1756160": {
@@ -41995,7 +42013,7 @@
    "at": "2026-10-17",
    "pos": 2,
    "total": 10,
-   "reviewsAt": "2026-12-16",
+   "reviewsAt": "2026-12-30",
    "pct": 20
   },
   "1757580": {
@@ -42156,7 +42174,7 @@
    "at": "2026-11-29",
    "pos": 368,
    "total": 433,
-   "reviewsAt": "2026-12-16",
+   "reviewsAt": "2026-12-30",
    "pct": 85
   },
   "1767570": {
@@ -42220,7 +42238,7 @@
    "at": "2026-11-29",
    "pos": 12,
    "total": 18,
-   "reviewsAt": "2026-12-16",
+   "reviewsAt": "2026-12-30",
    "pct": 66
   },
   "1769130": {
@@ -42411,7 +42429,7 @@
    "at": "2026-10-13",
    "pos": 0,
    "total": 2,
-   "reviewsAt": "2026-12-16",
+   "reviewsAt": "2026-12-30",
    "pct": 0
   },
   "1777990": {
@@ -42557,7 +42575,7 @@
    "at": "2026-10-19",
    "pos": 0,
    "total": 0,
-   "reviewsAt": "2026-12-16",
+   "reviewsAt": "2026-12-30",
    "pct": 0
   },
   "1785650": {
@@ -42904,7 +42922,7 @@
    "at": "2026-11-29",
    "pos": 0,
    "total": 0,
-   "reviewsAt": "2026-12-16",
+   "reviewsAt": "2026-12-30",
    "pct": 0
   },
   "1809540": {
@@ -42969,7 +42987,7 @@
    "at": "2026-12-16",
    "pos": 6839,
    "total": 8240,
-   "reviewsAt": "2026-12-16",
+   "reviewsAt": "2026-12-30",
    "pct": 83
   },
   "1812230": {
@@ -43053,7 +43071,7 @@
    "pos": 1554,
    "total": 1895,
    "pct": 82,
-   "reviewsAt": "2026-12-16"
+   "reviewsAt": "2026-12-30"
   },
   "1817940": {
    "name": "Love Delivery",
@@ -43201,7 +43219,7 @@
    "at": "2026-12-11",
    "pos": 0,
    "total": 0,
-   "reviewsAt": "2026-12-16",
+   "reviewsAt": "2026-12-30",
    "pct": 0
   },
   "1832040": {
@@ -43391,9 +43409,9 @@
    ],
    "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1839950/2f6d4f97ccefd64342beb960e4751c068a121ec8/header.jpg?t=1796897121",
    "at": "2026-12-16",
-   "pos": 2898,
-   "total": 3534,
-   "reviewsAt": "2026-12-16",
+   "pos": 2899,
+   "total": 3535,
+   "reviewsAt": "2026-12-30",
    "pct": 82
   },
   "1840080": {
@@ -43404,9 +43422,9 @@
    "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1840080/header.jpg?t=1781819110",
    "at": "2026-11-29",
    "pos": 2086,
-   "total": 5489,
+   "total": 5490,
    "pct": 38,
-   "reviewsAt": "2026-12-16"
+   "reviewsAt": "2026-12-30"
   },
   "1840800": {
    "name": "Headquarters: World War II",
@@ -43417,9 +43435,9 @@
    ],
    "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1840800/2be5d9335fe1f98ff10da08973f680a0f0f54e99/header.jpg?t=1773910651",
    "at": "2026-11-11",
-   "pos": 381,
-   "total": 515,
-   "reviewsAt": "2026-12-16",
+   "pos": 382,
+   "total": 516,
+   "reviewsAt": "2026-12-30",
    "pct": 74
   },
   "1841240": {
@@ -43681,10 +43699,10 @@
    ],
    "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1857340/header.jpg?t=1653039869",
    "at": "2026-10-16",
-   "pos": 2,
-   "total": 10,
-   "reviewsAt": "2026-12-16",
-   "pct": 20
+   "pos": 1,
+   "total": 9,
+   "reviewsAt": "2026-12-30",
+   "pct": 11
   },
   "1857900": {
    "name": "THNT : Target Hunt 'N Terminate",
@@ -43700,6 +43718,21 @@
    "total": 2,
    "reviewsAt": "2026-12-17",
    "pct": 100
+  },
+  "1857950": {
+   "pos": 11158,
+   "total": 12825,
+   "pct": 87,
+   "reviewsAt": "2026-12-30",
+   "name": "VEIN",
+   "type": "game",
+   "age": 0,
+   "descriptors": [
+    2,
+    5
+   ],
+   "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1857950/header.jpg?t=1797495636",
+   "at": "2026-12-30"
   },
   "1858450": {
    "name": "QUIT TODAY",
@@ -43758,10 +43791,10 @@
    ],
    "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1861290/header.jpg?t=1775310479",
    "at": "2026-10-20",
-   "pos": 392,
-   "total": 445,
-   "reviewsAt": "2026-12-16",
-   "pct": 88
+   "pos": 397,
+   "total": 446,
+   "reviewsAt": "2026-12-30",
+   "pct": 89
   },
   "1862080": {
    "pos": 3,
@@ -43873,7 +43906,7 @@
    "at": "2026-11-29",
    "pos": 33,
    "total": 34,
-   "reviewsAt": "2026-12-16",
+   "reviewsAt": "2026-12-30",
    "pct": 97
   },
   "1866920": {
@@ -44084,7 +44117,7 @@
    "at": "2026-11-29",
    "pos": 1,
    "total": 2,
-   "reviewsAt": "2026-12-16",
+   "reviewsAt": "2026-12-30",
    "pct": 50
   },
   "1879040": {
@@ -44096,7 +44129,7 @@
    "at": "2026-10-18",
    "pos": 18,
    "total": 20,
-   "reviewsAt": "2026-12-16",
+   "reviewsAt": "2026-12-30",
    "pct": 90
   },
   "1879330": {
@@ -44193,7 +44226,7 @@
    "pos": 32,
    "total": 37,
    "pct": 86,
-   "reviewsAt": "2026-12-16"
+   "reviewsAt": "2026-12-30"
   },
   "1882240": {
    "name": "Forgotten Realms: The Archives - Collection One",
@@ -44216,7 +44249,7 @@
    "at": "2026-11-29",
    "pos": 3,
    "total": 3,
-   "reviewsAt": "2026-12-16",
+   "reviewsAt": "2026-12-30",
    "pct": 100
   },
   "1883260": {
@@ -44937,9 +44970,9 @@
    "descriptors": [],
    "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1915510/e9bd4c56f88da596de468c52b648fcf878de3956/header.jpg?t=1774814678",
    "at": "2026-12-16",
-   "pos": 1734,
-   "total": 2115,
-   "reviewsAt": "2026-12-16",
+   "pos": 1737,
+   "total": 2118,
+   "reviewsAt": "2026-12-30",
    "pct": 82
   },
   "1915550": {
@@ -44995,7 +45028,7 @@
    "at": "2026-10-20",
    "pos": 24,
    "total": 24,
-   "reviewsAt": "2026-12-16",
+   "reviewsAt": "2026-12-30",
    "pct": 100
   },
   "1919470": {
@@ -45024,7 +45057,7 @@
    "at": "2026-12-11",
    "pos": 1339,
    "total": 1575,
-   "reviewsAt": "2026-12-16",
+   "reviewsAt": "2026-12-30",
    "pct": 85
   },
   "1920490": {
@@ -45068,7 +45101,7 @@
    "pos": 216,
    "total": 220,
    "pct": 98,
-   "reviewsAt": "2026-12-16"
+   "reviewsAt": "2026-12-30"
   },
   "1921130": {
    "pos": 18,
@@ -45219,7 +45252,7 @@
    "at": "2026-10-19",
    "pos": 0,
    "total": 0,
-   "reviewsAt": "2026-12-16",
+   "reviewsAt": "2026-12-30",
    "pct": 0
   },
   "1928080": {
@@ -45523,7 +45556,7 @@
    "at": "2026-10-15",
    "pos": 38,
    "total": 40,
-   "reviewsAt": "2026-12-16",
+   "reviewsAt": "2026-12-30",
    "pct": 95
   },
   "1943950": {
@@ -45656,7 +45689,7 @@
    "at": "2026-11-29",
    "pos": 605,
    "total": 766,
-   "reviewsAt": "2026-12-16",
+   "reviewsAt": "2026-12-30",
    "pct": 79
   },
   "1952250": {
@@ -45691,7 +45724,7 @@
    "pos": 1,
    "total": 1,
    "pct": 100,
-   "reviewsAt": "2026-12-16"
+   "reviewsAt": "2026-12-30"
   },
   "1954840": {
    "name": "Fractured Sanity",
@@ -45861,7 +45894,7 @@
    "pos": 0,
    "total": 2,
    "pct": 0,
-   "reviewsAt": "2026-12-16"
+   "reviewsAt": "2026-12-30"
   },
   "1961970": {
    "name": "Akumi Wars",
@@ -45872,7 +45905,7 @@
    "at": "2026-10-16",
    "pos": 50,
    "total": 53,
-   "reviewsAt": "2026-12-16",
+   "reviewsAt": "2026-12-30",
    "pct": 94
   },
   "1962170": {
@@ -46210,7 +46243,7 @@
    "at": "2026-10-13",
    "pos": 3383,
    "total": 4282,
-   "reviewsAt": "2026-12-16",
+   "reviewsAt": "2026-12-30",
    "pct": 79
   },
   "1982120": {
@@ -46233,7 +46266,7 @@
    "at": "2026-10-21",
    "pos": 1,
    "total": 1,
-   "reviewsAt": "2026-12-16",
+   "reviewsAt": "2026-12-30",
    "pct": 100
   },
   "1982940": {
@@ -46757,7 +46790,7 @@
    "at": "2026-12-11",
    "pos": 770,
    "total": 885,
-   "reviewsAt": "2026-12-16",
+   "reviewsAt": "2026-12-30",
    "pct": 87
   },
   "2008110": {
@@ -47017,7 +47050,7 @@
    "at": "2026-10-21",
    "pos": 2,
    "total": 2,
-   "reviewsAt": "2026-12-16",
+   "reviewsAt": "2026-12-30",
    "pct": 100
   },
   "2025310": {
@@ -47051,7 +47084,7 @@
    "at": "2026-10-17",
    "pos": 9,
    "total": 10,
-   "reviewsAt": "2026-12-16",
+   "reviewsAt": "2026-12-30",
    "pct": 90
   },
   "2026820": {
@@ -47380,7 +47413,7 @@
    "at": "2026-10-21",
    "pos": 53,
    "total": 58,
-   "reviewsAt": "2026-12-16",
+   "reviewsAt": "2026-12-30",
    "pct": 91
   },
   "2062030": {
@@ -47422,7 +47455,7 @@
    "at": "2026-10-11",
    "pos": 86,
    "total": 105,
-   "reviewsAt": "2026-12-16",
+   "reviewsAt": "2026-12-30",
    "pct": 82
   },
   "2063090": {
@@ -47446,7 +47479,7 @@
    "at": "2026-11-29",
    "pos": 56,
    "total": 58,
-   "reviewsAt": "2026-12-16",
+   "reviewsAt": "2026-12-30",
    "pct": 96
   },
   "2063180": {
@@ -47486,7 +47519,7 @@
    "at": "2026-12-11",
    "pos": 288,
    "total": 389,
-   "reviewsAt": "2026-12-16",
+   "reviewsAt": "2026-12-30",
    "pct": 74
   },
   "2064610": {
@@ -47668,7 +47701,7 @@
    "at": "2026-10-21",
    "pos": 0,
    "total": 1,
-   "reviewsAt": "2026-12-16",
+   "reviewsAt": "2026-12-30",
    "pct": 0
   },
   "2074800": {
@@ -47680,7 +47713,7 @@
    "at": "2026-10-15",
    "pos": 994,
    "total": 2115,
-   "reviewsAt": "2026-12-16",
+   "reviewsAt": "2026-12-30",
    "pct": 47
   },
   "2075100": {
@@ -47834,10 +47867,10 @@
    "descriptors": [],
    "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2083240/header.jpg?t=1771527181",
    "at": "2026-10-21",
-   "pos": 75,
+   "pos": 74,
    "total": 83,
-   "reviewsAt": "2026-12-16",
-   "pct": 90
+   "reviewsAt": "2026-12-30",
+   "pct": 89
   },
   "2084300": {
    "pos": 136,
@@ -47931,7 +47964,7 @@
    "pos": 0,
    "total": 1,
    "pct": 0,
-   "reviewsAt": "2026-12-16"
+   "reviewsAt": "2026-12-30"
   },
   "2086280": {
    "name": "Deus Novum",
@@ -48152,7 +48185,7 @@
    "at": "2026-11-29",
    "pos": 0,
    "total": 1,
-   "reviewsAt": "2026-12-16",
+   "reviewsAt": "2026-12-30",
    "pct": 0
   },
   "2096030": {
@@ -48286,7 +48319,7 @@
    "at": "2026-10-16",
    "pos": 1,
    "total": 2,
-   "reviewsAt": "2026-12-16",
+   "reviewsAt": "2026-12-30",
    "pct": 50
   },
   "2097940": {
@@ -48304,7 +48337,7 @@
    "at": "2026-10-19",
    "pos": 1,
    "total": 1,
-   "reviewsAt": "2026-12-16",
+   "reviewsAt": "2026-12-30",
    "pct": 100
   },
   "2098720": {
@@ -48421,8 +48454,8 @@
    "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2103470/header.jpg?t=1789643370",
    "at": "2026-10-12",
    "pos": 307,
-   "total": 438,
-   "reviewsAt": "2026-12-16",
+   "total": 439,
+   "reviewsAt": "2026-12-30",
    "pct": 70
   },
   "2103510": {
@@ -48485,7 +48518,7 @@
    "at": "2026-10-11",
    "pos": 1,
    "total": 2,
-   "reviewsAt": "2026-12-16",
+   "reviewsAt": "2026-12-30",
    "pct": 50
   },
   "2106840": {
@@ -48682,7 +48715,7 @@
    "at": "2026-10-14",
    "pos": 181,
    "total": 229,
-   "reviewsAt": "2026-12-16",
+   "reviewsAt": "2026-12-30",
    "pct": 79
   },
   "2113680": {
@@ -49164,9 +49197,9 @@
    ],
    "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2138710/header.jpg?t=1782742326",
    "at": "2026-12-11",
-   "pos": 20864,
-   "total": 22928,
-   "reviewsAt": "2026-12-16",
+   "pos": 20873,
+   "total": 22937,
+   "reviewsAt": "2026-12-30",
    "pct": 91
   },
   "2138720": {
@@ -49265,7 +49298,7 @@
    "at": "2026-10-12",
    "pos": 2,
    "total": 2,
-   "reviewsAt": "2026-12-16",
+   "reviewsAt": "2026-12-30",
    "pct": 100
   },
   "2140810": {
@@ -49564,7 +49597,7 @@
    "at": "2026-10-14",
    "pos": 1,
    "total": 4,
-   "reviewsAt": "2026-12-16",
+   "reviewsAt": "2026-12-30",
    "pct": 25
   },
   "2161700": {
@@ -50226,7 +50259,7 @@
    "at": "2026-10-11",
    "pos": 2078,
    "total": 2630,
-   "reviewsAt": "2026-12-16",
+   "reviewsAt": "2026-12-30",
    "pct": 79
   },
   "2199340": {
@@ -50303,14 +50336,14 @@
    "at": "2026-10-14",
    "pos": 2,
    "total": 3,
-   "reviewsAt": "2026-12-16",
+   "reviewsAt": "2026-12-30",
    "pct": 66
   },
   "2202950": {
    "pos": 5,
    "total": 5,
    "pct": 100,
-   "reviewsAt": "2026-12-16"
+   "reviewsAt": "2026-12-30"
   },
   "2203040": {
    "name": "マーダーミステリーパラドクス このひと夏の十五年",
@@ -50360,7 +50393,7 @@
    "at": "2026-12-16",
    "pos": 891,
    "total": 938,
-   "reviewsAt": "2026-12-16",
+   "reviewsAt": "2026-12-30",
    "pct": 95
   },
   "2206270": {
@@ -50431,6 +50464,12 @@
    ],
    "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2208920/header.jpg?t=1786637382",
    "at": "2026-10-10"
+  },
+  "2209140": {
+   "pos": 187,
+   "total": 275,
+   "pct": 68,
+   "reviewsAt": "2026-12-30"
   },
   "2212670": {
    "pos": 1026,
@@ -50527,7 +50566,7 @@
    "at": "2026-10-11",
    "pos": 329,
    "total": 506,
-   "reviewsAt": "2026-12-16",
+   "reviewsAt": "2026-12-30",
    "pct": 65
   },
   "2217000": {
@@ -51515,7 +51554,7 @@
    "at": "2026-10-21",
    "pos": 4,
    "total": 5,
-   "reviewsAt": "2026-12-16",
+   "reviewsAt": "2026-12-30",
    "pct": 80
   },
   "2275150": {
@@ -51687,7 +51726,7 @@
    "at": "2026-11-29",
    "pos": 8,
    "total": 8,
-   "reviewsAt": "2026-12-16",
+   "reviewsAt": "2026-12-30",
    "pct": 100
   },
   "2285150": {
@@ -52000,7 +52039,7 @@
    "pos": 85,
    "total": 88,
    "pct": 97,
-   "reviewsAt": "2026-12-16"
+   "reviewsAt": "2026-12-30"
   },
   "2298690": {
    "name": "Realpolitiks 3: Earth and Beyond",
@@ -52098,7 +52137,7 @@
    "at": "2026-10-21",
    "pos": 1,
    "total": 3,
-   "reviewsAt": "2026-12-16",
+   "reviewsAt": "2026-12-30",
    "pct": 33
   },
   "2302380": {
@@ -52394,7 +52433,7 @@
    "at": "2026-10-16",
    "pos": 1965,
    "total": 3509,
-   "reviewsAt": "2026-12-16",
+   "reviewsAt": "2026-12-30",
    "pct": 56
   },
   "2321780": {
@@ -52485,7 +52524,7 @@
    "at": "2026-10-16",
    "pos": 12,
    "total": 13,
-   "reviewsAt": "2026-12-16",
+   "reviewsAt": "2026-12-30",
    "pct": 92
   },
   "2324700": {
@@ -52691,7 +52730,7 @@
    "at": "2026-12-11",
    "pos": 0,
    "total": 0,
-   "reviewsAt": "2026-12-16",
+   "reviewsAt": "2026-12-30",
    "pct": 0
   },
   "2335540": {
@@ -52712,9 +52751,9 @@
    "descriptors": [],
    "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2336220/ef74da96ec69f5276d6b1c2202985c2db4d2aa1a/header.jpg?t=1792036741",
    "at": "2026-10-15",
-   "pos": 3594,
-   "total": 4991,
-   "reviewsAt": "2026-12-16",
+   "pos": 3606,
+   "total": 5008,
+   "reviewsAt": "2026-12-30",
    "pct": 72
   },
   "2337460": {
@@ -53194,7 +53233,7 @@
    "at": "2026-10-19",
    "pos": 2,
    "total": 2,
-   "reviewsAt": "2026-12-16",
+   "reviewsAt": "2026-12-30",
    "pct": 100
   },
   "2353660": {
@@ -53252,7 +53291,7 @@
    "at": "2026-10-21",
    "pos": 55,
    "total": 82,
-   "reviewsAt": "2026-12-16",
+   "reviewsAt": "2026-12-30",
    "pct": 67
   },
   "2358630": {
@@ -53459,7 +53498,7 @@
    "pos": 1,
    "total": 1,
    "pct": 100,
-   "reviewsAt": "2026-12-16"
+   "reviewsAt": "2026-12-30"
   },
   "2368930": {
    "pos": 1231,
@@ -53559,7 +53598,7 @@
    "at": "2026-10-21",
    "pos": 0,
    "total": 0,
-   "reviewsAt": "2026-12-16",
+   "reviewsAt": "2026-12-30",
    "pct": 0
   },
   "2373990": {
@@ -54282,7 +54321,7 @@
    "pos": 1,
    "total": 3,
    "pct": 33,
-   "reviewsAt": "2026-12-16"
+   "reviewsAt": "2026-12-30"
   },
   "2410640": {
    "name": "SHARK! SHARK!",
@@ -54291,10 +54330,10 @@
    "descriptors": [],
    "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2410640/header.jpg?t=1731351826",
    "at": "2026-10-15",
-   "pos": 9,
-   "total": 14,
-   "reviewsAt": "2026-12-16",
-   "pct": 64
+   "pos": 10,
+   "total": 15,
+   "reviewsAt": "2026-12-30",
+   "pct": 66
   },
   "2411170": {
    "name": "Academy: Become a Hero",
@@ -54375,7 +54414,7 @@
    "at": "2026-11-29",
    "pos": 4,
    "total": 6,
-   "reviewsAt": "2026-12-16",
+   "reviewsAt": "2026-12-30",
    "pct": 66
   },
   "2415050": {
@@ -54428,7 +54467,7 @@
    "at": "2026-10-18",
    "pos": 5,
    "total": 19,
-   "reviewsAt": "2026-12-16",
+   "reviewsAt": "2026-12-30",
    "pct": 26
   },
   "2417710": {
@@ -54510,7 +54549,7 @@
    "pos": 5,
    "total": 5,
    "pct": 100,
-   "reviewsAt": "2026-12-16"
+   "reviewsAt": "2026-12-30"
   },
   "2420350": {
    "name": "The Mildew Children",
@@ -55285,6 +55324,18 @@
    "total": 790,
    "reviewsAt": "2026-10-21"
   },
+  "2454960": {
+   "pos": 1346,
+   "total": 1602,
+   "pct": 84,
+   "reviewsAt": "2026-12-30",
+   "name": "The Great Villainess: Strategy of Lily",
+   "type": "game",
+   "age": 0,
+   "descriptors": [],
+   "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2454960/header.jpg?t=1781857911",
+   "at": "2026-12-30"
+  },
   "2455350": {
    "name": "The Deadly Path",
    "type": "game",
@@ -55507,7 +55558,7 @@
    "at": "2026-10-18",
    "pos": 31,
    "total": 32,
-   "reviewsAt": "2026-12-16",
+   "reviewsAt": "2026-12-30",
    "pct": 96
   },
   "2464640": {
@@ -55525,7 +55576,7 @@
    "at": "2026-11-29",
    "pos": 79,
    "total": 91,
-   "reviewsAt": "2026-12-16",
+   "reviewsAt": "2026-12-30",
    "pct": 87
   },
   "2464950": {
@@ -55608,7 +55659,7 @@
    "at": "2026-10-13",
    "pos": 68,
    "total": 73,
-   "reviewsAt": "2026-12-16",
+   "reviewsAt": "2026-12-30",
    "pct": 93
   },
   "2470300": {
@@ -55782,7 +55833,7 @@
    "at": "2026-10-20",
    "pos": 0,
    "total": 0,
-   "reviewsAt": "2026-12-16",
+   "reviewsAt": "2026-12-30",
    "pct": 0
   },
   "2479290": {
@@ -55898,7 +55949,7 @@
    "pos": 18,
    "total": 26,
    "pct": 69,
-   "reviewsAt": "2026-12-16"
+   "reviewsAt": "2026-12-30"
   },
   "2485430": {
    "name": "Bullets & Brains",
@@ -56225,7 +56276,7 @@
    "at": "2026-10-19",
    "pos": 13,
    "total": 14,
-   "reviewsAt": "2026-12-16",
+   "reviewsAt": "2026-12-30",
    "pct": 92
   },
   "2499040": {
@@ -56294,7 +56345,7 @@
    "pos": 62,
    "total": 113,
    "pct": 55,
-   "reviewsAt": "2026-12-16"
+   "reviewsAt": "2026-12-30"
   },
   "2505510": {
    "name": "Artisan Story",
@@ -56690,7 +56741,7 @@
    "at": "2026-10-19",
    "pos": 4,
    "total": 8,
-   "reviewsAt": "2026-12-16",
+   "reviewsAt": "2026-12-30",
    "pct": 50
   },
   "2520360": {
@@ -56843,7 +56894,7 @@
    "at": "2026-11-29",
    "pos": 55,
    "total": 97,
-   "reviewsAt": "2026-12-16",
+   "reviewsAt": "2026-12-30",
    "pct": 57
   },
   "2527500": {
@@ -56917,7 +56968,7 @@
    "at": "2026-11-29",
    "pos": 1,
    "total": 2,
-   "reviewsAt": "2026-12-16",
+   "reviewsAt": "2026-12-30",
    "pct": 50
   },
   "2529120": {
@@ -57184,7 +57235,7 @@
    "at": "2026-10-18",
    "pos": 1,
    "total": 3,
-   "reviewsAt": "2026-12-16",
+   "reviewsAt": "2026-12-30",
    "pct": 33
   },
   "2542140": {
@@ -57867,7 +57918,7 @@
    "pos": 0,
    "total": 0,
    "pct": 0,
-   "reviewsAt": "2026-12-16"
+   "reviewsAt": "2026-12-30"
   },
   "2591150": {
    "name": "Philna Fantasy",
@@ -58539,7 +58590,7 @@
    "pos": 88,
    "total": 92,
    "pct": 96,
-   "reviewsAt": "2026-12-16"
+   "reviewsAt": "2026-12-30"
   },
   "2630820": {
    "name": "3D PUZZLE - Harbor",
@@ -58829,7 +58880,7 @@
    "at": "2026-10-20",
    "pos": 0,
    "total": 0,
-   "reviewsAt": "2026-12-16",
+   "reviewsAt": "2026-12-30",
    "pct": 0
   },
   "2651170": {
@@ -58970,7 +59021,7 @@
    "at": "2026-10-20",
    "pos": 1,
    "total": 2,
-   "reviewsAt": "2026-12-16",
+   "reviewsAt": "2026-12-30",
    "pct": 50
   },
   "2658640": {
@@ -59086,7 +59137,7 @@
    "at": "2026-10-20",
    "pos": 2,
    "total": 2,
-   "reviewsAt": "2026-12-16",
+   "reviewsAt": "2026-12-30",
    "pct": 100
   },
   "2666550": {
@@ -59194,7 +59245,7 @@
    "at": "2026-10-16",
    "pos": 4,
    "total": 5,
-   "reviewsAt": "2026-12-16",
+   "reviewsAt": "2026-12-30",
    "pct": 80
   },
   "2676000": {
@@ -59284,7 +59335,7 @@
    "at": "2026-11-29",
    "pos": 0,
    "total": 0,
-   "reviewsAt": "2026-12-16",
+   "reviewsAt": "2026-12-30",
    "pct": 0
   },
   "2679790": {
@@ -59438,7 +59489,7 @@
    "at": "2026-10-16",
    "pos": 150,
    "total": 155,
-   "reviewsAt": "2026-12-16",
+   "reviewsAt": "2026-12-30",
    "pct": 97
   },
   "2685590": {
@@ -59491,7 +59542,7 @@
    "at": "2026-10-16",
    "pos": 10,
    "total": 10,
-   "reviewsAt": "2026-12-16",
+   "reviewsAt": "2026-12-30",
    "pct": 100
   },
   "2686570": {
@@ -59696,7 +59747,7 @@
    "at": "2026-10-21",
    "pos": 11,
    "total": 12,
-   "reviewsAt": "2026-12-16",
+   "reviewsAt": "2026-12-30",
    "pct": 91
   },
   "2698780": {
@@ -59896,9 +59947,10 @@
    "descriptors": [],
    "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2711210/header.jpg?t=1749341276",
    "at": "2026-10-18",
-   "pos": 11,
-   "total": 12,
-   "reviewsAt": "2026-10-18"
+   "pos": 6,
+   "total": 6,
+   "reviewsAt": "2026-12-30",
+   "pct": 100
   },
   "2712480": {
    "name": "Shikhondo: Youkai Rampage",
@@ -60672,7 +60724,7 @@
    "at": "2026-10-17",
    "pos": 1,
    "total": 2,
-   "reviewsAt": "2026-12-16",
+   "reviewsAt": "2026-12-30",
    "pct": 50
   },
   "2761000": {
@@ -60722,7 +60774,7 @@
    "at": "2026-10-16",
    "pos": 2,
    "total": 3,
-   "reviewsAt": "2026-12-16",
+   "reviewsAt": "2026-12-30",
    "pct": 66
   },
   "2765790": {
@@ -61223,7 +61275,7 @@
    "at": "2026-10-20",
    "pos": 0,
    "total": 2,
-   "reviewsAt": "2026-12-16",
+   "reviewsAt": "2026-12-30",
    "pct": 0
   },
   "2808560": {
@@ -61277,7 +61329,7 @@
    "pos": 0,
    "total": 0,
    "pct": 0,
-   "reviewsAt": "2026-12-16"
+   "reviewsAt": "2026-12-30"
   },
   "2812670": {
    "name": "The Maze Survivor: The 9th Entrants",
@@ -62061,7 +62113,7 @@
    "pos": 0,
    "total": 0,
    "pct": 0,
-   "reviewsAt": "2026-12-16"
+   "reviewsAt": "2026-12-30"
   },
   "2854790": {
    "name": "Second Coat",
@@ -62383,6 +62435,18 @@
    "total": 1709,
    "reviewsAt": "2026-12-17",
    "pct": 88
+  },
+  "2871440": {
+   "pos": 2135,
+   "total": 2179,
+   "pct": 98,
+   "reviewsAt": "2026-12-30",
+   "name": "Squeakross: Home Squeak Home",
+   "type": "game",
+   "age": 0,
+   "descriptors": [],
+   "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2871440/e864f365045e9ddfe0a06510f2394fe27ff3e30c/header.jpg?t=1789677798",
+   "at": "2026-12-30"
   },
   "2871500": {
    "name": "Moved mind",
@@ -63006,7 +63070,7 @@
    "at": "2026-10-19",
    "pos": 0,
    "total": 1,
-   "reviewsAt": "2026-12-16",
+   "reviewsAt": "2026-12-30",
    "pct": 0
   },
   "2918650": {
@@ -63334,7 +63398,7 @@
    "at": "2026-10-18",
    "pos": 0,
    "total": 0,
-   "reviewsAt": "2026-12-16",
+   "reviewsAt": "2026-12-30",
    "pct": 0
   },
   "2939510": {
@@ -63518,7 +63582,7 @@
    "pos": 1,
    "total": 2,
    "pct": 50,
-   "reviewsAt": "2026-12-16"
+   "reviewsAt": "2026-12-30"
   },
   "2952520": {
    "pos": 0,
@@ -63572,7 +63636,11 @@
     5
    ],
    "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2954890/header.jpg?t=1788159786",
-   "at": "2026-10-12"
+   "at": "2026-10-12",
+   "pos": 19,
+   "total": 41,
+   "pct": 46,
+   "reviewsAt": "2026-12-30"
   },
   "2955220": {
    "name": "CARD QUEST",
@@ -63793,7 +63861,7 @@
    "at": "2026-10-14",
    "pos": 3,
    "total": 5,
-   "reviewsAt": "2026-12-16",
+   "reviewsAt": "2026-12-30",
    "pct": 60
   },
   "2971280": {
@@ -64239,7 +64307,7 @@
    "at": "2026-10-20",
    "pos": 1,
    "total": 1,
-   "reviewsAt": "2026-12-16",
+   "reviewsAt": "2026-12-30",
    "pct": 100
   },
   "3001330": {
@@ -70008,6 +70076,12 @@
    "reviewsAt": "2026-12-17",
    "pct": 88
   },
+  "3479420": {
+   "pos": 73,
+   "total": 81,
+   "pct": 90,
+   "reviewsAt": "2026-12-30"
+  },
   "3480990": {
    "pos": 1148,
    "total": 1234,
@@ -74878,6 +74952,12 @@
    "pct": 100,
    "reviewsAt": "2026-12-17"
   },
+  "4167640": {
+   "pos": 346,
+   "total": 443,
+   "pct": 78,
+   "reviewsAt": "2026-12-30"
+  },
   "4168740": {
    "name": "Dead Sector: Outbreak",
    "type": "game",
@@ -76895,6 +76975,12 @@
    "pct": 50,
    "reviewsAt": "2026-12-21"
   },
+  "4635290": {
+   "pos": 113,
+   "total": 166,
+   "pct": 68,
+   "reviewsAt": "2026-12-30"
+  },
   "4645200": {
    "name": "Rogue Realm: Guardian Grids",
    "type": "game",
@@ -78458,6 +78544,12 @@
    "total": 2,
    "pct": 100,
    "reviewsAt": "2026-12-17"
+  },
+  "5418500": {
+   "pos": 1,
+   "total": 1,
+   "pct": 100,
+   "reviewsAt": "2026-12-30"
   },
   "5419790": {
    "pos": 42,
