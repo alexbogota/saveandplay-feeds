@@ -10323,7 +10323,7 @@
    "pos": 30399,
    "total": 31999,
    "pct": 95,
-   "reviewsAt": "2026-12-17",
+   "reviewsAt": "2027-01-02",
    "name": "Danganronpa 2: Goodbye Despair",
    "type": "game",
    "age": 0,
@@ -11706,7 +11706,7 @@
    "at": "2026-12-17",
    "pos": 64859,
    "total": 66865,
-   "reviewsAt": "2026-12-17",
+   "reviewsAt": "2027-01-02",
    "pct": 97
   },
   "461510": {
@@ -13000,10 +13000,10 @@
    "descriptors": [],
    "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/513460/header.jpg?t=1612265595",
    "at": "2026-10-18",
-   "pos": 18,
-   "total": 40,
-   "reviewsAt": "2026-12-19",
-   "pct": 45
+   "pos": 17,
+   "total": 39,
+   "reviewsAt": "2027-01-02",
+   "pct": 43
   },
   "513710": {
    "name": "SCUM",
@@ -18135,7 +18135,7 @@
    "pos": 2704,
    "total": 3338,
    "pct": 81,
-   "reviewsAt": "2026-12-19",
+   "reviewsAt": "2027-01-02",
    "name": "BlazBlue: Cross Tag Battle",
    "type": "game",
    "age": 0,
@@ -19270,10 +19270,10 @@
    "reviewsAt": "2026-10-16"
   },
   "757550": {
-   "pos": 60,
-   "total": 90,
-   "pct": 67,
-   "reviewsAt": "2026-12-19"
+   "pos": 62,
+   "total": 91,
+   "pct": 68,
+   "reviewsAt": "2027-01-02"
   },
   "757630": {
    "name": "Big Day",
@@ -21909,6 +21909,12 @@
    "total": 32,
    "reviewsAt": "2026-12-31",
    "pct": 68
+  },
+  "881820": {
+   "pos": 0,
+   "total": 0,
+   "pct": 0,
+   "reviewsAt": "2027-01-02"
   },
   "882020": {
    "name": "Monster Energy Supercross - The Official Videogame 2",
@@ -25594,7 +25600,7 @@
    "pos": 548,
    "total": 676,
    "pct": 81,
-   "reviewsAt": "2026-12-16",
+   "reviewsAt": "2027-01-02",
    "name": "Arcanium: Rise of Akhan",
    "type": "game",
    "age": 0,
@@ -28421,7 +28427,7 @@
    "at": "2026-10-13",
    "pos": 433,
    "total": 562,
-   "reviewsAt": "2026-12-18",
+   "reviewsAt": "2027-01-02",
    "pct": 77
   },
   "1159290": {
@@ -29782,9 +29788,9 @@
    "descriptors": [],
    "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1211630/header.jpg?t=1728584652",
    "at": "2026-12-19",
-   "pos": 3876,
-   "total": 4038,
-   "reviewsAt": "2026-12-19",
+   "pos": 3877,
+   "total": 4039,
+   "reviewsAt": "2027-01-02",
    "pct": 96
   },
   "1211740": {
@@ -34995,10 +35001,11 @@
    "age": 0,
    "descriptors": [],
    "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1436700/header.jpg?t=1788967232",
-   "at": "2026-10-11",
-   "pos": 3114,
-   "total": 3485,
-   "reviewsAt": "2026-10-11"
+   "at": "2027-01-02",
+   "pos": 2320,
+   "total": 2607,
+   "reviewsAt": "2027-01-02",
+   "pct": 89
   },
   "1436810": {
    "name": "The Door in the Basement",
@@ -36393,10 +36400,10 @@
    "descriptors": [],
    "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1492730/header.jpg?t=1750782382",
    "at": "2026-11-11",
-   "pos": 293,
-   "total": 333,
-   "reviewsAt": "2026-12-19",
-   "pct": 88
+   "pos": 300,
+   "total": 337,
+   "reviewsAt": "2027-01-02",
+   "pct": 89
   },
   "1493060": {
    "name": "Immortal Legacy: The Jade Cipher[VR]",
@@ -36496,9 +36503,9 @@
    ],
    "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1494810/b41130d8540063e8250074ccfa10c1681683c56a/header.jpg?t=1795150592",
    "at": "2026-12-17",
-   "pos": 5238,
-   "total": 5632,
-   "reviewsAt": "2026-12-17",
+   "pos": 5248,
+   "total": 5643,
+   "reviewsAt": "2027-01-02",
    "pct": 93
   },
   "1495580": {
@@ -38740,9 +38747,9 @@
    ],
    "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1601570/05e3c5b872152c1ba70f6a0def8cf49ae2123a4b/header.jpg?t=1797521986",
    "at": "2026-12-19",
-   "pos": 14388,
-   "total": 16166,
-   "reviewsAt": "2026-12-19",
+   "pos": 14406,
+   "total": 16187,
+   "reviewsAt": "2027-01-02",
    "pct": 89
   },
   "1602010": {
@@ -45378,7 +45385,7 @@
    "pos": 177,
    "total": 249,
    "pct": 71,
-   "reviewsAt": "2026-12-19"
+   "reviewsAt": "2027-01-02"
   },
   "1933820": {
    "name": "SGS Korean War",
@@ -48304,7 +48311,7 @@
    "at": "2026-12-19",
    "pos": 7007,
    "total": 7962,
-   "reviewsAt": "2026-12-19",
+   "reviewsAt": "2027-01-02",
    "pct": 88
   },
   "2097230": {
@@ -48501,7 +48508,7 @@
    "pos": 1560,
    "total": 2261,
    "pct": 69,
-   "reviewsAt": "2026-12-19"
+   "reviewsAt": "2027-01-02"
   },
   "2103470": {
    "name": "Republic of Pirates",
@@ -50840,7 +50847,7 @@
    "at": "2026-10-21",
    "pos": 6,
    "total": 6,
-   "reviewsAt": "2026-12-17",
+   "reviewsAt": "2027-01-02",
    "pct": 100
   },
   "2225480": {
@@ -55287,7 +55294,7 @@
    "pos": 1192,
    "total": 1324,
    "pct": 90,
-   "reviewsAt": "2026-12-19",
+   "reviewsAt": "2027-01-02",
    "name": "Little Rocket Lab",
    "type": "game",
    "age": 0,
@@ -56598,7 +56605,7 @@
    "pos": 444,
    "total": 462,
    "pct": 96,
-   "reviewsAt": "2026-12-17"
+   "reviewsAt": "2027-01-02"
   },
   "2510970": {
    "name": "The Dream Office",
@@ -57249,7 +57256,7 @@
    "at": "2026-10-15",
    "pos": 36,
    "total": 45,
-   "reviewsAt": "2026-12-19",
+   "reviewsAt": "2027-01-02",
    "pct": 80
   },
   "2538870": {
@@ -58825,9 +58832,9 @@
    "descriptors": [],
    "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2637940/657fa22f73d14b4b5b58bcf265960fd97c5e7139/header_alt_assets_7.jpg?t=1792082520",
    "at": "2026-10-18",
-   "pos": 1065,
-   "total": 1366,
-   "reviewsAt": "2026-12-19",
+   "pos": 1071,
+   "total": 1373,
+   "reviewsAt": "2027-01-02",
    "pct": 78
   },
   "2638080": {
@@ -61029,7 +61036,7 @@
    "pos": 0,
    "total": 0,
    "pct": 0,
-   "reviewsAt": "2026-12-19"
+   "reviewsAt": "2027-01-02"
   },
   "2782030": {
    "name": "Knights of Conquest: Feudal Shenanigans Galore",
@@ -64534,10 +64541,10 @@
    "reviewsAt": "2026-12-17"
   },
   "3010170": {
-   "pos": 186,
-   "total": 190,
-   "pct": 98,
-   "reviewsAt": "2026-12-19"
+   "pos": 198,
+   "total": 200,
+   "pct": 99,
+   "reviewsAt": "2027-01-02"
   },
   "3011190": {
    "name": "Kadin the Soul Eater",
@@ -66736,7 +66743,7 @@
    "pos": 242,
    "total": 341,
    "pct": 71,
-   "reviewsAt": "2026-12-19"
+   "reviewsAt": "2027-01-02"
   },
   "3189440": {
    "name": "Swords & Souls Legacy Collection",
@@ -67246,10 +67253,10 @@
    "pct": 87
   },
   "3218570": {
-   "pos": 248,
-   "total": 267,
-   "pct": 93,
-   "reviewsAt": "2026-12-19"
+   "pos": 267,
+   "total": 290,
+   "pct": 92,
+   "reviewsAt": "2027-01-02"
   },
   "3218600": {
    "name": "Game of Fate 2: A Century's Promise",
@@ -68926,7 +68933,7 @@
    "at": "2026-10-18",
    "pos": 59,
    "total": 77,
-   "reviewsAt": "2026-12-19",
+   "reviewsAt": "2027-01-02",
    "pct": 76
   },
   "3357680": {
@@ -70478,9 +70485,9 @@
    ],
    "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3503790/8ae61f02b9c8ea7d241985d84c44e88bc7836e37/header_alt_assets_0.jpg?t=1791444488",
    "at": "2026-10-12",
-   "pos": 87,
-   "total": 141,
-   "reviewsAt": "2026-12-19",
+   "pos": 90,
+   "total": 145,
+   "reviewsAt": "2027-01-02",
    "pct": 62
   },
   "3504050": {
@@ -78739,7 +78746,7 @@
    "pos": 6,
    "total": 6,
    "pct": 100,
-   "reviewsAt": "2026-12-19"
+   "reviewsAt": "2027-01-02"
   },
   "5388370": {
    "pos": 0,
